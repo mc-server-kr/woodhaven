@@ -1,0 +1,2107 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "witch_poison_potion_poison_cloud",
+  "model_identifier": "witch_poison_potion_poison_cloud",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "poison_cloud__poison00",
+      "uuid": "de495534-5fc3-42a8-ab68-c17b4190f8ff",
+      "type": "cube",
+      "from": [
+        14.5,
+        0.4,
+        6.5
+      ],
+      "to": [
+        17.5,
+        1.4,
+        9.5
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            8,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            2,
+            18,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            22,
+            2,
+            28,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            2,
+            38,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            42,
+            2,
+            48,
+            8
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            52,
+            2,
+            58,
+            8
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison01",
+      "uuid": "6c3750d3-3b18-4037-8fa3-99b1ce9f6c40",
+      "type": "cube",
+      "from": [
+        13.5,
+        1.4,
+        5.5
+      ],
+      "to": [
+        18.5,
+        4.4,
+        10.5
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            62,
+            2,
+            72,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            76,
+            2,
+            86,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            90,
+            2,
+            100,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            104,
+            2,
+            114,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            118,
+            2,
+            128,
+            12
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            132,
+            2,
+            142,
+            12
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison02",
+      "uuid": "f86ec58f-2ae2-4c99-a5ec-225cc255d652",
+      "type": "cube",
+      "from": [
+        14.5,
+        4.4,
+        6.5
+      ],
+      "to": [
+        17.5,
+        5.4,
+        9.5
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            146,
+            2,
+            152,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            156,
+            2,
+            162,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            166,
+            2,
+            172,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            176,
+            2,
+            182,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            186,
+            2,
+            192,
+            8
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            196,
+            2,
+            202,
+            8
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison10",
+      "uuid": "597ba505-18a0-4642-9af5-574751aa167f",
+      "type": "cube",
+      "from": [
+        12.15685424949238,
+        0.8,
+        12.15685424949238
+      ],
+      "to": [
+        15.15685424949238,
+        1.8,
+        15.15685424949238
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            206,
+            2,
+            212,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            216,
+            2,
+            222,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            226,
+            2,
+            232,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            236,
+            2,
+            242,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            246,
+            2,
+            252,
+            8
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            256,
+            2,
+            262,
+            8
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison11",
+      "uuid": "b03d01b5-8ef8-42d7-a21f-d16cd615a460",
+      "type": "cube",
+      "from": [
+        11.15685424949238,
+        1.8,
+        11.15685424949238
+      ],
+      "to": [
+        16.15685424949238,
+        4.8,
+        16.15685424949238
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            266,
+            2,
+            276,
+            8
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            280,
+            2,
+            290,
+            8
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            294,
+            2,
+            304,
+            8
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            308,
+            2,
+            318,
+            8
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            322,
+            2,
+            332,
+            12
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            336,
+            2,
+            346,
+            12
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison12",
+      "uuid": "a2cd8c70-9675-49d3-9999-cef34888e8b3",
+      "type": "cube",
+      "from": [
+        12.15685424949238,
+        4.8,
+        12.15685424949238
+      ],
+      "to": [
+        15.15685424949238,
+        5.8,
+        15.15685424949238
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            350,
+            2,
+            356,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            360,
+            2,
+            366,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            370,
+            2,
+            376,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            380,
+            2,
+            386,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            390,
+            2,
+            396,
+            8
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            400,
+            2,
+            406,
+            8
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison20",
+      "uuid": "55286b88-725c-4e9d-85e9-3673b3b4b158",
+      "type": "cube",
+      "from": [
+        6.5,
+        0.4,
+        14.5
+      ],
+      "to": [
+        9.5,
+        1.4,
+        17.5
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            410,
+            2,
+            416,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            420,
+            2,
+            426,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            430,
+            2,
+            436,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            440,
+            2,
+            446,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            450,
+            2,
+            456,
+            8
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            460,
+            2,
+            466,
+            8
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison21",
+      "uuid": "94d408db-d9d8-4633-a59c-32874a17457c",
+      "type": "cube",
+      "from": [
+        5.5,
+        1.4,
+        13.5
+      ],
+      "to": [
+        10.5,
+        4.4,
+        18.5
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            470,
+            2,
+            480,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            484,
+            2,
+            494,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            498,
+            2,
+            508,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            16,
+            12,
+            23
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            16,
+            16,
+            26,
+            26
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            30,
+            16,
+            40,
+            26
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison22",
+      "uuid": "10d04119-9bbc-43ea-9d49-d52482c88cc8",
+      "type": "cube",
+      "from": [
+        6.5,
+        4.4,
+        14.5
+      ],
+      "to": [
+        9.5,
+        5.4,
+        17.5
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            44,
+            16,
+            50,
+            18
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            54,
+            16,
+            60,
+            18
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            64,
+            16,
+            70,
+            18
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            74,
+            16,
+            80,
+            18
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            84,
+            16,
+            90,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            94,
+            16,
+            100,
+            22
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison30",
+      "uuid": "3b064a1b-9385-45d9-9e63-3d2e71420fc3",
+      "type": "cube",
+      "from": [
+        0.8431457505076203,
+        0.8,
+        12.15685424949238
+      ],
+      "to": [
+        3.8431457505076203,
+        1.8,
+        15.15685424949238
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            104,
+            16,
+            110,
+            18
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            114,
+            16,
+            120,
+            18
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            124,
+            16,
+            130,
+            18
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            134,
+            16,
+            140,
+            18
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            144,
+            16,
+            150,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            154,
+            16,
+            160,
+            22
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison31",
+      "uuid": "d277de26-80d3-496d-9fbf-858229d092fb",
+      "type": "cube",
+      "from": [
+        -0.1568542494923797,
+        1.8,
+        11.15685424949238
+      ],
+      "to": [
+        4.84314575050762,
+        4.8,
+        16.15685424949238
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            164,
+            16,
+            174,
+            22
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            178,
+            16,
+            188,
+            22
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            192,
+            16,
+            202,
+            22
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            206,
+            16,
+            216,
+            22
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            220,
+            16,
+            230,
+            26
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            234,
+            16,
+            244,
+            26
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison32",
+      "uuid": "72b09add-f54d-4f84-9fbf-d1cf09936319",
+      "type": "cube",
+      "from": [
+        0.8431457505076203,
+        4.8,
+        12.15685424949238
+      ],
+      "to": [
+        3.8431457505076203,
+        5.8,
+        15.15685424949238
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            248,
+            16,
+            254,
+            18
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            258,
+            16,
+            264,
+            18
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            268,
+            16,
+            274,
+            18
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            278,
+            16,
+            284,
+            18
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            288,
+            16,
+            294,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            298,
+            16,
+            304,
+            22
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison40",
+      "uuid": "b5507c1f-9fb8-4d0a-ba36-d0b47a100b83",
+      "type": "cube",
+      "from": [
+        -1.5,
+        0.4,
+        6.500000000000002
+      ],
+      "to": [
+        1.5,
+        1.4,
+        9.500000000000002
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            308,
+            16,
+            314,
+            18
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            318,
+            16,
+            324,
+            18
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            328,
+            16,
+            334,
+            18
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            338,
+            16,
+            344,
+            18
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            348,
+            16,
+            354,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            358,
+            16,
+            364,
+            22
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison41",
+      "uuid": "399f67e2-61a8-47bf-94bb-49ce21622403",
+      "type": "cube",
+      "from": [
+        -2.5,
+        1.4,
+        5.500000000000002
+      ],
+      "to": [
+        2.5,
+        4.4,
+        10.500000000000002
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            368,
+            16,
+            378,
+            23
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            382,
+            16,
+            392,
+            23
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            396,
+            16,
+            406,
+            23
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            410,
+            16,
+            420,
+            23
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            424,
+            16,
+            434,
+            26
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            438,
+            16,
+            448,
+            26
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison42",
+      "uuid": "28e57bbc-f598-424c-b7a9-acf458d0b0d5",
+      "type": "cube",
+      "from": [
+        -1.5,
+        4.4,
+        6.500000000000002
+      ],
+      "to": [
+        1.5,
+        5.4,
+        9.500000000000002
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            452,
+            16,
+            458,
+            18
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            462,
+            16,
+            468,
+            18
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            472,
+            16,
+            478,
+            18
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            482,
+            16,
+            488,
+            18
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            492,
+            16,
+            498,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            502,
+            16,
+            508,
+            22
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison50",
+      "uuid": "4f74a581-bcd6-442f-81f1-e78e224519d1",
+      "type": "cube",
+      "from": [
+        0.8431457505076185,
+        0.8,
+        0.8431457505076203
+      ],
+      "to": [
+        3.8431457505076185,
+        1.8,
+        3.8431457505076203
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            30,
+            8,
+            32
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            30,
+            18,
+            32
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            22,
+            30,
+            28,
+            32
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            30,
+            38,
+            32
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            42,
+            30,
+            48,
+            36
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            52,
+            30,
+            58,
+            36
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison51",
+      "uuid": "dac474c2-7c12-4d95-bdf2-b4f9e7612b7e",
+      "type": "cube",
+      "from": [
+        -0.15685424949238147,
+        1.8,
+        -0.1568542494923797
+      ],
+      "to": [
+        4.8431457505076185,
+        4.8,
+        4.84314575050762
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            62,
+            30,
+            72,
+            36
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            76,
+            30,
+            86,
+            36
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            90,
+            30,
+            100,
+            36
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            104,
+            30,
+            114,
+            36
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            118,
+            30,
+            128,
+            40
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            132,
+            30,
+            142,
+            40
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison52",
+      "uuid": "face25e2-9e05-439c-8975-7819ba292e0a",
+      "type": "cube",
+      "from": [
+        0.8431457505076185,
+        4.8,
+        0.8431457505076203
+      ],
+      "to": [
+        3.8431457505076185,
+        5.8,
+        3.8431457505076203
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            146,
+            30,
+            152,
+            32
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            156,
+            30,
+            162,
+            32
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            166,
+            30,
+            172,
+            32
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            176,
+            30,
+            182,
+            32
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            186,
+            30,
+            192,
+            36
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            196,
+            30,
+            202,
+            36
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison60",
+      "uuid": "3aaa0593-91f4-4db4-9f95-bbada3f8cee1",
+      "type": "cube",
+      "from": [
+        6.499999999999998,
+        0.4,
+        -1.5
+      ],
+      "to": [
+        9.499999999999998,
+        1.4,
+        1.5
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            206,
+            30,
+            212,
+            32
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            216,
+            30,
+            222,
+            32
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            226,
+            30,
+            232,
+            32
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            236,
+            30,
+            242,
+            32
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            246,
+            30,
+            252,
+            36
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            256,
+            30,
+            262,
+            36
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison61",
+      "uuid": "91e67e9a-6ec5-4a11-95bf-ad38516532d4",
+      "type": "cube",
+      "from": [
+        5.499999999999998,
+        1.4,
+        -2.5
+      ],
+      "to": [
+        10.499999999999998,
+        4.4,
+        2.5
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            266,
+            30,
+            276,
+            37
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            280,
+            30,
+            290,
+            37
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            294,
+            30,
+            304,
+            37
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            308,
+            30,
+            318,
+            37
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            322,
+            30,
+            332,
+            40
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            336,
+            30,
+            346,
+            40
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison62",
+      "uuid": "a4cfac82-9f3d-4885-a0c9-d355bd754881",
+      "type": "cube",
+      "from": [
+        6.499999999999998,
+        4.4,
+        -1.5
+      ],
+      "to": [
+        9.499999999999998,
+        5.4,
+        1.5
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            350,
+            30,
+            356,
+            32
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            360,
+            30,
+            366,
+            32
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            370,
+            30,
+            376,
+            32
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            380,
+            30,
+            386,
+            32
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            390,
+            30,
+            396,
+            36
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            400,
+            30,
+            406,
+            36
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison70",
+      "uuid": "d1a93743-62ba-45b0-94ed-92a0d7ccba06",
+      "type": "cube",
+      "from": [
+        12.15685424949238,
+        0.8,
+        0.8431457505076185
+      ],
+      "to": [
+        15.15685424949238,
+        1.8,
+        3.8431457505076185
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            410,
+            30,
+            416,
+            32
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            420,
+            30,
+            426,
+            32
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            430,
+            30,
+            436,
+            32
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            440,
+            30,
+            446,
+            32
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            450,
+            30,
+            456,
+            36
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            460,
+            30,
+            466,
+            36
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison71",
+      "uuid": "7c290dd6-98bc-45cf-aadd-fbd92ebc66b1",
+      "type": "cube",
+      "from": [
+        11.15685424949238,
+        1.8,
+        -0.15685424949238147
+      ],
+      "to": [
+        16.15685424949238,
+        4.8,
+        4.8431457505076185
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            470,
+            30,
+            480,
+            36
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            484,
+            30,
+            494,
+            36
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            498,
+            30,
+            508,
+            36
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            2,
+            44,
+            12,
+            50
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            16,
+            44,
+            26,
+            54
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            30,
+            44,
+            40,
+            54
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "poison_cloud__poison72",
+      "uuid": "b74d5580-7e51-42c1-82d3-0c3926f45090",
+      "type": "cube",
+      "from": [
+        12.15685424949238,
+        4.8,
+        0.8431457505076185
+      ],
+      "to": [
+        15.15685424949238,
+        5.8,
+        3.8431457505076185
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            44,
+            44,
+            50,
+            46
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            54,
+            44,
+            60,
+            46
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            64,
+            44,
+            70,
+            46
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            74,
+            44,
+            80,
+            46
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            84,
+            44,
+            90,
+            50
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            94,
+            44,
+            100,
+            50
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "poison_cloud",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "uuid": "ce4243d0-2c89-4fd8-9782-80f46868dcb7",
+      "children": [
+        "de495534-5fc3-42a8-ab68-c17b4190f8ff",
+        "6c3750d3-3b18-4037-8fa3-99b1ce9f6c40",
+        "f86ec58f-2ae2-4c99-a5ec-225cc255d652",
+        "597ba505-18a0-4642-9af5-574751aa167f",
+        "b03d01b5-8ef8-42d7-a21f-d16cd615a460",
+        "a2cd8c70-9675-49d3-9999-cef34888e8b3",
+        "55286b88-725c-4e9d-85e9-3673b3b4b158",
+        "94d408db-d9d8-4633-a59c-32874a17457c",
+        "10d04119-9bbc-43ea-9d49-d52482c88cc8",
+        "3b064a1b-9385-45d9-9e63-3d2e71420fc3",
+        "d277de26-80d3-496d-9fbf-858229d092fb",
+        "72b09add-f54d-4f84-9fbf-d1cf09936319",
+        "b5507c1f-9fb8-4d0a-ba36-d0b47a100b83",
+        "399f67e2-61a8-47bf-94bb-49ce21622403",
+        "28e57bbc-f598-424c-b7a9-acf458d0b0d5",
+        "4f74a581-bcd6-442f-81f1-e78e224519d1",
+        "dac474c2-7c12-4d95-bdf2-b4f9e7612b7e",
+        "face25e2-9e05-439c-8975-7819ba292e0a",
+        "3aaa0593-91f4-4db4-9f95-bbada3f8cee1",
+        "91e67e9a-6ec5-4a11-95bf-ad38516532d4",
+        "a4cfac82-9f3d-4885-a0c9-d355bd754881",
+        "d1a93743-62ba-45b0-94ed-92a0d7ccba06",
+        "7c290dd6-98bc-45cf-aadd-fbd92ebc66b1",
+        "b74d5580-7e51-42c1-82d3-0c3926f45090"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\moonlight_witch_skills_v1\\parts\\witch_poison_potion_poison_cloud\\witch_poison_potion_poison_cloud.png",
+      "name": "witch_poison_potion_poison_cloud.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "6b0485b0-75c5-493b-a840-604515f03403",
+      "source": "data:image/png;base64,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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADeuHf/F643xLgwKZ8zAAAAAElFTkSuQmCC",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}

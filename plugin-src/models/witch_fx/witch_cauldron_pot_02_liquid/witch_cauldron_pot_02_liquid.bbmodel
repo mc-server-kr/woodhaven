@@ -1,0 +1,152 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "witch_cauldron_pot_02_liquid",
+  "model_identifier": "witch_cauldron_pot_02_liquid",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "pot_02_liquid__boiling_liquid",
+      "uuid": "e360cf15-5a1c-4822-82c0-a0c09314af08",
+      "type": "cube",
+      "from": [
+        4.9,
+        7.5,
+        4.9
+      ],
+      "to": [
+        11.1,
+        7.8,
+        11.1
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            15,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            19,
+            2,
+            32,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            36,
+            2,
+            49,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            53,
+            2,
+            66,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            70,
+            2,
+            83,
+            15
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            87,
+            2,
+            100,
+            15
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "pot_02_liquid",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "uuid": "9b97e2ba-6668-4a63-9c5b-fe6f2ade1f9c",
+      "children": [
+        "e360cf15-5a1c-4822-82c0-a0c09314af08"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\moonlight_witch_skills_v1\\parts\\witch_cauldron_pot_02_liquid\\witch_cauldron_pot_02_liquid.png",
+      "name": "witch_cauldron_pot_02_liquid.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "2b1a8886-4f86-45fc-983e-84f657b4efe2",
+      "source": "data:image/png;base64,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",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}

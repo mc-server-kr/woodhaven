@@ -1,0 +1,97 @@
+{
+  "status": "PASS",
+  "name": "witch_arcane_crystal",
+  "label": "달빛 마녀의 마력 결정",
+  "cubes": 24,
+  "bounds": {
+    "min": [
+      3.25,
+      0,
+      5.4750000000000005
+    ],
+    "max": [
+      12.75,
+      20.8,
+      10.4
+    ]
+  },
+  "groups": [
+    {
+      "name": "crystal",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "shards",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "name": "bands",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        10,
+        16
+      ]
+    },
+    {
+      "name": "seal",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 2,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "materials",
+  "design_note": "무기 제작 재료. 이름은 제안명이며 서버에서 변경 가능."
+}

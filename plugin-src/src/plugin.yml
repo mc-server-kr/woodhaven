@@ -1,0 +1,66 @@
+name: WoodhavenCore
+version: 0.1.0
+main: kr.woodhaven.core.WoodhavenPlugin
+api-version: '1.21'
+depend: [Essentials]
+description: Woodhaven server features (villager shops in won, structure placement)
+commands:
+  wh:
+    description: Woodhaven admin commands
+    usage: /wh <build|npc|removenpc|shop|reload>
+    permission: woodhaven.admin
+  skills:
+    description: 도구 숙련도와 스킬 보기
+    usage: /skills
+    aliases: [숙련도, tnrfuseh, 나ㅑㅣㅣㄴ]
+  shop:
+    description: 상점가로 이동
+    usage: /상점
+    aliases: [상점, tkdwja, 놰ㅔ]
+  wild:
+    description: 야생(건축하기 좋은 땅)으로 이동
+    usage: /야생
+    aliases: [야생, ditod, 쟈ㅣㅇ]
+  menu:
+    description: 서버 메뉴 열기 (Shift+F 와 같음)
+    usage: /메뉴
+    aliases: [메뉴, apsb, ㅡㄷㅜㅕ]
+  quest:
+    description: 오늘의 의뢰 게시판 열기
+    usage: /의뢰
+    aliases: [의뢰, dmlfo, 의뢰게시판, ㅂㅕㄷㄴㅅ]
+  village:
+    description: 마을 공동 목표 열기 (돈·원목·돌 기부)
+    usage: /마을
+    aliases: [마을, akdmf, 마을목표]
+  workbench:
+    description: 제작대 화면 열기 (어디서든)
+    usage: /제작대
+    aliases: [제작대, wpwkreo, 작업대]
+  trash:
+    description: 쓰레기통 열기 (넣고 닫으면 사라짐)
+    usage: /쓰레기통
+    aliases: [쓰레기통, tmfprlxhd, ㅅㄱㅁ노, 쓰레기, tmfprl]
+  giveup:
+    description: 보스전 포기 (입구로 돌아감)
+    usage: /포기
+    aliases: [포기, vhrl, 보스포기]
+  sell:
+    description: 상점 판매가로 인벤토리의 물건을 판다 (hand / blocks / all)
+    usage: /sell <hand|blocks|all>
+    aliases: [판매, qksao]
+  dex:
+    description: 도감 열기 (블록·우드헤이븐 아이템 제출, 수렵 섬 동물)
+    usage: /도감
+    aliases: [도감, ehrka]
+  huntnav:
+    description: 수렵 섬 이동 화면 (서식지·광산·야영지·마을로)
+    usage: /수렵
+    aliases: [수렵, 사냥섬, tnfuq, tkskdtja]
+  repair:
+    description: 갑옷·도구·무기(총 제외) 내구도를 모두 채움
+    usage: /수리
+    aliases: [수리, tnfl]
+permissions:
+  woodhaven.admin:
+    default: op

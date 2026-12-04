@@ -1,0 +1,31 @@
+{
+  "anchor": [
+    8,
+    1,
+    8
+  ],
+  "adjust_to_cuff_spacing": true,
+  "model_id": "witch_moon_shackle_chain",
+  "group_origin": [
+    8,
+    1,
+    8
+  ],
+  "bounds": {
+    "min": [
+      5.05,
+      0.8,
+      7.7
+    ],
+    "max": [
+      10.950000000000001,
+      2.4,
+      8.3
+    ]
+  },
+  "measured_dimensions_units": [
+    5.9,
+    1.6,
+    0.6
+  ]
+}

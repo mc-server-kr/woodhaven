@@ -1,0 +1,55 @@
+===============================================================================
+                       LICENCIA DE USO / TERMS OF USE
+===============================================================================
+
+-------------------------------------------------------------------------------
+ENGLISH (Terms of Use)
+-------------------------------------------------------------------------------
+
+ALLOWED:
+[✓] Use the assets in both commercial and non-commercial video game projects.
+[✓] Modify, alter, resize, or edit the assets to fit your project's needs.
+[✓] Distribute the assets as an integrated part of your game, software, or prototype.
+
+NOT ALLOWED:
+[✗] Resell, redistribute, or sublicense the assets individually or as part of 
+    an asset pack, template, or development kit (even if modified).
+[✗] Claim original ownership or authorship of these assets.
+
+CREDITS (Optional):
+Giving credit is not mandatory, but highly appreciated. If you wish to do so, 
+you can use:
+"Medieval Assets by (@AlanInTheVoid) / (Void Font Studio)"
+
+
+Este proyecto y sus archivos se distribuyen bajo la Licencia Creative Commons 
+Zero (CC0) - Dedicación al Dominio Público.
+
+Esto significa que puedes copiar y usar el contenido de 
+este paquete, incluso para fines comerciales, todo sin pedir permiso ni 
+atribuir la autoría al creador (aunque se agradece enormemente el crédito).
+
+-------------------------------------------------------------------------------
+ESPAÑOL (Licencia de Uso)
+-------------------------------------------------------------------------------
+
+PERMITIDO:
+[✓] Usar los assets en proyectos de videojuegos comerciales y no comerciales.
+[✓] Modificar, alterar, redimensionar o editar los assets para adaptarlos a tu proyecto.
+[✓] Distribuir los assets como parte integrada de tu juego, software o prototipo.
+
+NO PERMITIDO:
+[✗] Revender, redistribuir o sublicenciar los assets de forma individual o como 
+    parte de un paquete de recursos, plantillas o herramientas de desarrollo 
+    (incluso si han sido modificados).
+[✗] Reclamar la autoría original de estos assets.
+
+CRÉDITOS (Opcional):
+No es obligatorio incluir créditos en tu proyecto, pero si deseas hacerlo, 
+puedes usar el siguiente formato:
+"Assets medievales por (@AlanInTheVoid) / (Void Font Studio)"
+
+
+===============================================================================
+                   Creative Commons CC0
+===============================================================================

@@ -1,0 +1,31 @@
+{
+  "anchor": [
+    8,
+    9,
+    8
+  ],
+  "suggested_width_blocks": 1.4,
+  "model_id": "witch_meteor_star_falling_star",
+  "group_origin": [
+    8,
+    9,
+    8
+  ],
+  "bounds": {
+    "min": [
+      2.9175,
+      4.5,
+      6.425
+    ],
+    "max": [
+      13.0825,
+      13.54,
+      9.601
+    ]
+  },
+  "measured_dimensions_units": [
+    10.165,
+    9.04,
+    3.176
+  ]
+}

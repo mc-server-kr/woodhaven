@@ -1,0 +1,832 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "witch_cauldron_pot_03_bubbles",
+  "model_identifier": "witch_cauldron_pot_03_bubbles",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "pot_03_bubbles__bubble00",
+      "uuid": "f398a36c-2ed8-4f2d-8e89-656fff0efee0",
+      "type": "cube",
+      "from": [
+        18.18,
+        8.0,
+        6.58
+      ],
+      "to": [
+        19.020000000000003,
+        8.28,
+        7.42
+      ],
+      "origin": [
+        20,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            8,
+            2,
+            10,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            14,
+            2,
+            16,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            20,
+            2,
+            22,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            26,
+            2,
+            28,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            2,
+            34,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "pot_03_bubbles__bubble01",
+      "uuid": "78fbfb6d-f33b-4419-9b12-602fb494eb61",
+      "type": "cube",
+      "from": [
+        17.900000000000002,
+        8.28,
+        6.3
+      ],
+      "to": [
+        19.3,
+        9.12,
+        7.7
+      ],
+      "origin": [
+        20,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            38,
+            2,
+            41,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            45,
+            2,
+            48,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            52,
+            2,
+            55,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            59,
+            2,
+            62,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            66,
+            2,
+            69,
+            5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            73,
+            2,
+            76,
+            5
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "pot_03_bubbles__bubble02",
+      "uuid": "4d39c039-7801-4322-a3b5-b93718ec52e9",
+      "type": "cube",
+      "from": [
+        18.18,
+        9.12,
+        6.58
+      ],
+      "to": [
+        19.020000000000003,
+        9.399999999999999,
+        7.42
+      ],
+      "origin": [
+        20,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            2,
+            82,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            86,
+            2,
+            88,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            92,
+            2,
+            94,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            98,
+            2,
+            100,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            104,
+            2,
+            106,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            110,
+            2,
+            112,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "pot_03_bubbles__bubble10",
+      "uuid": "8fb4680b-5a5e-4259-a9c5-acb64e4500b3",
+      "type": "cube",
+      "from": [
+        20.87,
+        8.4,
+        8.67
+      ],
+      "to": [
+        21.529999999999998,
+        8.620000000000001,
+        9.33
+      ],
+      "origin": [
+        20,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            116,
+            2,
+            118,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            122,
+            2,
+            124,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            128,
+            2,
+            130,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            134,
+            2,
+            136,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            140,
+            2,
+            142,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            146,
+            2,
+            148,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "pot_03_bubbles__bubble11",
+      "uuid": "ed0cc0ee-1c12-468c-97b8-5a1125b71e19",
+      "type": "cube",
+      "from": [
+        20.65,
+        8.620000000000001,
+        8.45
+      ],
+      "to": [
+        21.75,
+        9.280000000000001,
+        9.55
+      ],
+      "origin": [
+        20,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            152,
+            2,
+            155,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            159,
+            2,
+            162,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            166,
+            2,
+            169,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            173,
+            2,
+            176,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            180,
+            2,
+            183,
+            5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            187,
+            2,
+            190,
+            5
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "pot_03_bubbles__bubble12",
+      "uuid": "49712618-e119-4a86-a3ed-0eefce73983e",
+      "type": "cube",
+      "from": [
+        20.87,
+        9.280000000000001,
+        8.67
+      ],
+      "to": [
+        21.529999999999998,
+        9.500000000000002,
+        9.33
+      ],
+      "origin": [
+        20,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            194,
+            2,
+            196,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            200,
+            2,
+            202,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            206,
+            2,
+            208,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            212,
+            2,
+            214,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            218,
+            2,
+            220,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            224,
+            2,
+            226,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "pot_03_bubbles__bubble20",
+      "uuid": "07c9f5af-cc52-4477-b4f6-e0ab6096f0ed",
+      "type": "cube",
+      "from": [
+        19.96,
+        10.0,
+        7.26
+      ],
+      "to": [
+        20.439999999999998,
+        10.16,
+        7.74
+      ],
+      "origin": [
+        20,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            230,
+            2,
+            232,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            236,
+            2,
+            238,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            242,
+            2,
+            244,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            248,
+            2,
+            250,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            254,
+            2,
+            256,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            260,
+            2,
+            262,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "pot_03_bubbles__bubble21",
+      "uuid": "3443d17c-83ad-43b7-b485-8098e9aead8f",
+      "type": "cube",
+      "from": [
+        19.8,
+        10.16,
+        7.1
+      ],
+      "to": [
+        20.599999999999998,
+        10.64,
+        7.9
+      ],
+      "origin": [
+        20,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            266,
+            2,
+            268,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            272,
+            2,
+            274,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            278,
+            2,
+            280,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            284,
+            2,
+            286,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            290,
+            2,
+            292,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            296,
+            2,
+            298,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "pot_03_bubbles__bubble22",
+      "uuid": "d79327e8-896c-4d6e-bbc0-9798f8ffd99d",
+      "type": "cube",
+      "from": [
+        19.96,
+        10.64,
+        7.26
+      ],
+      "to": [
+        20.439999999999998,
+        10.8,
+        7.74
+      ],
+      "origin": [
+        20,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            302,
+            2,
+            304,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            308,
+            2,
+            310,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            314,
+            2,
+            316,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            320,
+            2,
+            322,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            326,
+            2,
+            328,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            332,
+            2,
+            334,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "pot_03_bubbles",
+      "origin": [
+        20,
+        0,
+        8
+      ],
+      "uuid": "b1e7b52b-0921-43a8-a34f-8dd12ccd4f63",
+      "children": [
+        "f398a36c-2ed8-4f2d-8e89-656fff0efee0",
+        "78fbfb6d-f33b-4419-9b12-602fb494eb61",
+        "4d39c039-7801-4322-a3b5-b93718ec52e9",
+        "8fb4680b-5a5e-4259-a9c5-acb64e4500b3",
+        "ed0cc0ee-1c12-468c-97b8-5a1125b71e19",
+        "49712618-e119-4a86-a3ed-0eefce73983e",
+        "07c9f5af-cc52-4477-b4f6-e0ab6096f0ed",
+        "3443d17c-83ad-43b7-b485-8098e9aead8f",
+        "d79327e8-896c-4d6e-bbc0-9798f8ffd99d"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\moonlight_witch_skills_v1\\parts\\witch_cauldron_pot_03_bubbles\\witch_cauldron_pot_03_bubbles.png",
+      "name": "witch_cauldron_pot_03_bubbles.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "adef8a9f-3230-49a5-9612-42752d93ffab",
+      "source": "data:image/png;base64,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",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}

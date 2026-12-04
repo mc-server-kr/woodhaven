@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "name": "pistol_ammo",
+  "label": "권총탄",
+  "cubes": 7,
+  "bounds": {
+    "min": [
+      5.95,
+      0,
+      5.95
+    ],
+    "max": [
+      10.05,
+      13.09,
+      10.05
+    ]
+  },
+  "groups": [
+    {
+      "name": "case",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "bullet",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 0,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "ammo",
+  "design_note": "게임용 탄약 외형. 짧고 둥근 탄두의 권총탄."
+}

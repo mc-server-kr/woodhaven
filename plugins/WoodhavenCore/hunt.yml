@@ -1,0 +1,978 @@
+camp:
+  zone:
+    world: hunt
+    box:
+    - -340
+    - 65
+    - 375
+    - -336
+    - 67
+    - 377
+  arrive:
+    world: hunt
+    x: -337.5
+    y: 65.0
+    z: 340.5
+    yaw: 180.0
+  center:
+  - -338
+  - 64
+  - 288
+  ship:
+  - -338
+  - 376
+main:
+  zone:
+    world: woodhaven
+    box:
+    - 2061
+    - 65
+    - 473
+    - 2065
+    - 67
+    - 475
+  arrive:
+    world: woodhaven
+    x: 2063.5
+    y: 65.0
+    z: 470.5
+    yaw: 0.0
+  ship:
+  - 2063
+  - 474
+cliff:
+  nests:
+  - - 153
+    - 169
+    - -335
+  - - 232
+    - 198
+    - -374
+  - - 201
+    - 230
+    - -320
+  landing:
+  - 202
+  - 230
+  - -322
+  springs:
+  - - 255
+    - 176
+    - -240
+  - - 170
+    - 201
+    - -323
+  - - 333
+    - 186
+    - -259
+  - - 285
+    - 176
+    - -381
+  trail_start:
+  - 182
+  - 146
+  - -258
+sites:
+- name: meadow_gate
+  kind: gate
+  x: -332
+  y: 74
+  z: 200
+- name: meadow_waterfall_pond
+  kind: pond
+  x: -330
+  y: 81
+  z: 92
+- name: meadow_stream
+  kind: stream
+  x: -299
+  y: 88
+  z: 123
+- name: meadow_bridge
+  kind: bridge
+  x: -299
+  y: 90
+  z: 123
+- name: meadow_lily_pond
+  kind: pond
+  x: -250
+  y: 81
+  z: 168
+- name: shepherd_shelter
+  kind: hut
+  x: -215
+  y: 80
+  z: 178
+- name: meadow_ranch
+  kind: ranch
+  x: -200
+  y: 79
+  z: 148
+- name: meadow_lookout
+  kind: lookout
+  x: -294
+  y: 84
+  z: 29
+- name: hidden_spring
+  kind: rare_spot
+  x: -380
+  y: 77
+  z: 40
+- name: meadow_cave
+  kind: cave
+  x: -345
+  y: 82
+  z: 15
+- name: hunter_cabin_ruin
+  kind: hut
+  x: 55
+  y: 101
+  z: 70
+- name: mud_pit
+  kind: mud
+  x: -20
+  y: 103
+  z: 90
+- name: mud_pit
+  kind: mud
+  x: 60
+  y: 102
+  z: -10
+- name: mud_pit
+  kind: mud
+  x: 100
+  y: 92
+  z: 110
+- name: root_clearing
+  kind: rare_spot
+  x: 10
+  y: 108
+  z: 36
+- name: moss_pile
+  kind: ruin
+  x: -30
+  y: 94
+  z: -90
+- name: root_cave_1
+  kind: cave
+  x: -70
+  y: 100
+  z: 60
+- name: root_cave_2
+  kind: cave
+  x: 90
+  y: 91
+  z: -70
+- name: watchtower_ruin
+  kind: ruin
+  x: -300
+  y: 160
+  z: -200
+- name: wolf_den_1
+  kind: wolf_den
+  x: -380
+  y: 126
+  z: -300
+- name: wolf_den_2
+  kind: wolf_den
+  x: -210
+  y: 146
+  z: -330
+- name: wolf_den_3
+  kind: wolf_den
+  x: -330
+  y: 135
+  z: -130
+- name: mine_cave
+  kind: cave
+  x: -250
+  y: 156
+  z: -270
+- name: cliff_ore
+  kind: ore
+  x: 255
+  y: 206
+  z: -330
+- name: cliff_ore
+  kind: ore
+  x: 185
+  y: 196
+  z: -300
+- name: cliff_ore
+  kind: ore
+  x: 290
+  y: 193
+  z: -300
+- name: big_wreck
+  kind: wreck
+  x: 250
+  y: 26
+  z: 150
+- name: small_wreck_1
+  kind: wreck
+  x: 250
+  y: 27
+  z: -20
+- name: small_wreck_2
+  kind: wreck
+  x: 80
+  y: 22
+  z: 390
+- name: sea_cave
+  kind: sea_cave
+  x: 330
+  y: 31
+  z: 250
+- name: sea_cave
+  kind: sea_cave
+  x: -40
+  y: 25
+  z: 410
+- name: shark_dock
+  kind: dock
+  x: 144
+  y: 65
+  z: 90
+ore_candidates:
+- - -357
+  - 70
+  - 33
+- - -52
+  - 88
+  - 72
+- - 102
+  - 79
+  - -88
+- - -362
+  - 114
+  - -288
+- - -228
+  - 134
+  - -342
+- - -342
+  - 123
+  - -112
+- - -238
+  - 144
+  - -288
+- - 255
+  - 206
+  - -330
+- - 185
+  - 196
+  - -300
+- - 290
+  - 193
+  - -300
+- - 330
+  - 28
+  - 254
+- - -40
+  - 22
+  - 414
+spawns:
+  deer:
+  - habitat: meadow_1
+    x: -335
+    y: 81
+    z: 142
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: meadow_1
+    x: -342
+    y: 80
+    z: 138
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_1
+    x: -318
+    y: 86
+    z: 139
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_1
+    x: -330
+    y: 80
+    z: 161
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_2
+    x: -269
+    y: 90
+    z: 110
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: meadow_2
+    x: -255
+    y: 89
+    z: 117
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_2
+    x: -246
+    y: 90
+    z: 107
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_2
+    x: -254
+    y: 89
+    z: 115
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_3
+    x: -370
+    y: 81
+    z: 61
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: meadow_3
+    x: -359
+    y: 82
+    z: 72
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_3
+    x: -368
+    y: 82
+    z: 77
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_3
+    x: -366
+    y: 82
+    z: 65
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_4
+    x: -258
+    y: 79
+    z: 25
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: meadow_4
+    x: -250
+    y: 79
+    z: 26
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_4
+    x: -260
+    y: 78
+    z: 22
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_4
+    x: -256
+    y: 78
+    z: 16
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_5
+    x: -333
+    y: 80
+    z: -13
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: meadow_5
+    x: -329
+    y: 80
+    z: -11
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_5
+    x: -344
+    y: 80
+    z: -10
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_5
+    x: -331
+    y: 80
+    z: -16
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_6
+    x: -190
+    y: 76
+    z: 166
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: meadow_6
+    x: -196
+    y: 77
+    z: 163
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_6
+    x: -199
+    y: 78
+    z: 180
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: meadow_6
+    x: -196
+    y: 77
+    z: 162
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  boar:
+  - habitat: forest_1
+    x: -46
+    y: 104
+    z: 55
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: forest_1
+    x: -50
+    y: 102
+    z: 43
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: forest_1
+    x: -62
+    y: 100
+    z: 41
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: forest_2
+    x: 38
+    y: 97
+    z: -66
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: forest_2
+    x: 34
+    y: 99
+    z: -71
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: forest_2
+    x: 27
+    y: 101
+    z: -63
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: forest_3
+    x: 95
+    y: 95
+    z: 14
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: forest_3
+    x: 91
+    y: 94
+    z: 10
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: forest_3
+    x: 89
+    y: 95
+    z: 20
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: forest_4
+    x: -28
+    y: 94
+    z: 135
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: forest_4
+    x: -22
+    y: 95
+    z: 130
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: forest_4
+    x: -16
+    y: 98
+    z: 120
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: forest_5
+    x: 67
+    y: 95
+    z: 100
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: forest_5
+    x: 70
+    y: 96
+    z: 86
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: forest_5
+    x: 50
+    y: 94
+    z: 112
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  wolf:
+  - habitat: grey_1
+    x: -368
+    y: 133
+    z: -289
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: grey_1
+    x: -382
+    y: 122
+    z: -306
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: grey_1
+    x: -389
+    y: 127
+    z: -289
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: grey_1
+    x: -368
+    y: 133
+    z: -296
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: grey_2
+    x: -201
+    y: 144
+    z: -323
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: grey_2
+    x: -208
+    y: 146
+    z: -324
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: grey_2
+    x: -217
+    y: 144
+    z: -340
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: grey_2
+    x: -205
+    y: 145
+    z: -332
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: grey_3
+    x: -330
+    y: 135
+    z: -133
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: grey_3
+    x: -325
+    y: 135
+    z: -141
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: grey_3
+    x: -331
+    y: 135
+    z: -135
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: grey_3
+    x: -317
+    y: 133
+    z: -131
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: grey_4
+    x: -260
+    y: 164
+    z: -240
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: true
+  - habitat: grey_4
+    x: -248
+    y: 159
+    z: -226
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: grey_4
+    x: -250
+    y: 159
+    z: -220
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  - habitat: grey_4
+    x: -257
+    y: 163
+    z: -228
+    mode: ground
+    range: 24
+    respawn_seconds: 300
+    rare_allowed: false
+  eagle:
+  - habitat: cliff_1
+    x: 153
+    y: 176
+    z: -335
+    mode: perch
+    range: 30
+    respawn_seconds: 420
+    rare_allowed: true
+  - habitat: cliff_1
+    x: 157
+    y: 181
+    z: -332
+    mode: perch
+    range: 30
+    respawn_seconds: 420
+    rare_allowed: false
+  - habitat: cliff_2
+    x: 232
+    y: 246
+    z: -373
+    mode: perch
+    range: 30
+    respawn_seconds: 420
+    rare_allowed: true
+  - habitat: cliff_2
+    x: 236
+    y: 251
+    z: -370
+    mode: perch
+    range: 30
+    respawn_seconds: 420
+    rare_allowed: false
+  - habitat: cliff_3
+    x: 204
+    y: 231
+    z: -320
+    mode: perch
+    range: 30
+    respawn_seconds: 420
+    rare_allowed: true
+  - habitat: cliff_3
+    x: 208
+    y: 226
+    z: -317
+    mode: perch
+    range: 30
+    respawn_seconds: 420
+    rare_allowed: false
+  - habitat: cliff_4
+    x: 270
+    y: 194
+    z: -250
+    mode: perch
+    range: 30
+    respawn_seconds: 420
+    rare_allowed: true
+  - habitat: cliff_4
+    x: 274
+    y: 196
+    z: -247
+    mode: perch
+    range: 30
+    respawn_seconds: 420
+    rare_allowed: false
+  - habitat: cliff_5
+    x: 255
+    y: 221
+    z: -395
+    mode: perch
+    range: 30
+    respawn_seconds: 420
+    rare_allowed: true
+  - habitat: cliff_5
+    x: 259
+    y: 216
+    z: -392
+    mode: perch
+    range: 30
+    respawn_seconds: 420
+    rare_allowed: false
+  shark:
+  - habitat: sea_1
+    x: 269
+    y: 44
+    z: 54
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: true
+    depth: 36
+  - habitat: sea_1
+    x: 212
+    y: 48
+    z: 99
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 27
+  - habitat: sea_1
+    x: 193
+    y: 53
+    z: 42
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 17
+  - habitat: sea_1
+    x: 292
+    y: 45
+    z: 114
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 34
+  - habitat: sea_1
+    x: 183
+    y: 55
+    z: 15
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 13
+  - habitat: sea_2
+    x: 270
+    y: 41
+    z: 209
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: true
+    depth: 41
+  - habitat: sea_2
+    x: 246
+    y: 41
+    z: 282
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 41
+  - habitat: sea_2
+    x: 223
+    y: 41
+    z: 220
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 41
+  - habitat: sea_2
+    x: 211
+    y: 42
+    z: 221
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 40
+  - habitat: sea_2
+    x: 191
+    y: 42
+    z: 275
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 40
+  - habitat: sea_3
+    x: 70
+    y: 41
+    z: 402
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: true
+    depth: 41
+  - habitat: sea_3
+    x: 114
+    y: 42
+    z: 356
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 39
+  - habitat: sea_3
+    x: 69
+    y: 41
+    z: 336
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 41
+  - habitat: sea_3
+    x: 55
+    y: 54
+    z: 427
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 16
+  - habitat: sea_3
+    x: 37
+    y: 43
+    z: 417
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 37
+  - habitat: sea_4
+    x: -40
+    y: 42
+    z: 394
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: true
+    depth: 40
+  - habitat: sea_4
+    x: -148
+    y: 49
+    z: 447
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 25
+  - habitat: sea_4
+    x: -115
+    y: 42
+    z: 355
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 39
+  - habitat: sea_4
+    x: -131
+    y: 49
+    z: 438
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 25
+  - habitat: sea_4
+    x: -81
+    y: 41
+    z: 382
+    mode: water
+    range: 40
+    respawn_seconds: 360
+    rare_allowed: false
+    depth: 41

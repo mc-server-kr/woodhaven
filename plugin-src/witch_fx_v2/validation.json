@@ -1,0 +1,10 @@
+{
+  "groups": 36,
+  "total_cubes": 720,
+  "max_group_cubes": 50,
+  "raw_and_json_bounds": "PASS",
+  "textures": 2,
+  "texture_resolution": 128,
+  "rotations": "0 only",
+  "in_game_test": "NOT RUN"
+}

@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "name": "shotgun_shell",
+  "label": "산탄",
+  "cubes": 12,
+  "bounds": {
+    "min": [
+      5.45,
+      0,
+      5.45
+    ],
+    "max": [
+      10.55,
+      15.219999999999999,
+      10.55
+    ]
+  },
+  "groups": [
+    {
+      "name": "case",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "hull",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "mark",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        10,
+        11
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 0,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "ammo",
+  "design_note": "게임용 산탄총 탄약. 붉은 탄피와 황동 바닥."
+}

@@ -1,0 +1,492 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "witch_moonfall_light_pillar",
+  "model_identifier": "witch_moonfall_light_pillar",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "light_pillar__pillar_core",
+      "uuid": "00cb12cc-c810-405f-8699-991fed229ff0",
+      "type": "cube",
+      "from": [
+        7.4,
+        0,
+        7.4
+      ],
+      "to": [
+        8.6,
+        28,
+        8.6
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            5,
+            58
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            9,
+            2,
+            12,
+            58
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            16,
+            2,
+            19,
+            58
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            23,
+            2,
+            26,
+            58
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            30,
+            2,
+            33,
+            5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            37,
+            2,
+            40,
+            5
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "light_pillar__beam0",
+      "uuid": "65856d47-074c-40e8-881c-650b7e21fcd5",
+      "type": "cube",
+      "from": [
+        5.575,
+        1,
+        7.775
+      ],
+      "to": [
+        6.0249999999999995,
+        27,
+        8.225
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            44,
+            2,
+            46,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            50,
+            2,
+            52,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            56,
+            2,
+            58,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            62,
+            2,
+            64,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            68,
+            2,
+            70,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            74,
+            2,
+            76,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "light_pillar__beam1",
+      "uuid": "9aa12a0e-073c-4103-a9a2-b9261bbf045d",
+      "type": "cube",
+      "from": [
+        9.975,
+        1,
+        7.775
+      ],
+      "to": [
+        10.424999999999999,
+        27,
+        8.225
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            2,
+            82,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            86,
+            2,
+            88,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            92,
+            2,
+            94,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            98,
+            2,
+            100,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            104,
+            2,
+            106,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            110,
+            2,
+            112,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "light_pillar__beam2",
+      "uuid": "d507ef85-3b51-48c8-921c-3274a9af1616",
+      "type": "cube",
+      "from": [
+        7.775,
+        1,
+        5.575
+      ],
+      "to": [
+        8.225,
+        27,
+        6.0249999999999995
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            116,
+            2,
+            118,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            122,
+            2,
+            124,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            128,
+            2,
+            130,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            134,
+            2,
+            136,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            140,
+            2,
+            142,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            146,
+            2,
+            148,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "light_pillar__beam3",
+      "uuid": "b9c6990a-037f-4188-802a-9f2612854488",
+      "type": "cube",
+      "from": [
+        7.775,
+        1,
+        9.975
+      ],
+      "to": [
+        8.225,
+        27,
+        10.424999999999999
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            152,
+            2,
+            154,
+            54
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            158,
+            2,
+            160,
+            54
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            164,
+            2,
+            166,
+            54
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            170,
+            2,
+            172,
+            54
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            176,
+            2,
+            178,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            182,
+            2,
+            184,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "light_pillar",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "uuid": "3bda2f9b-c531-4761-b252-3d91d5df5627",
+      "children": [
+        "00cb12cc-c810-405f-8699-991fed229ff0",
+        "65856d47-074c-40e8-881c-650b7e21fcd5",
+        "9aa12a0e-073c-4103-a9a2-b9261bbf045d",
+        "d507ef85-3b51-48c8-921c-3274a9af1616",
+        "b9c6990a-037f-4188-802a-9f2612854488"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\moonlight_witch_skills_v1\\parts\\witch_moonfall_light_pillar\\witch_moonfall_light_pillar.png",
+      "name": "witch_moonfall_light_pillar.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "70070351-3ac4-4ce7-a7c4-f4ef5e8e1ef6",
+      "source": "data:image/png;base64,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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABcHPb/en+SThr3jmoAAAAASUVORK5CYII=",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}

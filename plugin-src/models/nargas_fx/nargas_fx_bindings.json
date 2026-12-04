@@ -1,0 +1,1046 @@
+{
+ "forward": "+Z",
+ "unit": "16px = 1 block",
+ "models": [
+  {
+   "model": "nfx_cannon_warning",
+   "label": "수압 포격 예고선",
+   "final_size_blocks": [
+    1.5,
+    0.1,
+    24
+   ],
+   "anchor_px": [
+    8,
+    0,
+    0
+   ],
+   "forward": "+Z",
+   "use": "바닥의 직선 예고선. 길이 24칸으로 늘려 쓰고 깜빡임",
+   "scale": [
+    1.5,
+    1,
+    24
+   ]
+  },
+  {
+   "model": "nfx_cannon_muzzle",
+   "label": "수압 포격 총구 물보라",
+   "final_size_blocks": [
+    2,
+    2,
+    2
+   ],
+   "anchor_px": [
+    8,
+    8,
+    8
+   ],
+   "forward": "+Z",
+   "use": "삼지창 끝에서 터지는 물보라 구",
+   "scale": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "model": "nfx_cannon_beam",
+   "label": "수압 포격 물대포 한 마디",
+   "final_size_blocks": [
+    2,
+    2,
+    6
+   ],
+   "anchor_px": [
+    8,
+    8,
+    0
+   ],
+   "forward": "+Z",
+   "use": "물대포 한 마디. 같은 모델을 +Z 방향으로 이어 붙여 쓴다",
+   "scale": [
+    2,
+    2,
+    6
+   ],
+   "tile_len_px": 16
+  },
+  {
+   "model": "nfx_cannon_impact",
+   "label": "수압 포격 착탄 물보라",
+   "final_size_blocks": [
+    3,
+    1,
+    3
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "맞은 자리 물보라. 반경 3칸으로 커지며 사라짐",
+   "scale": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "model": "nfx_vortex_mark",
+   "label": "소용돌이 예고 원",
+   "final_size_blocks": [
+    12,
+    0.1,
+    12
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "바닥 예고 원(안쪽으로 감기는 나선). 반경 6칸",
+   "scale": [
+    12,
+    1,
+    12
+   ]
+  },
+  {
+   "model": "nfx_vortex_a",
+   "label": "소용돌이 원판 A",
+   "final_size_blocks": [
+    12,
+    0.1,
+    12
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "납작한 원판. A와 B는 나선이 반대라 서로 반대로 돌리면 소용돌이로 보인다",
+   "scale": [
+    12,
+    1,
+    12
+   ],
+   "spin": "cw"
+  },
+  {
+   "model": "nfx_vortex_b",
+   "label": "소용돌이 원판 B",
+   "final_size_blocks": [
+    12,
+    0.1,
+    12
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "납작한 원판. A와 B는 나선이 반대라 서로 반대로 돌리면 소용돌이로 보인다",
+   "scale": [
+    12,
+    1,
+    12
+   ],
+   "spin": "ccw"
+  },
+  {
+   "model": "nfx_vortex_burst",
+   "label": "소용돌이 폭발 링",
+   "final_size_blocks": [
+    12,
+    2,
+    12
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "마지막 폭발 링. 반경 6칸까지 커지며 사라짐",
+   "scale": [
+    12,
+    2,
+    12
+   ]
+  },
+  {
+   "model": "nfx_summon_circle",
+   "label": "익사자 소환진",
+   "final_size_blocks": [
+    4,
+    0.1,
+    4
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "바닥 소환진. 작은 원 두 개가 물결 줄로 이어진다. 반경 2칸",
+   "scale": [
+    4,
+    1,
+    4
+   ]
+  },
+  {
+   "model": "nfx_summon_bubbles",
+   "label": "거품 기둥",
+   "final_size_blocks": [
+    2,
+    3,
+    2
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "바닥에서 올라오는 거품 기둥(크고 작은 거품)",
+   "scale": [
+    1.5,
+    6.0,
+    1.5
+   ]
+  },
+  {
+   "model": "nfx_pearl_red",
+   "label": "색의 진주 (red)",
+   "final_size_blocks": [
+    1,
+    1,
+    1
+   ],
+   "anchor_px": [
+    8,
+    8,
+    8
+   ],
+   "forward": "+Z",
+   "use": "받침대 위에 뜬 red 진주",
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "color": "red"
+  },
+  {
+   "model": "nfx_pearl_blue",
+   "label": "색의 진주 (blue)",
+   "final_size_blocks": [
+    1,
+    1,
+    1
+   ],
+   "anchor_px": [
+    8,
+    8,
+    8
+   ],
+   "forward": "+Z",
+   "use": "받침대 위에 뜬 blue 진주",
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "color": "blue"
+  },
+  {
+   "model": "nfx_pearl_green",
+   "label": "색의 진주 (green)",
+   "final_size_blocks": [
+    1,
+    1,
+    1
+   ],
+   "anchor_px": [
+    8,
+    8,
+    8
+   ],
+   "forward": "+Z",
+   "use": "받침대 위에 뜬 green 진주",
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "color": "green"
+  },
+  {
+   "model": "nfx_pearl_yellow",
+   "label": "색의 진주 (yellow)",
+   "final_size_blocks": [
+    1,
+    1,
+    1
+   ],
+   "anchor_px": [
+    8,
+    8,
+    8
+   ],
+   "forward": "+Z",
+   "use": "받침대 위에 뜬 yellow 진주",
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "color": "yellow"
+  },
+  {
+   "model": "nfx_pearl_hit",
+   "label": "진주 맞힘 번쩍임",
+   "final_size_blocks": [
+    2,
+    2,
+    2
+   ],
+   "anchor_px": [
+    8,
+    8,
+    8
+   ],
+   "forward": "+Z",
+   "use": "진주를 맞혔을 때 퍼지는 번쩍임(색은 서버가 입힌다)",
+   "scale": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "model": "nfx_pearl_pedestal",
+   "label": "진주 받침대",
+   "final_size_blocks": [
+    2,
+    2,
+    2
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "동서남북 진주 받침대(어두운 프리즈머린 기둥, 윗면이 오목하게 파임)",
+   "scale": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "model": "nfx_shield",
+   "label": "보호막",
+   "final_size_blocks": [
+    8,
+    8,
+    8
+   ],
+   "anchor_px": [
+    8,
+    8,
+    8
+   ],
+   "forward": "+Z",
+   "use": "보스를 감싸는 물결 격자 보호막(위선 5개, 가운데는 빛나는 룬 띠, 8방향 살과 교차 장식). 지름 8칸",
+   "scale": [
+    8.421052631578947,
+    8.421052631578947,
+    8.421052631578947
+   ]
+  },
+  {
+   "model": "nfx_shield_cracked",
+   "label": "보호막 (금간 상태)",
+   "final_size_blocks": [
+    8,
+    8,
+    8
+   ],
+   "anchor_px": [
+    8,
+    8,
+    8
+   ],
+   "forward": "+Z",
+   "use": "진주를 한 번 맞혔을 때(살이 끊기고 앞쪽에 흰 금이 번쩍임)",
+   "scale": [
+    8.421052631578947,
+    8.421052631578947,
+    8.421052631578947
+   ]
+  },
+  {
+   "model": "nfx_shield_break",
+   "label": "보호막 깨짐 파편",
+   "final_size_blocks": [
+    8,
+    8,
+    8
+   ],
+   "anchor_px": [
+    8,
+    8,
+    8
+   ],
+   "forward": "+Z",
+   "use": "보호막이 깨져 흩어지는 파편(바깥으로 퍼지며 사라짐)",
+   "scale": [
+    8.421052631578947,
+    8.421052631578947,
+    8.421052631578947
+   ]
+  },
+  {
+   "model": "nfx_color_mark",
+   "label": "정답 색 표식",
+   "final_size_blocks": [
+    1.5,
+    1.5,
+    0.15
+   ],
+   "anchor_px": [
+    8,
+    8,
+    8
+   ],
+   "forward": "+Z",
+   "use": "보스 머리 위 정답 색 표식(속이 빈 마름모 틀, 색은 서버가 입힌다)",
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "tint": true
+  },
+  {
+   "model": "nfx_thunder_mark",
+   "label": "낙뢰 표식",
+   "final_size_blocks": [
+    6,
+    0.1,
+    6
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "바닥 원 표식(번개 문양과 물결). 반경 3칸",
+   "scale": [
+    6,
+    1,
+    6
+   ]
+  },
+  {
+   "model": "nfx_thunder_bolt",
+   "label": "낙뢰 기둥",
+   "final_size_blocks": [
+    1.6,
+    10,
+    1.6
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "낙뢰 기둥(지그재그 번개). 높이 10칸",
+   "scale": [
+    1.6,
+    10,
+    1.6
+   ]
+  },
+  {
+   "model": "nfx_thunder_impact",
+   "label": "낙뢰 충격 링과 균열",
+   "final_size_blocks": [
+    6,
+    0.2,
+    6
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "번개가 닿은 자리의 충격 링과 균열. 반경 3칸",
+   "scale": [
+    6,
+    1,
+    6
+   ]
+  },
+  {
+   "model": "nfx_cage",
+   "label": "물감옥",
+   "final_size_blocks": [
+    2.5,
+    3,
+    2.5
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "플레이어를 가두는 물감옥(룬 받침 위 8기둥, 물 띠 3겹, 위로 모이는 창살과 꼭대기 구슬, 안쪽 거품). 지름 2.5칸, 높이 3.4칸",
+   "scale": [
+    3.125,
+    3.0,
+    3.125
+   ]
+  },
+  {
+   "model": "nfx_cage_break",
+   "label": "물감옥 파열 거품",
+   "final_size_blocks": [
+    3,
+    3,
+    3
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "감옥이 풀리며 터지는 거품. 지름 3칸",
+   "scale": [
+    3.333333333333333,
+    3.0,
+    3.333333333333333
+   ]
+  },
+  {
+   "model": "nfx_clone_bubble",
+   "label": "분신 머리 위 거품 3개",
+   "final_size_blocks": [
+    1.2,
+    2,
+    1.2
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "진짜 분신 머리 위 거품 3개 묶음. 높이 2칸",
+   "scale": [
+    1.2,
+    2,
+    1.2
+   ]
+  },
+  {
+   "model": "nfx_clone_flicker",
+   "label": "가짜 분신 깜빡임 링",
+   "final_size_blocks": [
+    4,
+    1,
+    4
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "가짜 분신을 맞혔을 때 깜빡이는 물결 실루엣 링. 반경 2칸",
+   "scale": [
+    4.0,
+    1,
+    4.0
+   ]
+  },
+  {
+   "model": "nfx_fog",
+   "label": "물안개 덩어리",
+   "final_size_blocks": [
+    4,
+    2,
+    4
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "분신 구간에 깔리는 낮은 물안개 덩어리(선택). 지름 4칸",
+   "scale": [
+    4.0,
+    6.666666666666667,
+    4.0
+   ]
+  },
+  {
+   "model": "nfx_mirror_pillar",
+   "label": "거울 기둥",
+   "final_size_blocks": [
+    2,
+    4,
+    2
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "반사 물대포용 거울 기둥(정면 +Z에 은빛 반사면, 뒤는 어두운 프리즈머린). 폭 2칸 높이 4칸",
+   "scale": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "model": "nfx_mirror_lit",
+   "label": "거울 기둥 (번쩍임)",
+   "final_size_blocks": [
+    2,
+    4,
+    2
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "반사되는 순간 번쩍이는 거울 기둥",
+   "scale": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "model": "nfx_reflect_beam",
+   "label": "반사된 물대포 한 마디",
+   "final_size_blocks": [
+    2,
+    2,
+    6
+   ],
+   "anchor_px": [
+    8,
+    8,
+    0
+   ],
+   "forward": "+Z",
+   "use": "거울에 튕겨 나온 물대포 한 마디(수압 포격과 같은 규격, 은빛). +Z로 이어 붙인다",
+   "scale": [
+    2,
+    2,
+    6
+   ],
+   "tile_len_px": 16
+  },
+  {
+   "model": "nfx_stun_stars",
+   "label": "그로기 별과 물방울",
+   "final_size_blocks": [
+    3,
+    1,
+    3
+   ],
+   "anchor_px": [
+    8,
+    8,
+    8
+   ],
+   "forward": "+Z",
+   "use": "그로기 때 머리 위를 도는 별과 물방울. 코드가 돌린다",
+   "scale": [
+    3.0,
+    1,
+    3.0
+   ]
+  },
+  {
+   "model": "nfx_tide_surface",
+   "label": "수면 한 칸 판",
+   "final_size_blocks": [
+    6,
+    0.1,
+    6
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "수면 한 칸 판(이어 붙여도 어긋나지 않는 반복 무늬). 폭 6칸",
+   "scale": [
+    6,
+    1,
+    6
+   ],
+   "tile": "seamless"
+  },
+  {
+   "model": "nfx_tide_edge",
+   "label": "수면 가장자리 파도 마루",
+   "final_size_blocks": [
+    6,
+    1,
+    1
+   ],
+   "anchor_px": [
+    0,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "수면 가장자리 파도 마루(거품 띠). X 방향으로 이어 붙여 원형 담 안쪽을 따라 배치. 길이 6칸",
+   "scale": [
+    6,
+    1,
+    1
+   ],
+   "tile": "seamless_x"
+  },
+  {
+   "model": "nfx_wave_crest",
+   "label": "솟는 큰 파도",
+   "final_size_blocks": [
+    8,
+    8,
+    2
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "물이 차오를 때 한 번 솟았다 가라앉는 큰 파도(선택). 폭 8칸",
+   "scale": [
+    8.0,
+    8.0,
+    2
+   ]
+  },
+  {
+   "model": "nfx_heart",
+   "label": "심해의 심장",
+   "final_size_blocks": [
+    3,
+    3,
+    3
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "바닥에서 박동하는 푸른 심장 수정(산호뿔이 감쌈). 서버가 박동(확대 축소)시킨다. 높이 3칸",
+   "scale": [
+    3,
+    3.333333333333333,
+    3
+   ]
+  },
+  {
+   "model": "nfx_heart_cracked_1",
+   "label": "심해의 심장 (금 1단계)",
+   "final_size_blocks": [
+    3,
+    3,
+    3
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "한 번 맞은 상태: 균열 5개",
+   "scale": [
+    3,
+    3.333333333333333,
+    3
+   ]
+  },
+  {
+   "model": "nfx_heart_cracked_2",
+   "label": "심해의 심장 (금 2단계)",
+   "final_size_blocks": [
+    3,
+    3,
+    3
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "두 번 맞은 상태: 균열 14개",
+   "scale": [
+    3,
+    3.333333333333333,
+    3
+   ]
+  },
+  {
+   "model": "nfx_heart_break",
+   "label": "심장 파편",
+   "final_size_blocks": [
+    4,
+    3,
+    4
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "부서져 흩어지는 심장 파편. 지름 4칸",
+   "scale": [
+    4.0,
+    3.333333333333333,
+    4.0
+   ]
+  },
+  {
+   "model": "nfx_air_column",
+   "label": "공기 방울 기둥",
+   "final_size_blocks": [
+    1.4,
+    4,
+    1.4
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "위로 오르는 큰·작은 공기 방울 기둥. 높이 4칸",
+   "scale": [
+    2.3333333333333335,
+    4.0,
+    2.3333333333333335
+   ]
+  },
+  {
+   "model": "nfx_clock_ring",
+   "label": "조수 시계 고리",
+   "final_size_blocks": [
+    4,
+    1,
+    4
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "보스 머리 위 조수 시계 고리(눈금 30개, 5칸마다 큰 눈금). 지름 4칸",
+   "scale": [
+    4.0,
+    1,
+    4.0
+   ]
+  },
+  {
+   "model": "nfx_clock_hand",
+   "label": "조수 시계 바늘",
+   "final_size_blocks": [
+    0.2,
+    0.1,
+    2
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "조수 시계 바늘(+Z가 가리키는 쪽, 회전 중심은 모델 가운데). 길이 2칸",
+   "scale": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "model": "nfx_pressure_ring",
+   "label": "수압 링",
+   "final_size_blocks": [
+    3,
+    0.1,
+    3
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "물속에 오래 있는 플레이어 발밑 수압 링(선택, 단계마다 색이 진해짐은 서버가 처리). 반경 1.5칸",
+   "scale": [
+    3,
+    1,
+    3
+   ]
+  },
+  {
+   "model": "nfx_phase_ripple",
+   "label": "페이즈 전환 충격파",
+   "final_size_blocks": [
+    24,
+    0.2,
+    24
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "가운데에서 바깥으로 퍼지는 넓은 물결 링. 반경 12칸",
+   "scale": [
+    24.0,
+    1,
+    24.0
+   ]
+  },
+  {
+   "model": "nfx_altar_crack",
+   "label": "제단 균열과 구멍",
+   "final_size_blocks": [
+    8,
+    0.1,
+    8
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "2→3 전환, 제단 둘레의 방사형 균열과 아래에서 푸른 빛이 새는 구멍. 반경 4칸",
+   "scale": [
+    8,
+    1,
+    8
+   ]
+  },
+  {
+   "model": "nfx_death_bubbles",
+   "label": "처치 물거품",
+   "final_size_blocks": [
+    4,
+    6,
+    4
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "처치 때 물거품이 되어 가라앉는 크고 작은 거품 덩어리. 높이 6칸",
+   "scale": [
+    4.0,
+    6.0,
+    4.0
+   ]
+  },
+  {
+   "model": "nfx_entrance_seal",
+   "label": "입구 물 장막",
+   "final_size_blocks": [
+    4,
+    5,
+    1
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "입장 시 입구를 막는 세로로 흐르는 물 커튼(위쪽에 거품). 폭 4칸 높이 5칸",
+   "scale": [
+    4.0,
+    4.0,
+    1
+   ]
+  },
+  {
+   "model": "nfx_droplet",
+   "label": "물방울 (날아가는 탄)",
+   "final_size_blocks": [
+    1.2,
+    1.2,
+    1.4
+   ],
+   "anchor_px": [
+    8,
+    8,
+    8
+   ],
+   "forward": "+Z",
+   "use": "날아가는 물방울 탄(앞이 둥글고 꼬리가 뾰족, 흰 하이라이트). 모델 +Z 가 진행 방향. 길이 1.4칸",
+   "scale": [
+    1.4,
+    1.4,
+    1.4
+   ]
+  },
+  {
+   "model": "nfx_droplet_splash",
+   "label": "물방울 터짐",
+   "final_size_blocks": [
+    1.6,
+    1.6,
+    1.6
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "물방울이 터질 때 튀는 물 왕관(바닥 고리, 가운데 물기둥, 8갈래 물줄기). 지름 1.6칸",
+   "scale": [
+    1.6,
+    1.6,
+    1.6
+   ]
+  }
+ ]
+}

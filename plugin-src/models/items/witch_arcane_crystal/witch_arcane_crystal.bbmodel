@@ -1,0 +1,2152 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "witch_arcane_crystal",
+  "model_identifier": "witch_arcane_crystal",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "arcane_crystal0",
+      "uuid": "3978c6f4-f2b8-4fc2-bf22-cfb94aef5e4a",
+      "type": "cube",
+      "from": [
+        6.5375,
+        0,
+        6.9875
+      ],
+      "to": [
+        9.4625,
+        2.6999999999999997,
+        9.0125
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            8,
+            8
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            2,
+            18,
+            8
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            22,
+            2,
+            27,
+            8
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            31,
+            2,
+            36,
+            8
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            40,
+            2,
+            46,
+            7
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            2,
+            56,
+            7
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_crystal1",
+      "uuid": "43e6566f-567f-4741-a2d2-75965cb1faf9",
+      "type": "cube",
+      "from": [
+        5.4975000000000005,
+        2.6999999999999997,
+        6.2675
+      ],
+      "to": [
+        10.5025,
+        5.9399999999999995,
+        9.7325
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            60,
+            2,
+            71,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            75,
+            2,
+            86,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            90,
+            2,
+            97,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            101,
+            2,
+            108,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            112,
+            2,
+            123,
+            9
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            127,
+            2,
+            138,
+            9
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_crystal2",
+      "uuid": "8395363c-b6df-4938-b183-91bf173284b6",
+      "type": "cube",
+      "from": [
+        4.75,
+        5.94,
+        5.75
+      ],
+      "to": [
+        11.25,
+        12.06,
+        10.25
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            142,
+            2,
+            155,
+            15
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            159,
+            2,
+            172,
+            15
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            176,
+            2,
+            185,
+            15
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            189,
+            2,
+            198,
+            15
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            202,
+            2,
+            215,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            219,
+            2,
+            232,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_crystal3",
+      "uuid": "ffead090-9acf-4327-a0d5-d2a355ae5aed",
+      "type": "cube",
+      "from": [
+        5.4975000000000005,
+        12.06,
+        6.2675
+      ],
+      "to": [
+        10.5025,
+        15.3,
+        9.7325
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            236,
+            2,
+            247,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            251,
+            2,
+            262,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            266,
+            2,
+            273,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            277,
+            2,
+            284,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            288,
+            2,
+            299,
+            9
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            303,
+            2,
+            314,
+            9
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_crystal4",
+      "uuid": "c1d4f19c-1b7a-40e7-8836-e586aae23f74",
+      "type": "cube",
+      "from": [
+        6.5375,
+        15.299999999999999,
+        6.9875
+      ],
+      "to": [
+        9.4625,
+        18.0,
+        9.0125
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            318,
+            2,
+            324,
+            8
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            328,
+            2,
+            334,
+            8
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            338,
+            2,
+            343,
+            8
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            347,
+            2,
+            352,
+            8
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            356,
+            2,
+            362,
+            7
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            366,
+            2,
+            372,
+            7
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_shard-10",
+      "uuid": "1fc81185-9bf2-44af-abb7-63b1a003b546",
+      "type": "cube",
+      "from": [
+        3.9375,
+        1,
+        7.4825
+      ],
+      "to": [
+        5.0625,
+        2.05,
+        8.5175
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            376,
+            2,
+            379,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            383,
+            2,
+            386,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            390,
+            2,
+            393,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            397,
+            2,
+            400,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            404,
+            2,
+            407,
+            5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            411,
+            2,
+            414,
+            5
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_shard-11",
+      "uuid": "8afb619c-fc22-43db-b23e-8e6cb5f6eb89",
+      "type": "cube",
+      "from": [
+        3.5375,
+        2.05,
+        7.1145
+      ],
+      "to": [
+        5.4625,
+        3.3099999999999996,
+        8.8855
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            418,
+            2,
+            422,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            426,
+            2,
+            430,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            434,
+            2,
+            438,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            442,
+            2,
+            446,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            450,
+            2,
+            454,
+            6
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            458,
+            2,
+            462,
+            6
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_shard-12",
+      "uuid": "f5c52667-232f-4a3a-b569-b7843532c5ca",
+      "type": "cube",
+      "from": [
+        3.25,
+        3.31,
+        6.85
+      ],
+      "to": [
+        5.75,
+        5.69,
+        9.15
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            466,
+            2,
+            471,
+            7
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            475,
+            2,
+            480,
+            7
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            484,
+            2,
+            489,
+            7
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            493,
+            2,
+            498,
+            7
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            502,
+            2,
+            507,
+            7
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            19,
+            7,
+            24
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_shard-13",
+      "uuid": "d2215f72-a574-4ceb-a4a5-8456d89179be",
+      "type": "cube",
+      "from": [
+        3.5375,
+        5.69,
+        7.1145
+      ],
+      "to": [
+        5.4625,
+        6.95,
+        8.8855
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            11,
+            19,
+            15,
+            22
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            19,
+            19,
+            23,
+            22
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            27,
+            19,
+            31,
+            22
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            35,
+            19,
+            39,
+            22
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            43,
+            19,
+            47,
+            23
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            51,
+            19,
+            55,
+            23
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_shard-14",
+      "uuid": "fe9cd8ba-92f0-4b8b-a7c2-0b0c4786d006",
+      "type": "cube",
+      "from": [
+        3.9375,
+        6.95,
+        7.4825
+      ],
+      "to": [
+        5.0625,
+        8.0,
+        8.5175
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            59,
+            19,
+            62,
+            22
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            66,
+            19,
+            69,
+            22
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            73,
+            19,
+            76,
+            22
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            19,
+            83,
+            22
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            87,
+            19,
+            90,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            94,
+            19,
+            97,
+            22
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "silver_binding-1",
+      "uuid": "c93a9d3f-34fd-4489-a3d7-617a2d06bd84",
+      "type": "cube",
+      "from": [
+        4.95,
+        5,
+        5.6
+      ],
+      "to": [
+        5.45,
+        11,
+        10.4
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            101,
+            19,
+            103,
+            31
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            107,
+            19,
+            109,
+            31
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            113,
+            19,
+            123,
+            31
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            127,
+            19,
+            137,
+            31
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            141,
+            19,
+            143,
+            29
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            147,
+            19,
+            149,
+            29
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_shard10",
+      "uuid": "890f238d-17c6-47fb-939c-6f1627671f7e",
+      "type": "cube",
+      "from": [
+        10.9375,
+        1,
+        7.4825
+      ],
+      "to": [
+        12.0625,
+        2.65,
+        8.5175
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            153,
+            19,
+            156,
+            23
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            160,
+            19,
+            163,
+            23
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            167,
+            19,
+            170,
+            23
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            174,
+            19,
+            177,
+            23
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            181,
+            19,
+            184,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            188,
+            19,
+            191,
+            22
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_shard11",
+      "uuid": "745a325f-7240-4e7d-973d-31b044d4a112",
+      "type": "cube",
+      "from": [
+        10.5375,
+        2.65,
+        7.1145
+      ],
+      "to": [
+        12.4625,
+        4.63,
+        8.8855
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            195,
+            19,
+            199,
+            23
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            203,
+            19,
+            207,
+            23
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            211,
+            19,
+            215,
+            23
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            219,
+            19,
+            223,
+            23
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            227,
+            19,
+            231,
+            23
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            235,
+            19,
+            239,
+            23
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_shard12",
+      "uuid": "a46e2e61-92d6-482d-8f5b-cf6669fed349",
+      "type": "cube",
+      "from": [
+        10.25,
+        4.630000000000001,
+        6.85
+      ],
+      "to": [
+        12.75,
+        8.370000000000001,
+        9.15
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            243,
+            19,
+            248,
+            27
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            252,
+            19,
+            257,
+            27
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            261,
+            19,
+            266,
+            27
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            270,
+            19,
+            275,
+            27
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            279,
+            19,
+            284,
+            24
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            288,
+            19,
+            293,
+            24
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_shard13",
+      "uuid": "2dd1d7c3-db1a-4e76-8ca5-e0f1e444ed79",
+      "type": "cube",
+      "from": [
+        10.5375,
+        8.370000000000001,
+        7.1145
+      ],
+      "to": [
+        12.4625,
+        10.350000000000001,
+        8.8855
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            297,
+            19,
+            301,
+            23
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            305,
+            19,
+            309,
+            23
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            313,
+            19,
+            317,
+            23
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            321,
+            19,
+            325,
+            23
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            329,
+            19,
+            333,
+            23
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            337,
+            19,
+            341,
+            23
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "arcane_shard14",
+      "uuid": "cd28893e-3c02-42e1-a3bf-b5743cce0c0e",
+      "type": "cube",
+      "from": [
+        10.9375,
+        10.35,
+        7.4825
+      ],
+      "to": [
+        12.0625,
+        12.0,
+        8.5175
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            345,
+            19,
+            348,
+            23
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            352,
+            19,
+            355,
+            23
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            359,
+            19,
+            362,
+            23
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            366,
+            19,
+            369,
+            23
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            373,
+            19,
+            376,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            380,
+            19,
+            383,
+            22
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "silver_binding1",
+      "uuid": "598ff0a7-d51d-487b-bf7a-543f17fc3894",
+      "type": "cube",
+      "from": [
+        10.55,
+        5,
+        5.6
+      ],
+      "to": [
+        11.05,
+        11,
+        10.4
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            387,
+            19,
+            389,
+            31
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            393,
+            19,
+            395,
+            31
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            399,
+            19,
+            409,
+            31
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            413,
+            19,
+            423,
+            31
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            427,
+            19,
+            429,
+            29
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            433,
+            19,
+            435,
+            29
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "lunar_signature_-2_0",
+      "uuid": "5db99576-c50c-4972-ae87-ffe4127f25c8",
+      "type": "cube",
+      "from": [
+        6.375,
+        7.7,
+        5.4750000000000005
+      ],
+      "to": [
+        7.675000000000001,
+        8.3305,
+        5.825
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            439,
+            19,
+            442,
+            21
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            446,
+            19,
+            449,
+            21
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            453,
+            19,
+            455,
+            21
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            459,
+            19,
+            461,
+            21
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            465,
+            19,
+            468,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            472,
+            19,
+            475,
+            21
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "lunar_signature_-1_0",
+      "uuid": "88131f93-4a8d-4a4a-bd38-c6e2607c1af3",
+      "type": "cube",
+      "from": [
+        6.375,
+        8.35,
+        5.4750000000000005
+      ],
+      "to": [
+        7.675000000000001,
+        8.9805,
+        5.825
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            479,
+            19,
+            482,
+            21
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            486,
+            19,
+            489,
+            21
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            493,
+            19,
+            495,
+            21
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            499,
+            19,
+            501,
+            21
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            505,
+            19,
+            508,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            2,
+            35,
+            5,
+            37
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "lunar_signature_0_0",
+      "uuid": "0e2c6ec6-f380-4e8a-bac3-1ede556e3326",
+      "type": "cube",
+      "from": [
+        6.375,
+        9.0,
+        5.4750000000000005
+      ],
+      "to": [
+        7.025,
+        9.6305,
+        5.825
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            9,
+            35,
+            11,
+            37
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            15,
+            35,
+            17,
+            37
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            21,
+            35,
+            23,
+            37
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            27,
+            35,
+            29,
+            37
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            33,
+            35,
+            35,
+            37
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            39,
+            35,
+            41,
+            37
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "lunar_signature_1_0",
+      "uuid": "80855b04-4b25-4b53-9f52-ce834dca7da4",
+      "type": "cube",
+      "from": [
+        6.375,
+        9.65,
+        5.4750000000000005
+      ],
+      "to": [
+        7.675000000000001,
+        10.2805,
+        5.825
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            45,
+            35,
+            48,
+            37
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            52,
+            35,
+            55,
+            37
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            59,
+            35,
+            61,
+            37
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            65,
+            35,
+            67,
+            37
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            71,
+            35,
+            74,
+            37
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            78,
+            35,
+            81,
+            37
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "lunar_signature_2_0",
+      "uuid": "26f684e2-a9b3-44dc-b159-e1daceb6137e",
+      "type": "cube",
+      "from": [
+        6.375,
+        10.3,
+        5.4750000000000005
+      ],
+      "to": [
+        7.675000000000001,
+        10.9305,
+        5.825
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            85,
+            35,
+            88,
+            37
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            92,
+            35,
+            95,
+            37
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            99,
+            35,
+            101,
+            37
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            105,
+            35,
+            107,
+            37
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            111,
+            35,
+            114,
+            37
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            118,
+            35,
+            121,
+            37
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "tip_star_v",
+      "uuid": "b45efd99-1e0d-438a-a484-faf25c4aed7a",
+      "type": "cube",
+      "from": [
+        7.86,
+        19.2,
+        7.825
+      ],
+      "to": [
+        8.14,
+        20.8,
+        8.175
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            125,
+            35,
+            127,
+            39
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            131,
+            35,
+            133,
+            39
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            137,
+            35,
+            139,
+            39
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            143,
+            35,
+            145,
+            39
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            149,
+            35,
+            151,
+            37
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            155,
+            35,
+            157,
+            37
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "tip_star_h",
+      "uuid": "42a73e13-b9e7-4e02-80d3-9d2475b2eea7",
+      "type": "cube",
+      "from": [
+        7.359999999999999,
+        19.88,
+        7.855
+      ],
+      "to": [
+        8.64,
+        20.119999999999997,
+        8.145
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            161,
+            35,
+            164,
+            37
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            168,
+            35,
+            171,
+            37
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            175,
+            35,
+            177,
+            37
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            181,
+            35,
+            183,
+            37
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            187,
+            35,
+            190,
+            37
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            194,
+            35,
+            197,
+            37
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "crystal",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "uuid": "3023ac75-2b35-4587-bfd7-838ac3fa0412",
+      "children": [
+        "3978c6f4-f2b8-4fc2-bf22-cfb94aef5e4a",
+        "43e6566f-567f-4741-a2d2-75965cb1faf9",
+        "8395363c-b6df-4938-b183-91bf173284b6",
+        "ffead090-9acf-4327-a0d5-d2a355ae5aed",
+        "c1d4f19c-1b7a-40e7-8836-e586aae23f74"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    },
+    {
+      "name": "shards",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "uuid": "877c1352-ebab-4c40-8743-063897775ebf",
+      "children": [
+        "1fc81185-9bf2-44af-abb7-63b1a003b546",
+        "8afb619c-fc22-43db-b23e-8e6cb5f6eb89",
+        "f5c52667-232f-4a3a-b569-b7843532c5ca",
+        "d2215f72-a574-4ceb-a4a5-8456d89179be",
+        "fe9cd8ba-92f0-4b8b-a7c2-0b0c4786d006",
+        "890f238d-17c6-47fb-939c-6f1627671f7e",
+        "745a325f-7240-4e7d-973d-31b044d4a112",
+        "a46e2e61-92d6-482d-8f5b-cf6669fed349",
+        "2dd1d7c3-db1a-4e76-8ca5-e0f1e444ed79",
+        "cd28893e-3c02-42e1-a3bf-b5743cce0c0e"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    },
+    {
+      "name": "bands",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "uuid": "9525d978-7275-413a-a979-0ec46aa10cc7",
+      "children": [
+        "c93a9d3f-34fd-4489-a3d7-617a2d06bd84",
+        "598ff0a7-d51d-487b-bf7a-543f17fc3894"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    },
+    {
+      "name": "seal",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "uuid": "0822718f-7a38-49f1-92d8-4d9413ddc294",
+      "children": [
+        "5db99576-c50c-4972-ae87-ffe4127f25c8",
+        "88131f93-4a8d-4a4a-bd38-c6e2607c1af3",
+        "0e2c6ec6-f380-4e8a-bac3-1ede556e3326",
+        "80855b04-4b25-4b53-9f52-ce834dca7da4",
+        "26f684e2-a9b3-44dc-b159-e1daceb6137e",
+        "b45efd99-1e0d-438a-a484-faf25c4aed7a",
+        "42a73e13-b9e7-4e02-80d3-9d2475b2eea7"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\woodhaven_boss_materials_v2\\witch_arcane_crystal\\witch_arcane_crystal.png",
+      "name": "witch_arcane_crystal.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "86048dc2-ab5d-42c1-9c9b-c82fcc2d446b",
+      "source": "data:image/png;base64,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",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}

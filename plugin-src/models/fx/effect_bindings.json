@@ -1,0 +1,603 @@
+{
+  "coordinate_units_per_block": 16,
+  "transform_formula": "world = target + yaw_rotation * (local - anchor) * scale / 16",
+  "rendering_note": "Static models only. Server must animate, schedule, remove and apply gameplay effects.",
+  "effects": {
+    "forest_breath": {
+      "skill": "숲의 숨결",
+      "weapon": "숲지기의 검",
+      "anchor": [
+        8,
+        0,
+        8
+      ],
+      "forward": "-Z",
+      "static_model": true,
+      "range_kind": "radius",
+      "range_blocks": 4,
+      "max_range_blocks": 6,
+      "nominal_radius_units": 16,
+      "groups": {
+        "leaves_01": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "forest_breath_leaves_01"
+        },
+        "leaves_02": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "forest_breath_leaves_02"
+        },
+        "leaves_03": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "forest_breath_leaves_03"
+        },
+        "leaves_04": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "forest_breath_leaves_04"
+        },
+        "leaves_05": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "forest_breath_leaves_05"
+        },
+        "leaves_06": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "forest_breath_leaves_06"
+        },
+        "leaves_07": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "forest_breath_leaves_07"
+        },
+        "leaves_08": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "forest_breath_leaves_08"
+        },
+        "healing_ring": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "forest_breath_healing_ring"
+        },
+        "motes": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "forest_breath_motes"
+        }
+      },
+      "measured_visual_radius_units": 15.7176,
+      "scale_for_base_radius": 4.0719,
+      "scale_for_max_radius": 6.1078
+    },
+    "ground_slam": {
+      "skill": "내려찍기",
+      "weapon": "벌목꾼의 대도끼",
+      "anchor": [
+        8,
+        0,
+        22
+      ],
+      "forward": "-Z",
+      "static_model": true,
+      "range_kind": "forward_reach",
+      "range_blocks": 3.5,
+      "nominal_reach_units": 28,
+      "groups": {
+        "crack_01": {
+          "origin": [
+            8,
+            0,
+            22
+          ],
+          "part_id": "ground_slam_crack_01"
+        },
+        "crack_02": {
+          "origin": [
+            8,
+            0,
+            22
+          ],
+          "part_id": "ground_slam_crack_02"
+        },
+        "crack_03": {
+          "origin": [
+            8,
+            0,
+            22
+          ],
+          "part_id": "ground_slam_crack_03"
+        },
+        "crack_04": {
+          "origin": [
+            8,
+            0,
+            22
+          ],
+          "part_id": "ground_slam_crack_04"
+        },
+        "debris": {
+          "origin": [
+            8,
+            0,
+            22
+          ],
+          "part_id": "ground_slam_debris"
+        }
+      },
+      "measured_visual_forward_reach_units": 27.85,
+      "scale_for_base_reach": 2.0108
+    },
+    "water_dash": {
+      "skill": "물살 돌진",
+      "weapon": "호숫가 작살",
+      "anchor": [
+        8,
+        4,
+        -10
+      ],
+      "forward": "-Z",
+      "static_model": true,
+      "range_kind": "trail",
+      "underwater_dash_multiplier": 2,
+      "range_note": "돌진 거리 수치 미제공. 모델을 늘려 피해 범위를 정하지 말고 실제 이동 궤적에 배치.",
+      "groups": {
+        "trail_01": {
+          "origin": [
+            8,
+            4,
+            -10
+          ],
+          "part_id": "water_dash_trail_01"
+        },
+        "trail_02": {
+          "origin": [
+            8,
+            4,
+            -10
+          ],
+          "part_id": "water_dash_trail_02"
+        },
+        "trail_03": {
+          "origin": [
+            8,
+            4,
+            -10
+          ],
+          "part_id": "water_dash_trail_03"
+        },
+        "trail_04": {
+          "origin": [
+            8,
+            4,
+            -10
+          ],
+          "part_id": "water_dash_trail_04"
+        },
+        "trail_05": {
+          "origin": [
+            8,
+            4,
+            -10
+          ],
+          "part_id": "water_dash_trail_05"
+        },
+        "crest": {
+          "origin": [
+            8,
+            4,
+            -10
+          ],
+          "part_id": "water_dash_crest"
+        },
+        "spray": {
+          "origin": [
+            8,
+            4,
+            -10
+          ],
+          "part_id": "water_dash_spray"
+        }
+      }
+    },
+    "earthquake_wave": {
+      "skill": "지진",
+      "weapon": "대장장이의 망치",
+      "anchor": [
+        8,
+        0,
+        8
+      ],
+      "forward": "-Z",
+      "static_model": true,
+      "range_kind": "radius",
+      "range_blocks": 5,
+      "nominal_radius_units": 17,
+      "groups": {
+        "outer_wave": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "earthquake_wave_outer_wave"
+        },
+        "inner_wave": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "earthquake_wave_inner_wave"
+        },
+        "debris": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "earthquake_wave_debris"
+        }
+      },
+      "measured_visual_radius_units": 17.0607,
+      "scale_for_base_radius": 4.6892
+    },
+    "frost_burst": {
+      "skill": "서리 폭발",
+      "weapon": "서리 단검",
+      "anchor": [
+        8,
+        0,
+        22
+      ],
+      "forward": "-Z",
+      "static_model": true,
+      "range_kind": "fan_reach",
+      "range_blocks": 5,
+      "nominal_reach_units": 28,
+      "visual_half_angle_degrees": 55,
+      "angle_note": "부채꼴 각도는 제안값. 실제 서버 판정 각도에 맞춰 조정.",
+      "groups": {
+        "fan_01": {
+          "origin": [
+            8,
+            0,
+            22
+          ],
+          "part_id": "frost_burst_fan_01"
+        },
+        "fan_02": {
+          "origin": [
+            8,
+            0,
+            22
+          ],
+          "part_id": "frost_burst_fan_02"
+        },
+        "fan_03": {
+          "origin": [
+            8,
+            0,
+            22
+          ],
+          "part_id": "frost_burst_fan_03"
+        },
+        "fan_04": {
+          "origin": [
+            8,
+            0,
+            22
+          ],
+          "part_id": "frost_burst_fan_04"
+        },
+        "fan_05": {
+          "origin": [
+            8,
+            0,
+            22
+          ],
+          "part_id": "frost_burst_fan_05"
+        },
+        "fan_edge": {
+          "origin": [
+            8,
+            0,
+            22
+          ],
+          "part_id": "frost_burst_fan_edge"
+        }
+      },
+      "measured_visual_forward_reach_units": 27.4,
+      "scale_for_base_reach": 2.9197
+    },
+    "moon_combo": {
+      "skill": "달빛 연격",
+      "weapon": "달빛 세검",
+      "anchor": [
+        8,
+        10,
+        8
+      ],
+      "forward": "-Z",
+      "static_model": true,
+      "range_kind": "attached_afterimage",
+      "night_duration_multiplier": 1.6,
+      "range_note": "공격 속도 버프의 시각효과. 별도 피해 범위 없음.",
+      "groups": {
+        "crescent_01": {
+          "origin": [
+            8,
+            10,
+            8
+          ],
+          "part_id": "moon_combo_crescent_01"
+        },
+        "crescent_02": {
+          "origin": [
+            8,
+            10,
+            8
+          ],
+          "part_id": "moon_combo_crescent_02"
+        },
+        "crescent_03": {
+          "origin": [
+            8,
+            10,
+            8
+          ],
+          "part_id": "moon_combo_crescent_03"
+        },
+        "stars": {
+          "origin": [
+            8,
+            10,
+            8
+          ],
+          "part_id": "moon_combo_stars"
+        }
+      }
+    },
+    "wolf_howl": {
+      "skill": "늑대의 울음",
+      "weapon": "늑대이빨 마체테",
+      "anchor": [
+        8,
+        0,
+        8
+      ],
+      "forward": "-Z",
+      "static_model": true,
+      "range_kind": "emblem_with_radius",
+      "range_blocks": 8,
+      "range_note": "늑대 머리 형상은 플레이어 위에 표시. 8칸 피해 반경 크기로 머리를 확대하지 않음.",
+      "groups": {
+        "head": {
+          "origin": [
+            8,
+            12,
+            8
+          ],
+          "part_id": "wolf_howl_head"
+        },
+        "eyes": {
+          "origin": [
+            8,
+            12,
+            8
+          ],
+          "part_id": "wolf_howl_eyes"
+        },
+        "muzzle": {
+          "origin": [
+            8,
+            10,
+            5
+          ],
+          "part_id": "wolf_howl_muzzle"
+        },
+        "howl_01": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "wolf_howl_howl_01"
+        },
+        "howl_02": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "wolf_howl_howl_02"
+        },
+        "howl_03": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "wolf_howl_howl_03"
+        }
+      }
+    },
+    "spinning_slash": {
+      "skill": "회전 베기",
+      "weapon": "강철 대검",
+      "anchor": [
+        8,
+        0,
+        8
+      ],
+      "forward": "-Z",
+      "static_model": true,
+      "range_kind": "radius",
+      "range_blocks": 4,
+      "nominal_radius_units": 16,
+      "groups": {
+        "blade_arc_01": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "spinning_slash_blade_arc_01"
+        },
+        "blade_arc_02": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "spinning_slash_blade_arc_02"
+        },
+        "blade_arc_03": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "spinning_slash_blade_arc_03"
+        }
+      },
+      "measured_visual_radius_units": 15.6571,
+      "scale_for_base_radius": 4.0876
+    },
+    "shadow_step": {
+      "skill": "그림자 걸음",
+      "weapon": "그림자 단검",
+      "anchor": [
+        8,
+        0,
+        8
+      ],
+      "forward": "-Z",
+      "static_model": true,
+      "range_kind": "two_location_effect",
+      "target_range_blocks": 10,
+      "max_target_range_blocks": 16,
+      "range_note": "출발/도착 모델을 각 위치에 별도로 배치. 10/16칸은 대상 탐색 거리이고 연기 크기가 아님.",
+      "groups": {
+        "depart": {
+          "origin": [
+            -2,
+            0,
+            8
+          ],
+          "part_id": "shadow_step_depart"
+        },
+        "arrive": {
+          "origin": [
+            18,
+            0,
+            8
+          ],
+          "part_id": "shadow_step_arrive"
+        }
+      },
+      "placement_anchors": {
+        "depart": [
+          -2,
+          0,
+          8
+        ],
+        "arrive": [
+          18,
+          0,
+          8
+        ]
+      }
+    },
+    "storm_call": {
+      "skill": "폭풍 부르기",
+      "weapon": "폭풍 작살",
+      "anchor": [
+        8,
+        0,
+        8
+      ],
+      "forward": "-Z",
+      "static_model": true,
+      "range_kind": "target_point",
+      "target_distance_blocks": 20,
+      "strike_count": 3,
+      "range_note": "구름과 번개를 목표 지점에 배치. 20칸은 목표까지의 거리로 모델 배율과 무관.",
+      "groups": {
+        "cloud": {
+          "origin": [
+            8,
+            26,
+            8
+          ],
+          "part_id": "storm_call_cloud"
+        },
+        "bolt_01": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "storm_call_bolt_01"
+        },
+        "bolt_02": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "storm_call_bolt_02"
+        },
+        "bolt_03": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "storm_call_bolt_03"
+        },
+        "impact": {
+          "origin": [
+            8,
+            0,
+            8
+          ],
+          "part_id": "storm_call_impact"
+        }
+      }
+    }
+  }
+}

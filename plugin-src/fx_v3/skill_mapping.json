@@ -1,0 +1,73 @@
+{
+  "불덩이 연사": {
+    "models": [
+      "fx_fireball"
+    ],
+    "count": 3,
+    "interval_seconds": 0.4,
+    "aim": "발사 순간 플레이어 위치",
+    "damage": 8
+  },
+  "불꽃 산탄": {
+    "models": [
+      "fx_flame_pellet"
+    ],
+    "count": 5,
+    "angles_degrees": [
+      -28,
+      -14,
+      0,
+      14,
+      28
+    ],
+    "damage": 7
+  },
+  "용암 분출": {
+    "models": [
+      "fx_eruption_mark",
+      "fx_lava_pool",
+      "fx_fire_pillars"
+    ],
+    "positions": 4,
+    "warning_seconds": 1.5,
+    "radius_blocks": 3,
+    "damage": 10,
+    "launch": true
+  },
+  "운석 낙하": {
+    "models": [
+      "fx_marker_ring",
+      "fx_meteor_a",
+      "fx_meteor_b",
+      "fx_meteor_c"
+    ],
+    "positions": 3,
+    "interval_seconds": 0.35,
+    "radius_blocks": 4,
+    "damage": 11,
+    "warning_seconds": null
+  },
+  "불덩이 난사": {
+    "models": [
+      "fx_fireball"
+    ],
+    "trigger_seconds": 300,
+    "volleys": 3,
+    "projectiles_per_volley": 16,
+    "angular_spacing_degrees": 22.5,
+    "volley_rotation_degrees": null,
+    "once": true
+  },
+  "용암 분출 연쇄": {
+    "models": [
+      "fx_eruption_mark",
+      "fx_lava_pool",
+      "fx_fire_pillars"
+    ],
+    "trigger_seconds": 300,
+    "positions_per_wave": 3,
+    "waves": 3,
+    "warning_seconds": 1.2,
+    "once": true
+  }
+}

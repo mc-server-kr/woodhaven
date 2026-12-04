@@ -1,0 +1,1512 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "witch_meteor_star_falling_star",
+  "model_identifier": "witch_meteor_star_falling_star",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "falling_star__starcore",
+      "uuid": "3b846e12-b81d-4b76-b344-4cd91bdc5c6b",
+      "type": "cube",
+      "from": [
+        6.425,
+        7.65,
+        6.875
+      ],
+      "to": [
+        9.575,
+        10.8,
+        9.125
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            9,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            13,
+            2,
+            20,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            24,
+            2,
+            29,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            33,
+            2,
+            38,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            42,
+            2,
+            49,
+            7
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            53,
+            2,
+            60,
+            7
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__starup0",
+      "uuid": "33da6c54-fd77-4d39-a801-83b7c6a64d21",
+      "type": "cube",
+      "from": [
+        6.438,
+        9.0,
+        6.425
+      ],
+      "to": [
+        9.588,
+        10.165,
+        9.575
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            64,
+            2,
+            71,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            75,
+            2,
+            82,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            86,
+            2,
+            93,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            97,
+            2,
+            104,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            108,
+            2,
+            115,
+            9
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            119,
+            2,
+            126,
+            9
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__stardown0",
+      "uuid": "4dcee069-3a2f-47e5-8e12-80c4ad57212e",
+      "type": "cube",
+      "from": [
+        6.451,
+        7.875,
+        6.438
+      ],
+      "to": [
+        9.601,
+        9.04,
+        9.588
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            130,
+            2,
+            137,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            141,
+            2,
+            148,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            152,
+            2,
+            159,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            163,
+            2,
+            170,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            174,
+            2,
+            181,
+            9
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            185,
+            2,
+            192,
+            9
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__starleft0",
+      "uuid": "93f1472e-5d4b-4302-a69f-48fc0e3ead13",
+      "type": "cube",
+      "from": [
+        6.2925,
+        8.1,
+        6.451
+      ],
+      "to": [
+        7.4575,
+        11.25,
+        9.601
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            196,
+            2,
+            199,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            203,
+            2,
+            206,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            210,
+            2,
+            217,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            221,
+            2,
+            228,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            232,
+            2,
+            235,
+            9
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            239,
+            2,
+            242,
+            9
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__starright0",
+      "uuid": "979dfe01-ce2e-480c-ba7e-98dc3e07fab0",
+      "type": "cube",
+      "from": [
+        8.5425,
+        8.1,
+        6.451
+      ],
+      "to": [
+        9.7075,
+        11.25,
+        9.601
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            246,
+            2,
+            249,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            253,
+            2,
+            256,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            260,
+            2,
+            267,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            271,
+            2,
+            278,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            282,
+            2,
+            285,
+            9
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            289,
+            2,
+            292,
+            9
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__starup1",
+      "uuid": "3080910a-fb50-474c-9cfa-ace862b8d374",
+      "type": "cube",
+      "from": [
+        6.81875,
+        10.125,
+        6.81875
+      ],
+      "to": [
+        9.18125,
+        11.29,
+        9.18125
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            296,
+            2,
+            301,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            305,
+            2,
+            310,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            314,
+            2,
+            319,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            323,
+            2,
+            328,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            332,
+            2,
+            337,
+            7
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            341,
+            2,
+            346,
+            7
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__stardown1",
+      "uuid": "7bd017d2-c07c-459c-a9d7-517cb8d423b8",
+      "type": "cube",
+      "from": [
+        6.81875,
+        6.75,
+        6.81875
+      ],
+      "to": [
+        9.18125,
+        7.915,
+        9.18125
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            350,
+            2,
+            355,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            359,
+            2,
+            364,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            368,
+            2,
+            373,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            377,
+            2,
+            382,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            386,
+            2,
+            391,
+            7
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            395,
+            2,
+            400,
+            7
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__starleft1",
+      "uuid": "cfad186d-1cfd-4b93-ba6a-b51e48105c77",
+      "type": "cube",
+      "from": [
+        5.1675,
+        8.113,
+        6.81875
+      ],
+      "to": [
+        6.3325,
+        10.4755,
+        9.18125
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            404,
+            2,
+            407,
+            7
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            411,
+            2,
+            414,
+            7
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            418,
+            2,
+            423,
+            7
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            427,
+            2,
+            432,
+            7
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            436,
+            2,
+            439,
+            7
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            443,
+            2,
+            446,
+            7
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__starright1",
+      "uuid": "8434d4bd-92dc-44b8-aa36-cdaaf0985c30",
+      "type": "cube",
+      "from": [
+        9.6675,
+        8.113,
+        6.81875
+      ],
+      "to": [
+        10.8325,
+        10.4755,
+        9.18125
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            450,
+            2,
+            453,
+            7
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            457,
+            2,
+            460,
+            7
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            464,
+            2,
+            469,
+            7
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            473,
+            2,
+            478,
+            7
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            482,
+            2,
+            485,
+            7
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            489,
+            2,
+            492,
+            7
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__starup2",
+      "uuid": "33e8f693-c8ee-4b31-b05b-24ba368e0100",
+      "type": "cube",
+      "from": [
+        7.2125,
+        11.25,
+        7.2125
+      ],
+      "to": [
+        8.7875,
+        12.415,
+        8.7875
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            496,
+            2,
+            500,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            504,
+            2,
+            508,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            13,
+            6,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            10,
+            13,
+            14,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            18,
+            13,
+            22,
+            17
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            26,
+            13,
+            30,
+            17
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__stardown2",
+      "uuid": "84572377-a37c-47b2-8896-98c94c5abe9e",
+      "type": "cube",
+      "from": [
+        7.2125,
+        5.625,
+        7.2125
+      ],
+      "to": [
+        8.7875,
+        6.79,
+        8.7875
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            34,
+            13,
+            38,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            42,
+            13,
+            46,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            50,
+            13,
+            54,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            58,
+            13,
+            62,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            66,
+            13,
+            70,
+            17
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            74,
+            13,
+            78,
+            17
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__starleft2",
+      "uuid": "ed29a40a-8cda-43b3-a7a0-db0502d60f11",
+      "type": "cube",
+      "from": [
+        4.0425,
+        8.1,
+        7.2125
+      ],
+      "to": [
+        5.2075,
+        9.674999999999999,
+        8.7875
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            82,
+            13,
+            85,
+            17
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            89,
+            13,
+            92,
+            17
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            96,
+            13,
+            100,
+            17
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            104,
+            13,
+            108,
+            17
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            112,
+            13,
+            115,
+            17
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            119,
+            13,
+            122,
+            17
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__starright2",
+      "uuid": "78c74fa6-cf49-4145-98ea-f6a3d2250892",
+      "type": "cube",
+      "from": [
+        10.7925,
+        8.1,
+        7.2125
+      ],
+      "to": [
+        11.9575,
+        9.674999999999999,
+        8.7875
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            126,
+            13,
+            129,
+            17
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            133,
+            13,
+            136,
+            17
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            140,
+            13,
+            144,
+            17
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            148,
+            13,
+            152,
+            17
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            156,
+            13,
+            159,
+            17
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            163,
+            13,
+            166,
+            17
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__starup3",
+      "uuid": "03ea21a7-7838-4188-925a-52cd30d7c39a",
+      "type": "cube",
+      "from": [
+        7.60625,
+        12.375,
+        7.60625
+      ],
+      "to": [
+        8.39375,
+        13.54,
+        8.39375
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            170,
+            13,
+            172,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            176,
+            13,
+            178,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            182,
+            13,
+            184,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            188,
+            13,
+            190,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            194,
+            13,
+            196,
+            15
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            200,
+            13,
+            202,
+            15
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__stardown3",
+      "uuid": "5c63a3e5-5578-47f0-bb44-410d75be3f3a",
+      "type": "cube",
+      "from": [
+        7.60625,
+        4.5,
+        7.60625
+      ],
+      "to": [
+        8.39375,
+        5.665,
+        8.39375
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            206,
+            13,
+            208,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            212,
+            13,
+            214,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            218,
+            13,
+            220,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            224,
+            13,
+            226,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            230,
+            13,
+            232,
+            15
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            236,
+            13,
+            238,
+            15
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__starleft3",
+      "uuid": "d25f00f7-729a-4920-b8eb-1711c7d89ab1",
+      "type": "cube",
+      "from": [
+        2.9175,
+        8.113,
+        7.60625
+      ],
+      "to": [
+        4.0825,
+        8.9005,
+        8.39375
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            242,
+            13,
+            245,
+            15
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            249,
+            13,
+            252,
+            15
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            256,
+            13,
+            258,
+            15
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            262,
+            13,
+            264,
+            15
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            268,
+            13,
+            271,
+            15
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            275,
+            13,
+            278,
+            15
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "falling_star__starright3",
+      "uuid": "14b621ba-5f09-41be-895c-57ff8c094803",
+      "type": "cube",
+      "from": [
+        11.9175,
+        8.113,
+        7.60625
+      ],
+      "to": [
+        13.0825,
+        8.9005,
+        8.39375
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            282,
+            13,
+            285,
+            15
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            289,
+            13,
+            292,
+            15
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            296,
+            13,
+            298,
+            15
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            302,
+            13,
+            304,
+            15
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            308,
+            13,
+            311,
+            15
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            315,
+            13,
+            318,
+            15
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "falling_star",
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "uuid": "de2db715-8c3f-4ba0-a51a-fbd5025a6ca3",
+      "children": [
+        "3b846e12-b81d-4b76-b344-4cd91bdc5c6b",
+        "33da6c54-fd77-4d39-a801-83b7c6a64d21",
+        "4dcee069-3a2f-47e5-8e12-80c4ad57212e",
+        "93f1472e-5d4b-4302-a69f-48fc0e3ead13",
+        "979dfe01-ce2e-480c-ba7e-98dc3e07fab0",
+        "3080910a-fb50-474c-9cfa-ace862b8d374",
+        "7bd017d2-c07c-459c-a9d7-517cb8d423b8",
+        "cfad186d-1cfd-4b93-ba6a-b51e48105c77",
+        "8434d4bd-92dc-44b8-aa36-cdaaf0985c30",
+        "33e8f693-c8ee-4b31-b05b-24ba368e0100",
+        "84572377-a37c-47b2-8896-98c94c5abe9e",
+        "ed29a40a-8cda-43b3-a7a0-db0502d60f11",
+        "78c74fa6-cf49-4145-98ea-f6a3d2250892",
+        "03ea21a7-7838-4188-925a-52cd30d7c39a",
+        "5c63a3e5-5578-47f0-bb44-410d75be3f3a",
+        "d25f00f7-729a-4920-b8eb-1711c7d89ab1",
+        "14b621ba-5f09-41be-895c-57ff8c094803"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\moonlight_witch_skills_v1\\parts\\witch_meteor_star_falling_star\\witch_meteor_star_falling_star.png",
+      "name": "witch_meteor_star_falling_star.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "92f2ef53-a3ac-4e90-ba3c-ed8f86098c04",
+      "source": "data:image/png;base64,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",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}

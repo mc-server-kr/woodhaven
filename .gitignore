@@ -1,0 +1,33 @@
+# ---- Mojang/Paper 실행 파일 (재배포 금지 + 다시 받을 수 있음) ----
+paper-*.jar
+libraries/
+versions/
+cache/
+
+# ---- 큰 월드 (용량이 커서 따로 압축해 공유) ----
+/woodhaven/
+/woodhaven_nether/
+/woodhaven_the_end/
+/hunt/
+**/session.lock
+
+# ---- 개인정보·비밀값 ----
+server.properties
+logs/
+usercache.json
+banned-ips.json
+plugins/Essentials/userdata/
+
+# ---- 백업·빌드 결과물 ----
+backups/
+*.jar
+plugin-src/out/
+**/__pycache__/
+*.bak
+*.bak*
+*.tmp
+update_staging/*.zip
+plugins/.paper-remapped/
+plugins/bStats/
+*.log
+.console_history

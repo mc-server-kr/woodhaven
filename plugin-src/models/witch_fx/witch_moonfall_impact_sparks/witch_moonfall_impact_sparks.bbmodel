@@ -1,0 +1,2107 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "witch_moonfall_impact_sparks",
+  "model_identifier": "witch_moonfall_impact_sparks",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "impact_sparks__burst0_0",
+      "uuid": "1ba1447b-76b5-4a64-b458-f16ba6349cbf",
+      "type": "cube",
+      "from": [
+        12.65,
+        1.0,
+        7.65
+      ],
+      "to": [
+        13.35,
+        2.2,
+        8.35
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            4,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            8,
+            2,
+            10,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            14,
+            2,
+            16,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            20,
+            2,
+            22,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            26,
+            2,
+            28,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            2,
+            34,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst0_1",
+      "uuid": "39ff2aa8-fb5c-459d-9790-470dcc36e128",
+      "type": "cube",
+      "from": [
+        14.65,
+        2.6,
+        7.65
+      ],
+      "to": [
+        15.35,
+        3.8,
+        8.35
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            38,
+            2,
+            40,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            44,
+            2,
+            46,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            50,
+            2,
+            52,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            56,
+            2,
+            58,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            62,
+            2,
+            64,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            68,
+            2,
+            70,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst0_2",
+      "uuid": "b2d7a0d9-3283-4086-91f2-b242a92d7918",
+      "type": "cube",
+      "from": [
+        16.65,
+        4.2,
+        7.65
+      ],
+      "to": [
+        17.35,
+        5.4,
+        8.35
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            74,
+            2,
+            76,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            2,
+            82,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            86,
+            2,
+            88,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            92,
+            2,
+            94,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            98,
+            2,
+            100,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            104,
+            2,
+            106,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst1_0",
+      "uuid": "87a3731a-710e-4c62-a10f-661bf826fd71",
+      "type": "cube",
+      "from": [
+        11.185533905932738,
+        1.0,
+        11.185533905932738
+      ],
+      "to": [
+        11.885533905932737,
+        2.2,
+        11.885533905932737
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            110,
+            2,
+            112,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            116,
+            2,
+            118,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            122,
+            2,
+            124,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            128,
+            2,
+            130,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            134,
+            2,
+            136,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            140,
+            2,
+            142,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst1_1",
+      "uuid": "500ca423-1942-418c-b90a-0a98ae3859d6",
+      "type": "cube",
+      "from": [
+        12.599747468305834,
+        2.6,
+        12.599747468305834
+      ],
+      "to": [
+        13.299747468305833,
+        3.8,
+        13.299747468305833
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            146,
+            2,
+            148,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            152,
+            2,
+            154,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            158,
+            2,
+            160,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            164,
+            2,
+            166,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            170,
+            2,
+            172,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            176,
+            2,
+            178,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst1_2",
+      "uuid": "42c16a6b-3d93-4fbf-976e-9ba34d1e03f8",
+      "type": "cube",
+      "from": [
+        14.01396103067893,
+        4.2,
+        14.01396103067893
+      ],
+      "to": [
+        14.713961030678929,
+        5.4,
+        14.713961030678929
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            182,
+            2,
+            184,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            188,
+            2,
+            190,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            194,
+            2,
+            196,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            200,
+            2,
+            202,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            206,
+            2,
+            208,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            212,
+            2,
+            214,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst2_0",
+      "uuid": "0f079612-5899-415d-8026-9cf6f49a7583",
+      "type": "cube",
+      "from": [
+        7.65,
+        1.0,
+        12.65
+      ],
+      "to": [
+        8.35,
+        2.2,
+        13.35
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            218,
+            2,
+            220,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            224,
+            2,
+            226,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            230,
+            2,
+            232,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            236,
+            2,
+            238,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            242,
+            2,
+            244,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            248,
+            2,
+            250,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst2_1",
+      "uuid": "1f848f90-24d2-411a-bd7e-909d36c8a6ac",
+      "type": "cube",
+      "from": [
+        7.65,
+        2.6,
+        14.65
+      ],
+      "to": [
+        8.35,
+        3.8,
+        15.35
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            254,
+            2,
+            256,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            260,
+            2,
+            262,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            266,
+            2,
+            268,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            272,
+            2,
+            274,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            278,
+            2,
+            280,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            284,
+            2,
+            286,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst2_2",
+      "uuid": "04dea150-44e7-455d-b091-d10626403a6c",
+      "type": "cube",
+      "from": [
+        7.65,
+        4.2,
+        16.65
+      ],
+      "to": [
+        8.35,
+        5.4,
+        17.35
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            290,
+            2,
+            292,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            296,
+            2,
+            298,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            302,
+            2,
+            304,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            308,
+            2,
+            310,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            314,
+            2,
+            316,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            320,
+            2,
+            322,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst3_0",
+      "uuid": "eca3462f-198e-41bd-a5fc-7a18f82434b5",
+      "type": "cube",
+      "from": [
+        4.114466094067263,
+        1.0,
+        11.185533905932738
+      ],
+      "to": [
+        4.814466094067262,
+        2.2,
+        11.885533905932737
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            326,
+            2,
+            328,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            332,
+            2,
+            334,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            338,
+            2,
+            340,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            344,
+            2,
+            346,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            350,
+            2,
+            352,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            356,
+            2,
+            358,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst3_1",
+      "uuid": "a8288413-2dd2-4f47-b7e0-decdfcc97796",
+      "type": "cube",
+      "from": [
+        2.700252531694168,
+        2.6,
+        12.599747468305834
+      ],
+      "to": [
+        3.4002525316941683,
+        3.8,
+        13.299747468305833
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            362,
+            2,
+            364,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            368,
+            2,
+            370,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            374,
+            2,
+            376,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            380,
+            2,
+            382,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            386,
+            2,
+            388,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            392,
+            2,
+            394,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst3_2",
+      "uuid": "2d226c10-3ee0-4f47-9879-6e2f317bebc1",
+      "type": "cube",
+      "from": [
+        1.2860389693210723,
+        4.2,
+        14.01396103067893
+      ],
+      "to": [
+        1.9860389693210725,
+        5.4,
+        14.713961030678929
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            398,
+            2,
+            400,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            404,
+            2,
+            406,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            410,
+            2,
+            412,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            416,
+            2,
+            418,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            422,
+            2,
+            424,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            428,
+            2,
+            430,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst4_0",
+      "uuid": "094e879f-d36b-45b7-8ded-b23d1c872585",
+      "type": "cube",
+      "from": [
+        2.65,
+        1.0,
+        7.65
+      ],
+      "to": [
+        3.35,
+        2.2,
+        8.35
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            434,
+            2,
+            436,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            440,
+            2,
+            442,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            446,
+            2,
+            448,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            452,
+            2,
+            454,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            458,
+            2,
+            460,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            464,
+            2,
+            466,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst4_1",
+      "uuid": "21967da9-edc7-414d-9ff8-2074b2d0dd92",
+      "type": "cube",
+      "from": [
+        0.65,
+        2.6,
+        7.65
+      ],
+      "to": [
+        1.35,
+        3.8,
+        8.35
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            470,
+            2,
+            472,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            476,
+            2,
+            478,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            482,
+            2,
+            484,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            488,
+            2,
+            490,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            494,
+            2,
+            496,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            500,
+            2,
+            502,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst4_2",
+      "uuid": "99c8ac7c-db7e-4e3e-86bb-12bd6ec68c79",
+      "type": "cube",
+      "from": [
+        -1.35,
+        4.2,
+        7.650000000000002
+      ],
+      "to": [
+        -0.65,
+        5.4,
+        8.350000000000001
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            506,
+            2,
+            508,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2,
+            9,
+            4,
+            12
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8,
+            9,
+            10,
+            12
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            14,
+            9,
+            16,
+            12
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            20,
+            9,
+            22,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            26,
+            9,
+            28,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst5_0",
+      "uuid": "a97f12a7-b334-4a18-b507-7980e6b61878",
+      "type": "cube",
+      "from": [
+        4.114466094067262,
+        1.0,
+        4.114466094067263
+      ],
+      "to": [
+        4.814466094067261,
+        2.2,
+        4.814466094067262
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            9,
+            34,
+            12
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            38,
+            9,
+            40,
+            12
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            44,
+            9,
+            46,
+            12
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            50,
+            9,
+            52,
+            12
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            56,
+            9,
+            58,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            62,
+            9,
+            64,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst5_1",
+      "uuid": "e198012a-a786-4ce9-a485-47e529fc8239",
+      "type": "cube",
+      "from": [
+        2.7002525316941663,
+        2.6,
+        2.700252531694168
+      ],
+      "to": [
+        3.4002525316941665,
+        3.8,
+        3.4002525316941683
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            68,
+            9,
+            70,
+            12
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            74,
+            9,
+            76,
+            12
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            9,
+            82,
+            12
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            86,
+            9,
+            88,
+            12
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            92,
+            9,
+            94,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            98,
+            9,
+            100,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst5_2",
+      "uuid": "edf76086-7834-4e82-999f-3ebbd66709fd",
+      "type": "cube",
+      "from": [
+        1.2860389693210705,
+        4.2,
+        1.2860389693210723
+      ],
+      "to": [
+        1.9860389693210707,
+        5.4,
+        1.9860389693210725
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            104,
+            9,
+            106,
+            12
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            110,
+            9,
+            112,
+            12
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            116,
+            9,
+            118,
+            12
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            122,
+            9,
+            124,
+            12
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            128,
+            9,
+            130,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            134,
+            9,
+            136,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst6_0",
+      "uuid": "d508cd70-0cb1-4d5b-94f0-2665ca522611",
+      "type": "cube",
+      "from": [
+        7.6499999999999995,
+        1.0,
+        2.65
+      ],
+      "to": [
+        8.35,
+        2.2,
+        3.35
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            140,
+            9,
+            142,
+            12
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            146,
+            9,
+            148,
+            12
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            152,
+            9,
+            154,
+            12
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            158,
+            9,
+            160,
+            12
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            164,
+            9,
+            166,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            170,
+            9,
+            172,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst6_1",
+      "uuid": "595a9c60-4724-4d7e-bb20-4f2c015bb77e",
+      "type": "cube",
+      "from": [
+        7.6499999999999995,
+        2.6,
+        0.65
+      ],
+      "to": [
+        8.35,
+        3.8,
+        1.35
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            176,
+            9,
+            178,
+            12
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            182,
+            9,
+            184,
+            12
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            188,
+            9,
+            190,
+            12
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            194,
+            9,
+            196,
+            12
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            200,
+            9,
+            202,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            206,
+            9,
+            208,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst6_2",
+      "uuid": "774760e4-540e-45c5-a002-732649465f14",
+      "type": "cube",
+      "from": [
+        7.649999999999999,
+        4.2,
+        -1.35
+      ],
+      "to": [
+        8.349999999999998,
+        5.4,
+        -0.65
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            212,
+            9,
+            214,
+            12
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            218,
+            9,
+            220,
+            12
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            224,
+            9,
+            226,
+            12
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            230,
+            9,
+            232,
+            12
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            236,
+            9,
+            238,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            242,
+            9,
+            244,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst7_0",
+      "uuid": "b3e682bf-1ed7-4ad8-b816-2ce6c92d0fc5",
+      "type": "cube",
+      "from": [
+        11.185533905932738,
+        1.0,
+        4.114466094067262
+      ],
+      "to": [
+        11.885533905932737,
+        2.2,
+        4.814466094067261
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            248,
+            9,
+            250,
+            12
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            254,
+            9,
+            256,
+            12
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            260,
+            9,
+            262,
+            12
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            266,
+            9,
+            268,
+            12
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            272,
+            9,
+            274,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            278,
+            9,
+            280,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst7_1",
+      "uuid": "a4d84971-946b-4724-9d1a-fbbaf1663aa6",
+      "type": "cube",
+      "from": [
+        12.599747468305832,
+        2.6,
+        2.7002525316941663
+      ],
+      "to": [
+        13.299747468305831,
+        3.8,
+        3.4002525316941665
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            284,
+            9,
+            286,
+            12
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            290,
+            9,
+            292,
+            12
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            296,
+            9,
+            298,
+            12
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            302,
+            9,
+            304,
+            12
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            308,
+            9,
+            310,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            314,
+            9,
+            316,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "impact_sparks__burst7_2",
+      "uuid": "f3626f7c-60f0-44fb-aca2-5827a50e8576",
+      "type": "cube",
+      "from": [
+        14.013961030678926,
+        4.2,
+        1.2860389693210705
+      ],
+      "to": [
+        14.713961030678925,
+        5.4,
+        1.9860389693210707
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            320,
+            9,
+            322,
+            12
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            326,
+            9,
+            328,
+            12
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            332,
+            9,
+            334,
+            12
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            338,
+            9,
+            340,
+            12
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            344,
+            9,
+            346,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            350,
+            9,
+            352,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "impact_sparks",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "uuid": "085f2fba-49bb-4d61-9ea3-5534db45527b",
+      "children": [
+        "1ba1447b-76b5-4a64-b458-f16ba6349cbf",
+        "39ff2aa8-fb5c-459d-9790-470dcc36e128",
+        "b2d7a0d9-3283-4086-91f2-b242a92d7918",
+        "87a3731a-710e-4c62-a10f-661bf826fd71",
+        "500ca423-1942-418c-b90a-0a98ae3859d6",
+        "42c16a6b-3d93-4fbf-976e-9ba34d1e03f8",
+        "0f079612-5899-415d-8026-9cf6f49a7583",
+        "1f848f90-24d2-411a-bd7e-909d36c8a6ac",
+        "04dea150-44e7-455d-b091-d10626403a6c",
+        "eca3462f-198e-41bd-a5fc-7a18f82434b5",
+        "a8288413-2dd2-4f47-b7e0-decdfcc97796",
+        "2d226c10-3ee0-4f47-9879-6e2f317bebc1",
+        "094e879f-d36b-45b7-8ded-b23d1c872585",
+        "21967da9-edc7-414d-9ff8-2074b2d0dd92",
+        "99c8ac7c-db7e-4e3e-86bb-12bd6ec68c79",
+        "a97f12a7-b334-4a18-b507-7980e6b61878",
+        "e198012a-a786-4ce9-a485-47e529fc8239",
+        "edf76086-7834-4e82-999f-3ebbd66709fd",
+        "d508cd70-0cb1-4d5b-94f0-2665ca522611",
+        "595a9c60-4724-4d7e-bb20-4f2c015bb77e",
+        "774760e4-540e-45c5-a002-732649465f14",
+        "b3e682bf-1ed7-4ad8-b816-2ce6c92d0fc5",
+        "a4d84971-946b-4724-9d1a-fbbaf1663aa6",
+        "f3626f7c-60f0-44fb-aca2-5827a50e8576"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\moonlight_witch_skills_v1\\parts\\witch_moonfall_impact_sparks\\witch_moonfall_impact_sparks.png",
+      "name": "witch_moonfall_impact_sparks.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "0fbbb73f-10df-4e86-b5c3-424994de4eff",
+      "source": "data:image/png;base64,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",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}

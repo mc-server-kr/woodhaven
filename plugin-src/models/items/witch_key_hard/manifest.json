@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "name": "witch_key_hard",
+  "label": "마녀의 열쇠 · 어려움",
+  "cubes": 40,
+  "bounds": {
+    "min": [
+      2.05,
+      1,
+      6.85
+    ],
+    "max": [
+      12.64,
+      22.180500000000002,
+      9.15
+    ]
+  },
+  "groups": [
+    {
+      "name": "shaft",
+      "origin": [
+        8,
+        7,
+        8
+      ],
+      "children": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "teeth",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "name": "bow",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "name": "core",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "name": "ornament",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 10,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "keys",
+  "design_note": "달빛 마녀 입장 열쇠. 난이도별 이빨 수와 왕관 장식이 다름."
+}

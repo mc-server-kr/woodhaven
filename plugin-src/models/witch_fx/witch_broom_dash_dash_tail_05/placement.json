@@ -1,0 +1,32 @@
+{
+  "anchor": [
+    8,
+    2,
+    -1
+  ],
+  "segment_index": 5,
+  "follow_motion_path": true,
+  "model_id": "witch_broom_dash_dash_tail_05",
+  "group_origin": [
+    8,
+    2,
+    -1
+  ],
+  "bounds": {
+    "min": [
+      3.7,
+      2.0,
+      18.65
+    ],
+    "max": [
+      12.3,
+      3.45,
+      23.35
+    ]
+  },
+  "measured_dimensions_units": [
+    8.6,
+    1.45,
+    4.7
+  ]
+}

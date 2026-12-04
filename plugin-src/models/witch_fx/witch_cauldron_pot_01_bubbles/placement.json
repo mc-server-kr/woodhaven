@@ -1,0 +1,32 @@
+{
+  "anchor": [
+    -4,
+    0,
+    8
+  ],
+  "scale_from_part": "pot_01_body",
+  "instance_index": 1,
+  "model_id": "witch_cauldron_pot_01_bubbles",
+  "group_origin": [
+    -4,
+    0,
+    8
+  ],
+  "bounds": {
+    "min": [
+      -6.1000000000000005,
+      8.0,
+      6.3
+    ],
+    "max": [
+      -2.25,
+      10.8,
+      9.55
+    ]
+  },
+  "measured_dimensions_units": [
+    3.85,
+    2.8,
+    3.25
+  ]
+}

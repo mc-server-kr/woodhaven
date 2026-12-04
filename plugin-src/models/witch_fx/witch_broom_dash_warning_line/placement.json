@@ -1,0 +1,38 @@
+{
+  "anchor": [
+    8,
+    0,
+    23
+  ],
+  "width_blocks": 3,
+  "max_length_blocks": 24,
+  "dynamic_length": true,
+  "model_id": "witch_broom_dash_warning_line",
+  "group_origin": [
+    8,
+    0,
+    23
+  ],
+  "bounds": {
+    "min": [
+      4.825,
+      0,
+      -7.0
+    ],
+    "max": [
+      11.175,
+      0.25,
+      23.0
+    ]
+  },
+  "measured_dimensions_units": [
+    6.35,
+    0.25,
+    30.0
+  ],
+  "target_display_scale_xyz": [
+    7.55906,
+    1.0,
+    12.8
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "name": "witch_key_normal",
+  "label": "마녀의 열쇠 · 보통",
+  "cubes": 30,
+  "bounds": {
+    "min": [
+      3.125,
+      1,
+      6.85
+    ],
+    "max": [
+      12.64,
+      22.180500000000002,
+      9.15
+    ]
+  },
+  "groups": [
+    {
+      "name": "shaft",
+      "origin": [
+        8,
+        7,
+        8
+      ],
+      "children": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "teeth",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "bow",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "name": "core",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 6,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "keys",
+  "design_note": "달빛 마녀 입장 열쇠. 난이도별 이빨 수와 왕관 장식이 다름."
+}

@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "name": "witch_upgrade_stone_high",
+  "label": "마녀의 상급 강화석",
+  "cubes": 43,
+  "bounds": {
+    "min": [
+      2.35,
+      0,
+      4.345
+    ],
+    "max": [
+      13.65,
+      21.56,
+      11.4
+    ]
+  },
+  "groups": [
+    {
+      "name": "stone",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "frame",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        5,
+        6,
+        7,
+        8,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    },
+    {
+      "name": "seal",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        19,
+        20
+      ]
+    },
+    {
+      "name": "grade",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        16,
+        17,
+        18
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 4,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "stones",
+  "design_note": "마녀 계열 / 상급. 하단 표식 3개로 등급 구분."
+}

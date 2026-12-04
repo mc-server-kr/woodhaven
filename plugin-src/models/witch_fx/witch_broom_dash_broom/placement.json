@@ -1,0 +1,32 @@
+{
+  "anchor": [
+    8,
+    6,
+    3
+  ],
+  "suggested_length_blocks": 2.4,
+  "mount_note": "3D마녀 좌석 위치를 실제 서버에서 맞출 것. 빗자루 방향 -Z.",
+  "model_id": "witch_broom_dash_broom",
+  "group_origin": [
+    8,
+    6,
+    3
+  ],
+  "bounds": {
+    "min": [
+      4.75,
+      5.2,
+      -10.5
+    ],
+    "max": [
+      11.25,
+      7.2,
+      24.0
+    ]
+  },
+  "measured_dimensions_units": [
+    6.5,
+    2.0,
+    34.5
+  ]
+}

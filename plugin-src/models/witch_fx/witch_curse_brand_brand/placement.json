@@ -1,0 +1,37 @@
+{
+  "anchor": [
+    8,
+    5,
+    8
+  ],
+  "width_blocks": 1.5,
+  "place_above_target_head": true,
+  "model_id": "witch_curse_brand_brand",
+  "group_origin": [
+    8,
+    10,
+    8
+  ],
+  "bounds": {
+    "min": [
+      3.415,
+      5,
+      7.51
+    ],
+    "max": [
+      11.795,
+      15.369999999999997,
+      8.516
+    ]
+  },
+  "measured_dimensions_units": [
+    8.38,
+    10.37,
+    1.006
+  ],
+  "target_display_scale_xyz": [
+    2.86396,
+    2.86396,
+    2.86396
+  ]
+}

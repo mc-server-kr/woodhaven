@@ -1,0 +1,16 @@
+# 모든 플레이어(OP 아님)에게 기본으로 주는 경제 권한.
+# 텔레포트(/home, /tpa 등)는 우드헤이븐 원칙(직접 길을 만들어 이동)에 따라 일부러 넣지 않았다.
+woodhaven.player:
+  default: true
+  children:
+    essentials.balance: true
+    essentials.balancetop: true
+    essentials.pay: true
+    essentials.sell: true
+    essentials.worth: true
+    essentials.signs.use.buy: true
+    essentials.signs.use.sell: true
+    essentials.signs.use.trade: true
+    essentials.signs.create.trade: true
+    essentials.msg: true
+    essentials.help: true

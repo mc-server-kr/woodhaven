@@ -1,0 +1,125 @@
+{
+  "status": "PASS",
+  "name": "frost_relic",
+  "label": "서리의 유물",
+  "cubes": 42,
+  "bounds": {
+    "min": [
+      2.1784999999999997,
+      0,
+      4.495
+    ],
+    "max": [
+      13.821499999999999,
+      25.66,
+      10.9
+    ]
+  },
+  "groups": [
+    {
+      "name": "tablet",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "frame",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        3,
+        9,
+        10,
+        16
+      ]
+    },
+    {
+      "name": "ice",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "name": "core",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "name": "runes",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        39,
+        40,
+        41
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 5,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "relics",
+  "design_note": "빙결된 고대 석판과 봉인된 푸른 결정."
+}

@@ -1,0 +1,31 @@
+{
+  "anchor": [
+    -1,
+    0,
+    8
+  ],
+  "suggested_height_blocks": 2.3,
+  "model_id": "witch_moon_teleport_depart_vortex",
+  "group_origin": [
+    -1,
+    0,
+    8
+  ],
+  "bounds": {
+    "min": [
+      -5.805142988458671,
+      0.6,
+      3.4946669393294236
+    ],
+    "max": [
+      4.375,
+      16.900000000000002,
+      13.09579416429435
+    ]
+  },
+  "measured_dimensions_units": [
+    10.18014,
+    16.3,
+    9.60113
+  ]
+}

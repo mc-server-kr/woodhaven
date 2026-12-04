@@ -1,0 +1,12 @@
+{
+  "groups": 17,
+  "cubes": 656,
+  "max_cubes_per_group": 94,
+  "shared_textures": 2,
+  "texture_sizes": [
+    128,
+    128
+  ],
+  "raw_and_exported_bounds_valid": true,
+  "rotations_all_zero": true
+}

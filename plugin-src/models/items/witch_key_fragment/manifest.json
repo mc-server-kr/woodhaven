@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "name": "witch_key_fragment",
+  "label": "마녀의 열쇠조각",
+  "cubes": 11,
+  "bounds": {
+    "min": [
+      4.0,
+      1,
+      6.9
+    ],
+    "max": [
+      11.5,
+      15.79,
+      9.1
+    ]
+  },
+  "groups": [
+    {
+      "name": "fragment",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 5,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "materials",
+  "design_note": "입장 열쇠의 부러진 초승달과 축."
+}

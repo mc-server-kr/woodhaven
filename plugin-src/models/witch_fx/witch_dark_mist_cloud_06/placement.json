@@ -1,0 +1,32 @@
+{
+  "anchor": [
+    22,
+    7,
+    16
+  ],
+  "repeat_within_arena": true,
+  "suggested_width_blocks": 2.5,
+  "model_id": "witch_dark_mist_cloud_06",
+  "group_origin": [
+    22,
+    7,
+    16
+  ],
+  "bounds": {
+    "min": [
+      19.5,
+      7,
+      13.5
+    ],
+    "max": [
+      24.5,
+      12.0,
+      18.5
+    ]
+  },
+  "measured_dimensions_units": [
+    5.0,
+    5.0,
+    5.0
+  ]
+}

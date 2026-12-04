@@ -1,0 +1,332 @@
+{
+ "forward": "+Z",
+ "unit": "16px = 1 block",
+ "models": [
+  {
+   "model": "prop_jellyfish_s",
+   "label": "해파리 (소)",
+   "final_size_blocks": [
+    1.0,
+    1.4,
+    1.0
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "공중에 떠 있는 발광 해파리. 코드가 둥둥 뜨게 움직인다",
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "model": "prop_jellyfish_m",
+   "label": "해파리 (중)",
+   "final_size_blocks": [
+    2.0,
+    2.8,
+    2.0
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "공중에 떠 있는 발광 해파리. 코드가 둥둥 뜨게 움직인다",
+   "scale": [
+    2.0,
+    2.0,
+    2.0
+   ]
+  },
+  {
+   "model": "prop_jellyfish_l",
+   "label": "해파리 (대)",
+   "final_size_blocks": [
+    3.0,
+    4.199999999999999,
+    3.0
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "공중에 떠 있는 발광 해파리. 코드가 둥둥 뜨게 움직인다",
+   "scale": [
+    3.0,
+    3.0,
+    3.0
+   ]
+  },
+  {
+   "model": "prop_kelp_a",
+   "label": "켈프 A",
+   "final_size_blocks": [
+    1,
+    2,
+    1
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "담 아래에서 흔들리는 켈프(외줄기). 코드가 살랑이게 한다",
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "model": "prop_kelp_b",
+   "label": "켈프 B",
+   "final_size_blocks": [
+    1,
+    2,
+    1
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "켈프 세 줄기 묶음",
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "model": "prop_pillar_ruin_a",
+   "label": "무너진 기둥 A",
+   "final_size_blocks": [
+    1,
+    1.4,
+    1
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "무너진 신전 기둥(윗부분이 부러짐). 담 바깥 장식",
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "model": "prop_pillar_ruin_b",
+   "label": "쓰러진 기둥 B",
+   "final_size_blocks": [
+    1,
+    0.5,
+    1
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "쓰러져 세 조각으로 쪼개진 기둥(이끼·따개비)",
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "model": "prop_pillar_ruin_c",
+   "label": "해신 석상 파편 C",
+   "final_size_blocks": [
+    1.2,
+    1.4,
+    1
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "해신 석상 파편(머리·어깨·삼지창 자루 조각). 담 바깥 장식",
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "model": "prop_coral_pillar",
+   "label": "산호 기둥",
+   "final_size_blocks": [
+    1.5,
+    2,
+    1.5
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "산호 기둥 장식(3단 계단식)",
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "model": "prop_storm_cloud_a",
+   "label": "폭풍 구름 A",
+   "final_size_blocks": [
+    6,
+    3,
+    6
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "2페이즈 천장에 몰려오는 구름 덩어리(푸른 번개 무늬). 높이 10칸 위에 배치",
+   "scale": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "model": "prop_storm_cloud_b",
+   "label": "폭풍 구름 B",
+   "final_size_blocks": [
+    6,
+    3,
+    6
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "구름 덩어리 B(더 납작하고 넓다)",
+   "scale": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "model": "prop_floor_emblem",
+   "label": "바닥 삼지창 문양",
+   "final_size_blocks": [
+    10,
+    0.1,
+    10
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "바닥 중앙의 삼지창 문양(납작). 반경 5칸. 삼지창 끝이 -Z",
+   "scale": [
+    10,
+    1,
+    10
+   ]
+  },
+  {
+   "model": "prop_challenge_slab",
+   "label": "도전 석판",
+   "final_size_blocks": [
+    1.1,
+    1.8,
+    0.6
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "도전 석판(입구 옆). 파도 새김과 발광 룬, 정면 -Z",
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "model": "nargas_drowned",
+   "label": "익사자",
+   "final_size_blocks": [
+    1,
+    2,
+    1
+   ],
+   "anchor_px": [
+    8,
+    0,
+    8
+   ],
+   "forward": "+Z",
+   "use": "익사자 전용 모델(해초가 감긴 가라앉은 병사, 사람 크기). 본: head body arm_l arm_r leg_l leg_r",
+   "scale": [
+    1,
+    1,
+    1
+   ],
+   "bones": {
+    "head": [
+     8,
+     24,
+     8
+    ],
+    "body": [
+     8,
+     12,
+     8
+    ],
+    "arm_r": [
+     13.3,
+     21,
+     8
+    ],
+    "arm_l": [
+     2.7,
+     21,
+     8
+    ],
+    "leg_r": [
+     6,
+     12,
+     8
+    ],
+    "leg_l": [
+     10,
+     12,
+     8
+    ]
+   }
+  }
+ ]
+}

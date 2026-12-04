@@ -1,0 +1,407 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "witch_meteor_star_star_tail",
+  "model_identifier": "witch_meteor_star_star_tail",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "star_tail__trail0",
+      "uuid": "b197b695-1a8f-4855-a3c0-6a37d0da94b4",
+      "type": "cube",
+      "from": [
+        7.2,
+        14.0,
+        7.2
+      ],
+      "to": [
+        8.8,
+        17.2,
+        8.8
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            6,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            10,
+            2,
+            14,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            18,
+            2,
+            22,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            26,
+            2,
+            30,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            34,
+            2,
+            38,
+            6
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            42,
+            2,
+            46,
+            6
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "star_tail__trail1",
+      "uuid": "6e580798-700b-496e-90b3-a30cc752d522",
+      "type": "cube",
+      "from": [
+        8.049999999999999,
+        17.6,
+        7.35
+      ],
+      "to": [
+        9.35,
+        20.8,
+        8.65
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            50,
+            2,
+            53,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            57,
+            2,
+            60,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            64,
+            2,
+            67,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            71,
+            2,
+            74,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            78,
+            2,
+            81,
+            5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            85,
+            2,
+            88,
+            5
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "star_tail__trail2",
+      "uuid": "eeb61a61-c6b1-45fd-a656-b1fd1e74467d",
+      "type": "cube",
+      "from": [
+        7.5,
+        21.2,
+        7.5
+      ],
+      "to": [
+        8.5,
+        24.4,
+        8.5
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            92,
+            2,
+            94,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            98,
+            2,
+            100,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            104,
+            2,
+            106,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            110,
+            2,
+            112,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            116,
+            2,
+            118,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            122,
+            2,
+            124,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "star_tail__trail3",
+      "uuid": "b4a9de3e-b8cf-4251-be52-d8ef9cfd659e",
+      "type": "cube",
+      "from": [
+        8.35,
+        24.8,
+        7.65
+      ],
+      "to": [
+        9.049999999999999,
+        28.0,
+        8.35
+      ],
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            128,
+            2,
+            130,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            134,
+            2,
+            136,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            140,
+            2,
+            142,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            146,
+            2,
+            148,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            152,
+            2,
+            154,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            158,
+            2,
+            160,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "star_tail",
+      "origin": [
+        8,
+        9,
+        8
+      ],
+      "uuid": "84d87dcd-2ca7-4e00-b2a0-e26ed3598050",
+      "children": [
+        "b197b695-1a8f-4855-a3c0-6a37d0da94b4",
+        "6e580798-700b-496e-90b3-a30cc752d522",
+        "eeb61a61-c6b1-45fd-a656-b1fd1e74467d",
+        "b4a9de3e-b8cf-4251-be52-d8ef9cfd659e"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\moonlight_witch_skills_v1\\parts\\witch_meteor_star_star_tail\\witch_meteor_star_star_tail.png",
+      "name": "witch_meteor_star_star_tail.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "e11ef174-b6c6-4213-823c-6b247f8ca92e",
+      "source": "data:image/png;base64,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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBzZv4EPlYpSYwCfSkAAAAASUVORK5CYII=",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}

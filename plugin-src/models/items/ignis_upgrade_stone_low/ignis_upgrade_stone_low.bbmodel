@@ -1,0 +1,1597 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "ignis_upgrade_stone_low",
+  "model_identifier": "ignis_upgrade_stone_low",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "single_crystal_facet0",
+      "uuid": "f2e48dcd-7aaf-484a-bfd6-8a5a368b594a",
+      "type": "cube",
+      "from": [
+        6.6080000000000005,
+        0,
+        7.2806144
+      ],
+      "to": [
+        9.392,
+        2.195,
+        8.7193856
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            8,
+            7
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            2,
+            18,
+            7
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            22,
+            2,
+            25,
+            7
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            29,
+            2,
+            32,
+            7
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            36,
+            2,
+            42,
+            5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            46,
+            2,
+            52,
+            5
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_bevel0",
+      "uuid": "304b0d11-bdbd-47e2-9b07-7df544549aa8",
+      "type": "cube",
+      "from": [
+        7.05344,
+        0.018,
+        6.94208
+      ],
+      "to": [
+        8.94656,
+        2.1879999999999997,
+        9.05792
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            56,
+            2,
+            60,
+            7
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            64,
+            2,
+            68,
+            7
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            72,
+            2,
+            77,
+            7
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            81,
+            2,
+            86,
+            7
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            90,
+            2,
+            94,
+            7
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            98,
+            2,
+            102,
+            7
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_facet1",
+      "uuid": "02913ab8-7e6b-4bf5-a96d-89f2717259c1",
+      "type": "cube",
+      "from": [
+        5.7780000000000005,
+        2.21,
+        6.7710496
+      ],
+      "to": [
+        10.534,
+        5.255,
+        9.2289504
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            106,
+            2,
+            116,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            120,
+            2,
+            130,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            134,
+            2,
+            139,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            143,
+            2,
+            148,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            152,
+            2,
+            162,
+            7
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            166,
+            2,
+            176,
+            7
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_bevel1",
+      "uuid": "012cf049-2a7c-4096-8345-0f826f68434a",
+      "type": "cube",
+      "from": [
+        6.538960000000001,
+        2.2279999999999998,
+        6.1927200000000004
+      ],
+      "to": [
+        9.77304,
+        5.247999999999999,
+        9.80728
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            180,
+            2,
+            187,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            191,
+            2,
+            198,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            202,
+            2,
+            210,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            214,
+            2,
+            222,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            226,
+            2,
+            233,
+            10
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            237,
+            2,
+            244,
+            10
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_facet2",
+      "uuid": "f892163d-ba11-4c03-8365-8507ac9364c0",
+      "type": "cube",
+      "from": [
+        5.4719999999999995,
+        5.27,
+        6.50128
+      ],
+      "to": [
+        11.272,
+        11.545,
+        9.49872
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            248,
+            2,
+            260,
+            15
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            264,
+            2,
+            276,
+            15
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            280,
+            2,
+            286,
+            15
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            290,
+            2,
+            296,
+            15
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            300,
+            2,
+            312,
+            8
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            316,
+            2,
+            328,
+            8
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_bevel2",
+      "uuid": "a5e58e8c-634d-4953-87c5-f2a10f43bf6b",
+      "type": "cube",
+      "from": [
+        6.4,
+        5.287999999999999,
+        5.796
+      ],
+      "to": [
+        10.344,
+        11.538,
+        10.204
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            332,
+            2,
+            340,
+            15
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            344,
+            2,
+            352,
+            15
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            356,
+            2,
+            365,
+            15
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            369,
+            2,
+            378,
+            15
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            382,
+            2,
+            390,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            394,
+            2,
+            402,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_facet3",
+      "uuid": "8cfbc05d-35a5-417b-9d34-f073f649d6cd",
+      "type": "cube",
+      "from": [
+        6.438000000000001,
+        11.56,
+        6.7710496
+      ],
+      "to": [
+        11.194,
+        13.245000000000001,
+        9.2289504
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            406,
+            2,
+            416,
+            6
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            420,
+            2,
+            430,
+            6
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            434,
+            2,
+            439,
+            6
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            443,
+            2,
+            448,
+            6
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            452,
+            2,
+            462,
+            7
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            466,
+            2,
+            476,
+            7
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_bevel3",
+      "uuid": "4306c7cb-fb03-45fa-9b1e-c99ed56a65ae",
+      "type": "cube",
+      "from": [
+        7.198960000000001,
+        11.578000000000001,
+        6.1927200000000004
+      ],
+      "to": [
+        10.43304,
+        13.238000000000001,
+        9.80728
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            480,
+            2,
+            487,
+            6
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            491,
+            2,
+            498,
+            6
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            19,
+            10,
+            23
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            14,
+            19,
+            22,
+            23
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            26,
+            19,
+            33,
+            27
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            37,
+            19,
+            44,
+            27
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_facet4",
+      "uuid": "59f5c67e-58e9-48f8-b3d0-c3f4d4b38cbc",
+      "type": "cube",
+      "from": [
+        7.109,
+        13.26,
+        7.0558064
+      ],
+      "to": [
+        10.763,
+        14.605,
+        8.9441936
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            19,
+            56,
+            22
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            60,
+            19,
+            68,
+            22
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            72,
+            19,
+            76,
+            22
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            19,
+            84,
+            22
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            88,
+            19,
+            96,
+            23
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            100,
+            19,
+            108,
+            23
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_bevel4",
+      "uuid": "2fcd5773-f39f-48a4-8ca0-4ff6c329ac29",
+      "type": "cube",
+      "from": [
+        7.69364,
+        13.278,
+        6.61148
+      ],
+      "to": [
+        10.17836,
+        14.598,
+        9.38852
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            112,
+            19,
+            117,
+            22
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            121,
+            19,
+            126,
+            22
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            130,
+            19,
+            136,
+            22
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            140,
+            19,
+            146,
+            22
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            150,
+            19,
+            155,
+            25
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            159,
+            19,
+            164,
+            25
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_facet5",
+      "uuid": "6d1a7bc5-5c5e-490b-a227-555c5e0bf79e",
+      "type": "cube",
+      "from": [
+        7.756,
+        14.62,
+        7.3405632
+      ],
+      "to": [
+        10.308,
+        15.625,
+        8.6594368
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            168,
+            19,
+            174,
+            22
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            178,
+            19,
+            184,
+            22
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            188,
+            19,
+            191,
+            22
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            195,
+            19,
+            198,
+            22
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            202,
+            19,
+            208,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            212,
+            19,
+            218,
+            22
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_bevel5",
+      "uuid": "4b05a248-f94c-43ff-bd0a-c23b6b213e23",
+      "type": "cube",
+      "from": [
+        8.16432,
+        14.638,
+        7.03024
+      ],
+      "to": [
+        9.89968,
+        15.618,
+        8.96976
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            222,
+            19,
+            226,
+            21
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            230,
+            19,
+            234,
+            21
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            238,
+            19,
+            242,
+            21
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            246,
+            19,
+            250,
+            21
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            254,
+            19,
+            258,
+            23
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            262,
+            19,
+            266,
+            23
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_facet6",
+      "uuid": "308524ed-446f-4adb-827c-eedd8faaf5ff",
+      "type": "cube",
+      "from": [
+        8.321,
+        15.64,
+        7.5953456
+      ],
+      "to": [
+        9.886999999999999,
+        16.39,
+        8.4046544
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            270,
+            19,
+            274,
+            21
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            278,
+            19,
+            282,
+            21
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            286,
+            19,
+            288,
+            21
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            292,
+            19,
+            294,
+            21
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            298,
+            19,
+            302,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            306,
+            19,
+            310,
+            21
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_bevel6",
+      "uuid": "b35d8e36-daab-45ab-8c31-7b8f42d1f908",
+      "type": "cube",
+      "from": [
+        8.57156,
+        15.658000000000001,
+        7.40492
+      ],
+      "to": [
+        9.636439999999999,
+        16.383000000000003,
+        8.59508
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            314,
+            19,
+            317,
+            21
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            321,
+            19,
+            324,
+            21
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            328,
+            19,
+            331,
+            21
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            335,
+            19,
+            338,
+            21
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            342,
+            19,
+            345,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            349,
+            19,
+            352,
+            22
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_facet7",
+      "uuid": "349ec38c-6cbf-4fe8-905d-84a3a125ff4e",
+      "type": "cube",
+      "from": [
+        8.838999999999999,
+        16.405,
+        7.8351408
+      ],
+      "to": [
+        9.477,
+        16.985,
+        8.1648592
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            356,
+            19,
+            358,
+            21
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            362,
+            19,
+            364,
+            21
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            368,
+            19,
+            370,
+            21
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            374,
+            19,
+            376,
+            21
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            380,
+            19,
+            382,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            386,
+            19,
+            388,
+            21
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_bevel7",
+      "uuid": "cdc9d24f-eb79-405d-af4b-b6f8e18ce819",
+      "type": "cube",
+      "from": [
+        8.94108,
+        16.423000000000002,
+        7.75756
+      ],
+      "to": [
+        9.37492,
+        16.978,
+        8.24244
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            392,
+            19,
+            394,
+            21
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            398,
+            19,
+            400,
+            21
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            404,
+            19,
+            406,
+            21
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            410,
+            19,
+            412,
+            21
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            416,
+            19,
+            418,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            422,
+            19,
+            424,
+            21
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_glint0",
+      "uuid": "b07e1d20-6619-4e81-829f-423ecd60f3ac",
+      "type": "cube",
+      "from": [
+        7.444000000000001,
+        6.12,
+        5.726
+      ],
+      "to": [
+        7.564,
+        7.65,
+        5.806
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            428,
+            19,
+            430,
+            23
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            434,
+            19,
+            436,
+            23
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            440,
+            19,
+            442,
+            23
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            446,
+            19,
+            448,
+            23
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            452,
+            19,
+            454,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            458,
+            19,
+            460,
+            21
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "single_crystal_glint1",
+      "uuid": "d7af8639-ef41-4e4b-912e-c42536aedb29",
+      "type": "cube",
+      "from": [
+        7.636000000000001,
+        8.84,
+        5.726
+      ],
+      "to": [
+        7.756,
+        10.37,
+        5.806
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            464,
+            19,
+            466,
+            23
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            470,
+            19,
+            472,
+            23
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            476,
+            19,
+            478,
+            23
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            482,
+            19,
+            484,
+            23
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            488,
+            19,
+            490,
+            21
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            494,
+            19,
+            496,
+            21
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "crystal",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "uuid": "9853790e-9c65-478a-bebb-c2df91d97626",
+      "children": [
+        "f2e48dcd-7aaf-484a-bfd6-8a5a368b594a",
+        "304b0d11-bdbd-47e2-9b07-7df544549aa8",
+        "02913ab8-7e6b-4bf5-a96d-89f2717259c1",
+        "012cf049-2a7c-4096-8345-0f826f68434a",
+        "f892163d-ba11-4c03-8365-8507ac9364c0",
+        "a5e58e8c-634d-4953-87c5-f2a10f43bf6b",
+        "8cfbc05d-35a5-417b-9d34-f073f649d6cd",
+        "4306c7cb-fb03-45fa-9b1e-c99ed56a65ae",
+        "59f5c67e-58e9-48f8-b3d0-c3f4d4b38cbc",
+        "2fcd5773-f39f-48a4-8ca0-4ff6c329ac29",
+        "6d1a7bc5-5c5e-490b-a227-555c5e0bf79e",
+        "4b05a248-f94c-43ff-bd0a-c23b6b213e23",
+        "308524ed-446f-4adb-827c-eedd8faaf5ff",
+        "b35d8e36-daab-45ab-8c31-7b8f42d1f908",
+        "349ec38c-6cbf-4fe8-905d-84a3a125ff4e",
+        "cdc9d24f-eb79-405d-af4b-b6f8e18ce819",
+        "b07e1d20-6619-4e81-829f-423ecd60f3ac",
+        "d7af8639-ef41-4e4b-912e-c42536aedb29"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\ignis_crystal_stones_v2\\ignis_upgrade_stone_low\\ignis_upgrade_stone_low.png",
+      "name": "ignis_upgrade_stone_low.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "1b9d2edf-135a-4dc5-8e72-c58a668d6ae1",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAdl0lEQVR4nO3dW4wk13kY4FM9t53Z2d3ZKy+7vCwpXgTDIinJEuIgL3nIixTYRh78muhBdhAEsPxgSXBsAUEASwFsAo4SBAnkJEAQIA4QBJCekgfLgGGZpIRYEiXFokiRe+fukjs7uzOzM7MzHZxTVd1V1T0zXT2j3aX8fURze6r+033qVPW5VFX3CQEA+Fsni/879/lPdCenp8PWxkZYXVwKW5t3w8LjZ8LE9FRYfu/98MS//naruDd+87nu3bX1sL6yGiYPzISY5rn/+Mau6xZf/nR3cmYmbN29G1ZuLIZuN4SNleUQl80dPxYWfuvrKe78Fz4xJG4lxR08fjSc+YNXUtzF3/073fg+67eXw1Z3K8zMzYXpublw5sujrf/RPznbjXmMb7By42a4s3gzTM4dCHNHj4YP/8lbI8cs/fGv9N6n290KU8X7LHzu6yPl4/znP9FdvHApHDxxPEwdmAkr799I27q1uRk2Vu+EY088Fu7eWQvvv3MuHH3isfDYV17dU7pym7rdbli9sRju3FwKkwdmw9zRI+HD/+mnI8fE/Vm+f4xdff9GmJiZCd3y/Z98PGzE93/7nZSXhc99o7d/d8z3k4+Hu3fuhPffLvL95Tzf537nl7qTM9NhY3U13Fm6ldLcXVsL68vx2JgO8ydP9raxTWzc1ltXr4W76+them42TE7PpP10d/VOyk9Me/jhU7WyaRN/4w8/lfKyvroa1oq8bKzdCRspLzMpLwu//Y1avuuxa0VsPd9x/984dz6V4/zJE2lbV957P0zE/Gxtps/x3fWN0C3+zSYn037Yr/Q//MdPdidifXF3I6zeXEqf1yOnHw1xWTxmfuG/vNMqLh5PMT/zJ06GgyePh/WVlbDyXjw2ptOxEY/l40+fDXeWlsL1N95Mx1rzuOqnP5HqjLQ9Kf1WOqaq6WPZVo+vWB633r0WNov9mtJtdcNmLP/V1ZTfww8/VCu/NvHxuLl56XKYPboQZg7Nh5Xr76WY9eKYX7u5FOLn4ujjZ2rHWts0i3/06XR8xnxNzc7m5bfVDXfvrFaOz4d6x1zajlp83P+xvOJ25MdodTsufOGT3RsXLqZjJr728vX3Urq4j2Idd+yps2Fzbb33uS/ruXHT5XXRgdDd2gqrN2+GhcdOh+5WN7VJv/Cf3x45ZvEe11exXOMxsX57JR1zU3OzYX1lOWysrKbtPnTyZK0NGDW2jU7qBWRZqqziG2SdLGSdTpiaPZA2pNOZ6PcWRowLWSd1CqKJqamYcKR18fViJdyZnErvFRvVuMNmjx3N/94lbu7YQi0uvlfMX4yPy2NBtVrfyULsrHQmJ3t/zy4sNEpw95is8j5hjHzE50dOPxJuXXk3HVi11+5kYXr+YLj+5lupM7Zf6WrblMVtOhy6tW3aPSZu147vf3AuXP/Jm6lyirHV8to+XadIV+a70zgu1kP8oJe6m1vp2Dh44sSQY2jE2CxLlVJ5nOXB3d7j0EMn9xZfHENTA3npDsn3drGD+Y77ZOGxM+HWlavp85K2tbK+W+QnVubxke+H/U0fG43YIMV85fvuYOokjxOXFflZunIlNT6pDBr7NFaMi+cupOUxP9m26e8MbE81fYptpI+x86dOpO3equzX2EDE8j/00KmB7Wobf/iRh8Ptq9dqdWPMw/TsbGpAYsO1H2ni8dltHJ/l/mzmK9smPnS3evEDx93pR8PS5Svp85vqvULM40ysd3qf+72ny+uitXz7i9i8Teq0ign3ob6KHZp4zJXbmqUxeRbmT5wYODZHjW0jvVIshPhIDdBE/rj8vR+kRn1iot+wjxqX1ncm8pgizSjrOhMTqUFZvHAx/duZzP+eiM+r+SjibhZxE5XYrJqPVJnk71Xmu3ng7Lg+dnLSduYxZz72Yh7XMia+ZnObsxb5iJ2KvNyy4nn10QmXvvd63Dl5us4+pIv5SY983ZmPvtB/nRYx+bZM9Le5evx0JopjJ3/ePEbiMdWP7aeNj5guT5O/dv39OuHGO+d7+eqXQX0b28RWlx8/ezYvv6wTTqdtzvYcX5ZbzEuqWIpyzY+bbEi+s36+06PcD0V8fxfl/+v923+k4y/LwumXPlL7u3HY7jF9Pzb9V4lrVs6jxJXHatpv584Xx0S/rIc9wo7p+2nL1+nskL4sj5i3Y2efqG132KH8Ro+vlEMZk8qjXv7NuqNtmlTrp2MyC8eeerIol7gvX8jj0zFXyVc8FIv440892TvO4r7P6674qMQX9WGspxfPXwzHn34qr7MnJlL9ePn7PwidSp2553Rxv6VleWwel7cHbWI697i+Krf35vkL4cTTZ4vtfKmXz2FlM0ps+zMARWOeer7FxpTLahXVqHFFo5gKIDV6I64rdkhs0E986Klw6uMfLToCjYa9iOsUcWc+/tLwuHgcT3TC8afOhtMffTG9b7cyRt1tfSerHwhpR8a8T060iunGz2DxPo+MkY/+hyx/n3gqrHxebXjLD+n+pCvWZZ1w6buvp+fVTthIMenvvFxunLuQtq/8ID76sXw78w/k8GMkxi5W0sXY0710xaPWKSnSxoY3VlRlw1iWQzZebHVZvzz7nZ+9xueVdGVf9PZLqnkHRkm116k+BmLL+r/sMJQNbL6y2nj0GqPqQGKP6WuNUvG49N3v98plrLgdGvv4uPy91+vLhh7X1Yq9/pqXdkhflkf+b5nnkBrObIfyaxdfabRrZdzfF3tNk4Wy09h89Lc5xvT146sdinS89cqoU68T4+e+aGzrDe8PK393Uuxe05V1QzPtwMBz15jsntZXvTawsl1lJ2egbFrEjnEJoD8qT43Qx17o9VbqH6BR4/Kee1kobdbFa3oHDh8KYWY6hOnpMHvyRFi+dn3buHitKJ46jKeobg+JK89WpMKKZyqqvcJd1ncmJtP2pg5Pbwc2duIoMZVtvvr92BuMHYTR81GtjBaLijgfHRYfwEYltvd0gw3RwL4aJaa3XcWHpjyAO53wbqpoJ3ZNlzpTxYe2rOBrve3GabLqyK3e0dmmbFrGDjQ2lUZl7PhehyGeMcg7I4+UjcQOnYtjZ58sRuH5yG2gY9FvwYeMPIf/u00PYMz0/YavOrpvhIwcN6xMq53ahyud2upobOgZzOLRq6yH7P8yvlkezYaw0soPLb/R45udhX6a2MHunY0ZKLx2aZqNd79eqHQEhnZQqx2H4oxZsa7a8eyfEe1/fuOoNR+x9hvg7Ua5bdOlwV9x1iBPV55tzVrFZPejvhrS2amWwTixbaRWJs9Y/Dd/ofyURT7CD9WR6IhxcWPjX3ncRMi6o607+Jv/Y6QLGQ9/6c8rcd/ePrByuqbX6WixvizU/EAp4xplMkJMqkSqFU/c7jb5SL277kDlF6+/XY4j7+pp4EaHbZx08cCKuV88dz5di+2NXlvGlJVv/r7xAzGRn3I8dChcfeXb9ZFYdXvT32UlnqeLo/SZQ4fCuVe+HbZ6FXRjX/S2t36ZIz9utyubNrFDKsB9jO9fpqkcLwOV8WC+e/u1WREXz3sVfOX0erfXSOQj7Vojsk/pe3kZ0lkYJ67WUBWjrRPPfig/FrrdcLU5em8eV0X68piL6U8W6dNnoqjPdkxf5LNeDvUOzH7El2dYyrMt1dfYc5rY6HWLtGUHvhvP4n1/aEeyjC8HD/HR7dUhw86uZWHp0pX0dHbhSOhMTaX6Ig5qDhyaD7fX3k+vsXTxcjhy5tE9p4vL4s2j1b/jDbIHjhxuHXMv66u4vctXr4W5Y0fz+y8qndzl69fTDb1jxbbvAGRh+fr7eWF0u6nSiaeg400SB48fq2zoaHExs/GGhWhzYyPd6T/Suv1W3Fy3dXczHUjxDu94I8no67N0kJQ3bsTCjndgzh450jpmcg/56FWwvdF2/kF89IVfDOdeea1SYeWV9J7TpQoxz1dtlN8ypvqBPhA/0JNTIcRLBJOTYerQfDoOhn6gs05YunQ5vXyqCCb7FUG80/luke7mxUth4czpwe0tr43XzlBsUzatYrN0ajDuqzMv/GJ4+1uv7lzurePzRjz+/W61ct0p31lWr4gb5V/+2xtsVk8PbzfC36f08bp6rKxuvH0uHc/dPcalxqo49sp7IWLao6mSng/XXv3OYGe3qpK+fhYgr6zPv/qd9Lpb1XtBqhodovpIu182+xHfTNM8A7O/aeJxlNfnqbFvxA90BGtnDSpnEYYO0H4advbGntM9/dXXdx04jhIT7nF9Vd/enbWJbd0BeOj3vznSi48a9+TLf52Ns26/Pfz7f5btZf3T/2a7g+ZCq5i53/jTPeUjjQzjf0XFFBuVU889M/QU/L6k63UcylH9eDGjntFpeuhL3xyrIuhvb330PDT/Y8fmN071yq68pLKH+HxQ37xJs3pKNjRGY9WbOptnFsLwijv0b0ZLlVWWhUdf+kg4/9p3dh5x7yF9swHca1x8vnjhQn5GLctS5Zru+Skq6cmDc2Fz8WaqfLc6m2mEH792VU9/sThbkqfvnU6NlXxKv95LHz8v8eteu4/odx+dt42v3n/R/3uf0xQ3k8YOan/kP9ig984udPJLiXEwU3Y4y8sDQy9NfMAcvNf11QOgf6GZB1b8sMXv+pYNx9TMTH7DY6zE5g9WepiXw0KtZzpeuuFnNW6F2crpspFi7rG4XbeGnibL0n0k86dOjh/77rX0fHp+Ln2FKMbG3v7Sykr6mtzhRx4aOz4fgZWj+nJE1r/u2tjIXmwZV715sRZa1srbXLMvG/be38V/+5a+0QCWp7+L4W/ruIO7dKSH+1brAUzdm/18FnnpNbCVMzJhh/IbNb7c1rgsNsynnn82jRrj3fbn/uq1XkMc9pqmclmq7KDGMyhX4hmqYR3ayhmC2GnIz5jMh3d68c088UGhA/ABMLzienWb6B/vOd32ZzVCq5h7rU0F3yb26a/+oBJ7c0gvfzmEcH3s+H5nZGGgMxJvbD00UselM9Bx6TU6RSMdG4h0zbtoZPsNQeV09LCR+V7TF8tjo/TTv/jWrmcAto273xqXRJoj+t0uoewW3+8I1UfuzU5Xtk9pmvmo3dg3sNnNDmDl0tmDtI9oRQcA7rPdLhGN23EZ3jj0R4CXi5u++jePjdK4jJN+m+/Bt4y736oNZ+wMxR8SOv3iR8I7f/Xqtpcs2sQP3jPQ71jVymOPaWpnqA7O5ZdQ4g/WLBwJG5dXwq13r6Zf9tsuvrzDfXabeD44dADg51b/OnC1cYhP6yP4aiOR7WP6/DWGjUrHj7ufyjLInx8/+8RAnoeVX5v4agerfPTuzi+/HrnHNG06nMM7ncPOIv6ozUvygBjvy4PAg6/Xxgw2ruWvuPVGi72GZB/TV36Upj4qbQ7sR427zyo32Q2MrntnR8aPL/+u3idQ72RV9ske0kDJGQD4OZVG6kMa1/gDQv1Rdr3xyPY1fVZ+fbx2yWDwGvNocfdbWR7NRrZ21mIP8fkJg2bskEZ9r2mg4AwA/LyK3wK5eGnga2/lXBRxYpGoXBa/9tYcXu41/cr7ld8NST8THZctDlz7HinufsvymzKHXQuP+U7XyRvb1SY+v9Z+NT2PZdG7yTM24kXaOFFOtsc0AAAAAPxtks4L/egzT3XjXMbxFNLs0YX8tNVWN2ysroaNYt7s+DWPD//JW2PF3/jDT3XjpD3rq6vpx2PinMkba3fCxvJKeh5/x3jht7+RYs/9zi8NiV0rYuOkPyfDY195NcVe+OInu0uX83zE70XHfGxtboZTzzyVTq+ln2x87HQ48wevjBX/N599pru2vJLyEefwjqdAZ+bnw/Nfe3Ok9Ysv/8Mh5bQVNlbv1Mpp4XNfz/P3hU92l3Yo16ki/syXi+35wie7kwdm0lzjce70I48/lubrXnnvvfD4V14bOSbuz1jOW3c3wsqNxTTV98ZKvm8OHj8anv/aW63iFv/oU924bfF05OqNxXDn5lL69bC5owth4XP5fj7/+U+kfMUXWWnEPPblfP+e/8Inive7O/T9yv00atwb//T5bpwTfGNlNcT37kxPh+f/wxu7rlt8+dNDXn85vf7c8WNh4be+3iofl37v73bXbi+HtVu307XvA/MHw/TsgXB6xPU//o1ne+uj6bR+Ljz/tZ+MtH7pj3+1Gz9f67dvp2Nham4uTM/N9Y7Di7/7y7X1cV18lMfdXvO/9NVf68afu45z2K8tL4fn/v3f7Lj81ld/rfd6ccFU8XpHinLf7f2ufOnvpX27Xuzb+PPjj/6rv9x13U+KY6K67tnimNhp3e1/948G1h3+5/8rrbtcvN/GkPfb+tPP1rb/9L/8ix2Xty3H7p//i+7W8kpYv3otbC4vh/l/9j/Het/7lZ9u9/VuftvagXT7Wpad2WX5N7shxMtJ8VLVRMiyl3ZZvtgNYSWEEL/yuByy7JeL5T9uLP/VBzI/e5gNMAvzD50Ky9ffy69TNa4XHXro1MB1p1bxnSz96lxswErdza3Q3eqGgydOjBi7NRibZeHQw/V85Ne+JtP3bg+feXTP8dNzs+mX3OIjTnpTNcr6NuUUrwce2iW+ec0wllV87yj+9vTq+/mEGa1iUpmvpd+wTu/Z7abyjj9MM7hvRojLyrjiHtMsS9c9K9NgpM2I+doxptMZMV8jxmVZmjkyihONjLxum9efPXZ0rHzEbY3XhOM+idfO40+x1n59rcX6uHxqdrYxLfLO69P1+wPFa8bncX02fH16Pjs7cG17L/m/u3onrUtlVZk+ervl/debTN9Xb/t+8fnEzEyKi/v4Z76ucixN7HCcNde1LZe2y7urd9KxvbW2Vps2/Wf9vvuVnxDiZD4bxfMruy9fjT/CdTefgGdlhOXhTuxehhDWUkO8+/IHLT/jTgYUb+IpbhoppxvcClmahjH+aEV580qpdXx6vpX/7vTcXHF3al75pIqpMUfyVhEbRx3132hvzA9e3HyUpnosHvE1r7z+o97ftQ9f2/j4YZ2cDCc+9FQa3S+ev5Aq9JHXT2RpnuZy+sm8nEKlnBrTUcaZBeNsZZVy7Vbi85t66vExD2Xer7z+w9TBqW/z7jHpfTrdcPPCxTRazLKtoeUxalxz0pU4zWo8s1EzEPNiWLpSPfjL9+s03m9im3ztHlfd/xMt1pWvH39HPk3SlG3uGLdrPor3ib+q996bP+01COOun5yearm+PC4n0gig2dlM6YvjMB6v6bjbx/zHsyOb6+tp9Fv9vGy3PP32f/ycPftMeO/Nt9qXV9xXsaqcnr436xr1zE51UHVdf/untimX7ZaPVo6b8azU+nqYaP36D0Z+8l/VjI3rZmpPdl2+cjOE1aUQNjdD6I6wPCyGEOJEdfHzMsryBy0/7aVWOlYGeYNTnXO4mJu+/Lv4zfdx4vOvpNRnpOtNZNKYwrTsHNRnsOtPVFEbAReTeMSKOFbOsSF+7OMv9Srd9AGr9CDHjc8bzryTUI6kR1pfVrKVeZvj81hOvXmcB8q13mGIMf1yjRVzYx7sycnU4FQ7NdVtGCWmuh2xTM5UymSsuOL3xMvHpXLa6B1i4rzZAzFD32/U/O8cN866srN36uMf3VM+0og1doTjib/JyTT748CItvX6bOT16edoJybSXOsPp7nW66OI+BGLx9rx3lzsjVHGHvMfR3hlxd4cKQ5bns5SpNfrprJs+37xeZx5NMZt3r37s18XP6eT+Wxw8VHdlnKWuGHHRb79sdHIO1+jLR+9HOOIOxSvs/f3vff5yUe75WNy9+XlRFHpMcLyEEfW+fsOjriHLX/Q8jP2GYCsV9g3z18Mpz78bJoeM032kBqhxvzHbeNTjZI3iMfPPpm+lvLISy+Ec3/5yuDc073Y/PvGMfb0Sy+Et7eJvf3utXStOX4labLojcfryDdXLg+dpKVt/OTsbJqmN4rXGGvzR++2PpZF8W88O3Dqw8+luaXf/VY++h+oeOMZgOJDsji0XPPXG5jjujhvPmxCnpFismKa58OH0n0WsUzmTx4f+jv0I8UVp5ab0642R5HNmPLrZTu/34kR8zU8Lp5WHDYV9W7rytcPM9MhTE+H2ZMnhk4aNEo+Htllas/d1j/zb3+4p/W9Oc0nJsK17/8g3Q8zcAan6IzFzufBY8fyX/7bp/w/+fL/zdos322Wtt3e7+QX/082zrqzO8xcutO68rJb2+PsxBf/99DX3G5523Kc/sx/bfX6D1p+8sauXNXdfXmsX8vjtrv78ix7cej7Ztk/+IDkp728uxErrqv9hrEznV/TTg3jpcvpBrnDD5+q5qBVfD7K7TamMK1Pw9oPzmPrZwuKWdEaZwDqcyS/FUL49pBN/H9jx9cndRm02/r0Hd1KOYV4KjbeK3B0IWxcGvIb2i3LdZTfhR8l5kO1BuOdxtprrePK3vziufPpvojefqxElzE3ejGdgZj6/hq2r9rFjVuhjzpN6Kj5uN/yjuuB1HGNGV67tRwOHJ6vBqTr6P2ObWM9Ozrwmf+27fFyYocOB7seuUWDmo22vLgPZ+BnELdb/oHPz5gdgHrFfiuE8PaOs5e1jc9/9aroCBQN/rvffb04DTxkCtEituwcXN4m9udtfunBDsprH8jf3I4jzHT4V0f2jSlG03Xd8vpttZPHz9xuvwX/8FjT5sLPVpb9/azV8kO/3mr5Bz0/47gnNW4+cG9cz+9d14//VmMr01L2zhYUI8jiPgIecFmWf2Wr2LFx360tLQ2c3r/TiImXJvxiGcDP01wAaSRfjuqLGwJ7NwY2+iC93xfvny3ofRNA4/+BMPfZ/75rL+3U7/2ZnhzAfXRvzgAUv4kdvw/d+63q4i7/uHzgxr4Ue7QR20k3XRkhAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABA2NH/B/AWCfklT9gRAAAAAElFTkSuQmCC",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}

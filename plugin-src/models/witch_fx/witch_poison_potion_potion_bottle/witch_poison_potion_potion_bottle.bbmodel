@@ -1,0 +1,747 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "witch_poison_potion_potion_bottle",
+  "model_identifier": "witch_poison_potion_potion_bottle",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "potion_bottle__bottle0",
+      "uuid": "0f0b7a3a-b44a-4f9e-8799-f6d2c1a68a2c",
+      "type": "cube",
+      "from": [
+        6.5,
+        2,
+        6.5
+      ],
+      "to": [
+        9.5,
+        3,
+        9.5
+      ],
+      "origin": [
+        8,
+        6,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            8,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            12,
+            2,
+            18,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            22,
+            2,
+            28,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            2,
+            38,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            42,
+            2,
+            48,
+            8
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            52,
+            2,
+            58,
+            8
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "potion_bottle__bottle1",
+      "uuid": "af0892c3-527c-42f3-9ccf-1bbda865a803",
+      "type": "cube",
+      "from": [
+        5.5,
+        3.03,
+        5.75
+      ],
+      "to": [
+        10.5,
+        4.529999999999999,
+        10.25
+      ],
+      "origin": [
+        8,
+        6,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            62,
+            2,
+            72,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            76,
+            2,
+            86,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            90,
+            2,
+            99,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            103,
+            2,
+            112,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            116,
+            2,
+            126,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            130,
+            2,
+            140,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "potion_bottle__bottle2",
+      "uuid": "916a31cf-d828-44d9-bb32-28ec233da10f",
+      "type": "cube",
+      "from": [
+        5.0,
+        4.56,
+        5.5
+      ],
+      "to": [
+        11.0,
+        8.559999999999999,
+        10.5
+      ],
+      "origin": [
+        8,
+        6,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            144,
+            2,
+            156,
+            10
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            160,
+            2,
+            172,
+            10
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            176,
+            2,
+            186,
+            10
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            190,
+            2,
+            200,
+            10
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            204,
+            2,
+            216,
+            12
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            220,
+            2,
+            232,
+            12
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "potion_bottle__bottle3",
+      "uuid": "dc248b0e-9e27-4b39-afa5-0e293ae928ee",
+      "type": "cube",
+      "from": [
+        6.0,
+        8.59,
+        6.25
+      ],
+      "to": [
+        10.0,
+        9.79,
+        9.75
+      ],
+      "origin": [
+        8,
+        6,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            236,
+            2,
+            244,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            248,
+            2,
+            256,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            260,
+            2,
+            267,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            271,
+            2,
+            278,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            282,
+            2,
+            290,
+            9
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            294,
+            2,
+            302,
+            9
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "potion_bottle__bottle4",
+      "uuid": "2937321b-27d2-4656-be9e-89fbfa11b4cb",
+      "type": "cube",
+      "from": [
+        7.0,
+        9.82,
+        7.0
+      ],
+      "to": [
+        9.0,
+        11.82,
+        9.0
+      ],
+      "origin": [
+        8,
+        6,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            306,
+            2,
+            310,
+            6
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            314,
+            2,
+            318,
+            6
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            322,
+            2,
+            326,
+            6
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            330,
+            2,
+            334,
+            6
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            338,
+            2,
+            342,
+            6
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            346,
+            2,
+            350,
+            6
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "potion_bottle__poison_fill",
+      "uuid": "9a64cfb7-4369-4d91-8198-d1157252f45d",
+      "type": "cube",
+      "from": [
+        6.25,
+        4.8,
+        5.365
+      ],
+      "to": [
+        9.75,
+        7.6,
+        5.515000000000001
+      ],
+      "origin": [
+        8,
+        6,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            354,
+            2,
+            361,
+            8
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            365,
+            2,
+            372,
+            8
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            376,
+            2,
+            378,
+            8
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            382,
+            2,
+            384,
+            8
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            388,
+            2,
+            395,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            399,
+            2,
+            406,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "potion_bottle__cork",
+      "uuid": "bad266c6-feac-4fd9-b742-56d2a51c1022",
+      "type": "cube",
+      "from": [
+        6.9,
+        11.85,
+        6.9
+      ],
+      "to": [
+        9.1,
+        13.15,
+        9.1
+      ],
+      "origin": [
+        8,
+        6,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            410,
+            2,
+            415,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            419,
+            2,
+            424,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            428,
+            2,
+            433,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            437,
+            2,
+            442,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            446,
+            2,
+            451,
+            7
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            455,
+            2,
+            460,
+            7
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "potion_bottle__glint",
+      "uuid": "531f57d3-e4fb-4fe7-b0b2-0ba6b7432292",
+      "type": "cube",
+      "from": [
+        6.525,
+        6,
+        5.2700000000000005
+      ],
+      "to": [
+        6.875,
+        7.4,
+        5.37
+      ],
+      "origin": [
+        8,
+        6,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            464,
+            2,
+            466,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            470,
+            2,
+            472,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            476,
+            2,
+            478,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            482,
+            2,
+            484,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            488,
+            2,
+            490,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            494,
+            2,
+            496,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "potion_bottle",
+      "origin": [
+        8,
+        6,
+        8
+      ],
+      "uuid": "3a100a88-72ba-4701-a3e8-5bb2f3cbfd58",
+      "children": [
+        "0f0b7a3a-b44a-4f9e-8799-f6d2c1a68a2c",
+        "af0892c3-527c-42f3-9ccf-1bbda865a803",
+        "916a31cf-d828-44d9-bb32-28ec233da10f",
+        "dc248b0e-9e27-4b39-afa5-0e293ae928ee",
+        "2937321b-27d2-4656-be9e-89fbfa11b4cb",
+        "9a64cfb7-4369-4d91-8198-d1157252f45d",
+        "bad266c6-feac-4fd9-b742-56d2a51c1022",
+        "531f57d3-e4fb-4fe7-b0b2-0ba6b7432292"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\moonlight_witch_skills_v1\\parts\\witch_poison_potion_potion_bottle\\witch_poison_potion_potion_bottle.png",
+      "name": "witch_poison_potion_potion_bottle.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "a4349117-2a1b-4679-aa45-3dd237ae44c4",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAARYklEQVR4nO3c269dx10H8G3HuV9RubRFIP4BQAgkVAGCJx7gBQGiVFwrqBAS4tKmqFCqNEDapmlaWngjaUNI1aeooCKVS1UQQoC4iAfEE+KhLzxAInJx4tiOfdBvH3+Pf/5l9vGJXYIcfz7Syd5ea2bWrJlZM7NmrZ3NBgC47hyr//zsJ96/V597e3ub8+fPb3fk8/jx45tP/cpvXRKu9r388svb/SdOnNjccMMN27iP/OL7t+He/rH37VWYY8eObfefO3du09N//N4PbMO943fv3zt79ux2ex0nx8sxctyfeOjX9mp7pbfy2Dt/e7vjpz/6G9v8VbgKn+OuwlWe6xh17KnnvTz6S/dv4/3Mx+/b5rf29bzkOHXMSrf21baZr5WKU8ervxtvvPHgWBUn+ej1UWEqzz3fOc5PPfze7cbUR+U159Dzmf1/8K4HLomX8kj5Vdyq55R97a+4vTwqzZnP5O2mm27axk+a2f6H7/7gwTkm/eSz0pv1PNvSrMdKt7bn/JJW2lK253wr30m7t/lKq6RNVjqVRj/fM2fOHNR/4iZeHSdtoPbVuVUaye+Pf/g9e1UmFaaOUfsrnR6/t4vU9Sd/+TcvuQ56e6j0Zvn38unXcS/Pvu2wdppzSvoJW3mpz+Q/11vPX8Lmuql9Ofe05dRBL+eUU89rz2+VW21/4lc/9Ip8pyzLbKf11/f3/PWyqXCVp7TTOtd+nqn3y13fvaxyTeUYPf+//rc/uK2nfk3PsvzI9/zJNuy7/vL7t20+ZTnzXBK20k1fUX8Pftcfb7e/84vft00j7fuBtzy53f7ev/uhV4wD6c+S5w995x9tw77nb37goC2mD0jbL1XHD33357ZhP/Zzbzmo/zvvvHP7WfVbf2+7/7PbMB//+e/Yu/3227dt4qWXXtrcc889m7rWnn322c0v/N5fb8M8cu/3bo9Z+a6/nHd9vv3Bz2/DPPnAW7fHOnXq1Db+HXfccXAdvfW+/fN8+B3fvlfbb7vttoOxrMLXce995B8uOdbp06c3Tz311OaWW27Z5r3i/OQH9sv3v87v7dWXujTq8w0XLpLa3tvBVx8/fPt/nt3bO35sszlxw2ZTpfcVF9L576q9vaqP/b83ntjf/sze3l71FC+f32zO7202b7qw/Upsa7BOPA0wFZ3OqAog6nufIOR7ha00erh+oeav/t3Tq0JPx5Ew6ThnuDTw+ffCCy8chKvvOYcZrtKI3vmu0kynXt+rEfV4GYRW8aLSTieXeKvwiZOBYh4rE4nSw/fzy0Qs9Zj6SIc9j5cObNbrtjFcuKBznHwmH7W/Lsh4/vnnDwaHns8uHUPy/OKLLx7sq++ZiPXBb1d91LnO+u7nP+OnLPo5ljqHHmZ1vJxXP99nnnlm25mk3a8mpJkcVL4qz88999wl51t1nPPZNaEt1R5meVWasz30zrr2rdrQvB4yYcgksae/q43OtpZroF+3vcx7ulUGmUyu6qfy0sup6irnMfORvqLX5+r66uWWfqbvn+2/l0399XJMneU8Kw+9P6n98/j9/BO/H6O392rHq74o59vzmjYw08u/Z79Zat/Mb9rMyZMnLymHOQ4kr7NPru+9vfT81L6Z56r/1FNZ9Xe9HNLXzPaZiVwvx5lOXVvpv9O/9DBVFnXe59t1U/nt12PGnJtvvnn777rub7311kv6t7Nnz20H4O33Go0Pyvflg0G7vq+2V9yL51X1eeG4Lfzp0/vhq6nU94O8VTrbfG82Z9r2K3EiHVsvoC6z9JIK6TPpilffM2Pv4coM19N7+umnt9srbk+zvvdwFSYVO8N1FW6mtxqY+sWQPM50ewcy483j5t913JznKt7Mdw83jzfzGNVQ551MVIOudHr6yU9t6+XSO/PUaT+vVZn0u4xsq7aT4/S4Oade/+XSC2h/ItbrqX/v22qyMQfNOt/a3iV+8p7j9zvJyku1vVUZ9vOe10Rtn/H693kOczUj+Z31sTp+nxxFOtV+bklvld/ehnaVcZf0exue5Ri5vnPM2V5m2Cq3VT5yjF5OaY99IjDLbJZLwq3aWU2M++R45rH25bpa7a/89P5n1e/U/hy78jjb+ey/+v70W9Mq7OpaPazcd4Wv9lV/Pe054CZvSXs1Fsx2kvPoYdOu6rMG1F1tteqhT56rbff8JZ1Ko7bXID5vACqd3PBV+FVbz+Tl7rvv3q4QVDpzMp46veuuuy5ZAekraadOXWyb3QsvXLwZXm2f4c+cPrOplJ4f+Tx58sXN2bP7k54bb7y4kvs/zz5/MLE40bZfiW3sfvc+HbYCEFVQq44qBRdZEYiqpGoocxl5Hjez97Kr8+3/7oNe9LSr4feGvpowrDq0Kqd+F1bmZGh1AeR4lxtweuPKsbo5IFe++xJ/lVHOc+Y/k5PE7eWRu5pV+aYsk17PY//e464mRPk+4+fYvQPpA07P1+wMs6yaSV/vrHqec4493iq/+b4qi368qU9Yej5m/Bl310Ry1UHONtEH5t7e+zFr+7xDmuF6+6mOsE+g5/n0Np2wvbz7+fR0E29OLHqZ7WqPSbt/znLLnegMN+PvmsykHc42E/3x1eoa7qtUOc9dqztJv++fdTbraFU2q76q34T1fM+J+66JV+9zIwNfxZljQV/ZS/+dAXxOuDPpSFvIRKCHyWPQCpfVt96O0o9W3LTLDPJRk4a096Qzr71+/Z86deog/iyjhMs1NPvonFfp+axBe29vf3Xi+PGLeTt16qXNuXP7k5sePtf1/jEvpn/69MWVpfp+kM5LZ/af3V+YPFyNbS6+8NHHjvQM4c8eevRI4Y6a3l994okjhUujmZ3GYR3orrucMjvE1XJnBrt5p9yf1c14fal6LiH2SUyXC2depHMm3o/X0+3/7hfdHMh23SVMvYx7Z5kLYPXuQ5mDxupueNeAuBrAV4PoHBTn+a7axMznavtqorPSn7v3gTJ6Oeezl9eugWR1vFXnnzYxl9yTRjrfqO8ZHKMvLffn8aU60zxb7R17HtPNu7G06X5e+ezp9glhb5f9vFfXxizXxHnFHdSZMwfnnbrM0m2pTj4dfeLP/RncVhOj7O+T6FX8nv6lA8L+SldvM30yteua23XD0OMlvTn4l14mR5kYPP4j+8+/j+LTb/vnI4et49Qg1/vA/jggea0l9uSpPuuZe38EV+VX5Zr8572M3uazlJ92n8cPva31PvyGHas6ue6qXA+beEZv7zX4X3y80K/Hi4/k5iPibO/3CN/8tV+1LONv/fo3XvEz/+nq1g9eI/15z+ykewc5n0fvmvF/8Xcev6IC/NMPP3JF8a7keH/x8KeuuJJXHW46iNUjim61AtAvgtVx5sDXVxp6mquOu+dz1tXqTmdlDiw9T6vOsf/7KIPTtLpLmwP/Kq/zpcQZvqexyverbROvtr2+mnb6asLO63Jew7vumFerQqv2OyfLdby+qll3gv0dgAxI0b+vJjC1v68+1eeMP9NfLdv3O+U+mc2AtLo+Vqsj/R2C/jknR7vu9Pv7W4e9h/Ll8sCT/37Zg3zws/9x2TD3febfLhvm3Y/+42XDZHJw8uTJbfnWZya/kdXcqtfaXxO+fMY3vfkrl8f6xje9Ybn9277hzcvt3/J1X/N/XwnX8gSgLrC+VNMHpt5J5mWP1TJuvb35etcv+HkX3gfy2dHMQTDmXe7qDj4de/alPnYNyLMzS/w5KOb7HBh3DRSrFYs+qM8OcK6k7LrbWi2dznOa5ZXPXeaqSD//1TL5ta4/6ul10ic5h5Xz6rFKr8/LTYwuN1m52viX23+5iViVQ1YI5uSo+r26M559YVn1h73sKs0KX/t6GnlJb65UXC+qbOtXBjdcuL7zguJ8obp+lZAXRGt/f2Hy9eKaqP0+g4/qAFYvrPTly5IZd397/PWq30nMO4LVMuCuO7S43COD+W7G6o4/ndNKLYP2n2vOu/C51D4H5NWS+nwMseuxwDzHmc+cT3/mNx9PzElLz2/SOmziEfPO7bBVhGtRlUVecq1OtJ9XBrP6mdUcuEov115Xh02wrjXzV0Pzccr85cxs+7v6w/y6q/T+Ly/bZYn8evPQ5750bLP50qFh3vfpf/1/uyt/LV0TE4CjLjd+/sHfvy4qbZdMfmaHOZfS8ywtVu8nzOXW1Z1Xfj+bNOfSeB94MxD3O5Esw/W7nT749V915Bg1K58/HVqtfPQVo13x+mpFnwD0c54vWe4q312PBuZz+rnUOx8BHPay5rUqP+9KOaVM+iDWf7HQf77Wfx7X35fZNam8Fj32w39/5Er+zI/9y7GrTfeJH/2na79Rcf1MADia/FZ33mXNZ9WlD8R9IJ+Df//pYw1OPV7esu0vS65eqMwxajCddzO5Q5nxIi/01GpB/fVluPren7122Zb/cciMl2erfVDqec5LOfO37/PFw/lseg7ofQVhLnPPd1V6Oc/B8lr2at9duJr3X4CjMwF4HcnvW1dLxxnUMrCt7rhKv+NKvGyfd11X21Ff6UuVV/sy55XGy1v1q5fTdr2w2F8a6isT85FBJiUJF33CBfDlZALwOvLnH/nksdcy3vUmg39/b2Eu0ff/RXD+V6LRB//8hnr+Hxv7/8a6vu/6H0IBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJur8b/F++qMSrU+xAAAAABJRU5ErkJggg==",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}

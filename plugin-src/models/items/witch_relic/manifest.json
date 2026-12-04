@@ -1,0 +1,116 @@
+{
+  "status": "PASS",
+  "name": "witch_relic",
+  "label": "마녀의 유물",
+  "cubes": 33,
+  "bounds": {
+    "min": [
+      2.0,
+      1,
+      4.625
+    ],
+    "max": [
+      13.75,
+      16,
+      10.7
+    ]
+  },
+  "groups": [
+    {
+      "name": "book",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        0,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "name": "covers",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": "trim",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "name": "seal",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "name": "lock",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 6,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "materials",
+  "design_note": "봉인된 달의 마도서 형태로 제작한 유물."
+}

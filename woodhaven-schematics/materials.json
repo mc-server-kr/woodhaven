@@ -1,0 +1,186 @@
+{
+ "woodhaven_01_starter_cabin": {
+  "title": "우드헤이븐 01 - 첫 오두막",
+  "size": [
+   11,
+   10,
+   13
+  ],
+  "origin": [
+   -2,
+   0,
+   -3
+  ],
+  "materials": {
+   "spruce_planks": 157,
+   "spruce_stairs": 90,
+   "spruce_slab": 43,
+   "cobblestone": 29,
+   "spruce_log": 28,
+   "stripped_spruce_log": 22,
+   "spruce_trapdoor": 22,
+   "spruce_fence": 11,
+   "mossy_cobblestone": 8,
+   "glass_pane": 7,
+   "moss_block": 6,
+   "poppy": 2,
+   "fern": 2,
+   "oxeye_daisy": 2,
+   "lantern": 2,
+   "spruce_door": 1,
+   "campfire": 1,
+   "barrel": 1
+  },
+  "logs": {
+   "spruce": 152
+  }
+ },
+ "woodhaven_02_main_house": {
+  "title": "우드헤이븐 02 - 본집",
+  "size": [
+   15,
+   14,
+   20
+  ],
+  "origin": [
+   -2,
+   0,
+   -5
+  ],
+  "materials": {
+   "spruce_planks": 426,
+   "dark_oak_stairs": 215,
+   "stone_bricks": 86,
+   "cobblestone": 76,
+   "dark_oak_slab": 61,
+   "stripped_spruce_log": 58,
+   "spruce_log": 46,
+   "spruce_trapdoor": 43,
+   "mossy_stone_bricks": 33,
+   "mossy_cobblestone": 23,
+   "glass_pane": 20,
+   "dark_oak_planks": 17,
+   "spruce_fence": 11,
+   "moss_block": 9,
+   "spruce_stairs": 6,
+   "ladder": 5,
+   "lantern": 5,
+   "poppy": 3,
+   "fern": 3,
+   "oxeye_daisy": 3,
+   "spruce_door": 1,
+   "campfire": 1,
+   "barrel": 1
+  },
+  "logs": {
+   "spruce": 253,
+   "dark_oak": 92
+  }
+ },
+ "woodhaven_02_main_house_light": {
+  "title": "우드헤이븐 02 - 본집 (밝은 벽)",
+  "size": [
+   15,
+   14,
+   20
+  ],
+  "origin": [
+   -2,
+   0,
+   -5
+  ],
+  "materials": {
+   "dark_oak_stairs": 215,
+   "birch_planks": 214,
+   "spruce_planks": 212,
+   "stone_bricks": 86,
+   "cobblestone": 76,
+   "dark_oak_slab": 61,
+   "stripped_spruce_log": 58,
+   "spruce_log": 46,
+   "spruce_trapdoor": 43,
+   "mossy_stone_bricks": 33,
+   "mossy_cobblestone": 23,
+   "glass_pane": 20,
+   "dark_oak_planks": 17,
+   "spruce_fence": 11,
+   "moss_block": 9,
+   "spruce_stairs": 6,
+   "ladder": 5,
+   "lantern": 5,
+   "poppy": 3,
+   "fern": 3,
+   "oxeye_daisy": 3,
+   "spruce_door": 1,
+   "campfire": 1,
+   "barrel": 1
+  },
+  "logs": {
+   "spruce": 200,
+   "birch": 54,
+   "dark_oak": 92
+  }
+ },
+ "woodhaven_03_lumberjack_lodge": {
+  "title": "우드헤이븐 03 - 벌목꾼 숙소",
+  "size": [
+   13,
+   12,
+   11
+  ],
+  "origin": [
+   -2,
+   0,
+   -1
+  ],
+  "materials": {
+   "spruce_log": 144,
+   "spruce_planks": 109,
+   "spruce_stairs": 94,
+   "stripped_spruce_log": 59,
+   "cobblestone": 29,
+   "mossy_cobblestone": 12,
+   "spruce_slab": 11,
+   "glass_pane": 6,
+   "spruce_trapdoor": 6,
+   "spruce_fence": 6,
+   "ladder": 4,
+   "lantern": 3,
+   "spruce_door": 1,
+   "campfire": 1,
+   "barrel": 1
+  },
+  "logs": {
+   "spruce": 277
+  }
+ },
+ "woodhaven_04_fishing_hut": {
+  "title": "우드헤이븐 04 - 낚시 오두막",
+  "size": [
+   7,
+   10,
+   12
+  ],
+  "origin": [
+   -1,
+   -2,
+   -4
+  ],
+  "materials": {
+   "spruce_planks": 121,
+   "spruce_stairs": 55,
+   "spruce_log": 34,
+   "stripped_spruce_log": 14,
+   "spruce_fence": 12,
+   "spruce_slab": 9,
+   "spruce_trapdoor": 4,
+   "glass_pane": 3,
+   "lantern": 3,
+   "barrel": 2,
+   "spruce_door": 1
+  },
+  "logs": {
+   "spruce": 112
+  }
+ }
+}

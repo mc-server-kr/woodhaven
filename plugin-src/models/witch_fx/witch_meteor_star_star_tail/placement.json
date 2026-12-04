@@ -1,0 +1,31 @@
+{
+  "anchor": [
+    8,
+    9,
+    8
+  ],
+  "scale_from_part": "falling_star",
+  "model_id": "witch_meteor_star_star_tail",
+  "group_origin": [
+    8,
+    9,
+    8
+  ],
+  "bounds": {
+    "min": [
+      7.2,
+      14.0,
+      7.2
+    ],
+    "max": [
+      9.35,
+      28.0,
+      8.8
+    ]
+  },
+  "measured_dimensions_units": [
+    2.15,
+    14.0,
+    1.6
+  ]
+}

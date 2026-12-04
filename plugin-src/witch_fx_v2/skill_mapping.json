@@ -1,0 +1,255 @@
+{
+  "rules_from_reference": {
+    "poison": {
+      "max_targets": 4,
+      "cloud_duration_s": 4
+    },
+    "crescent": {
+      "warning_s": 2,
+      "travel_blocks": 22
+    },
+    "moonfall": {
+      "max_targets": 3,
+      "warning_s": 1.5
+    },
+    "chain_laser": {
+      "hp_threshold": 0.66,
+      "edge_warning_s": 1,
+      "rows": 6,
+      "row_interval_s": 1.5,
+      "alternate_axes": true,
+      "jumpable": true
+    },
+    "stars": {
+      "hp_threshold": 0.66,
+      "impacts": 9,
+      "ordered": true
+    },
+    "barrier": {
+      "hp_threshold": 0.33,
+      "safe_duration_s": 4.5,
+      "outside_damage_interval_s": 0.5,
+      "seal_count": 3,
+      "after_break_vulnerability_s": 8,
+      "damage_multiplier": 2
+    }
+  },
+  "parts": {
+    "fx_potion_bottle": {
+      "skill": "poison",
+      "role": "projectile",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_poison_splash": {
+      "skill": "poison",
+      "role": "impact",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_bottle_shards": {
+      "skill": "poison",
+      "role": "impact",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_poison_residue": {
+      "skill": "poison",
+      "role": "residual",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_poison_cloud_a": {
+      "skill": "poison",
+      "role": "residual",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_poison_cloud_b": {
+      "skill": "poison",
+      "role": "residual",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_poison_cloud_c": {
+      "skill": "poison",
+      "role": "residual",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_crescent_warning": {
+      "skill": "crescent",
+      "role": "warning",
+      "dimensions_are_suggested": false,
+      "dimensions_note": "초승달 이동거리 22칸. 예고선 길이에만 적용."
+    },
+    "fx_crescent_blade": {
+      "skill": "crescent",
+      "role": "projectile",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_crescent_trail": {
+      "skill": "crescent",
+      "role": "trail",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_crescent_hit": {
+      "skill": "crescent",
+      "role": "impact",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_crescent_dissolve": {
+      "skill": "crescent",
+      "role": "residual",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_moonfall_mark": {
+      "skill": "moonfall",
+      "role": "warning",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_moonfall_column": {
+      "skill": "moonfall",
+      "role": "attack",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_moonfall_impact": {
+      "skill": "moonfall",
+      "role": "impact",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_moonfall_debris": {
+      "skill": "moonfall",
+      "role": "impact",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_moonfall_afterglow": {
+      "skill": "moonfall",
+      "role": "residual",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_chain_warning": {
+      "skill": "chain_laser",
+      "role": "warning",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_chain_segment": {
+      "skill": "chain_laser",
+      "role": "attack",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_chain_emitter": {
+      "skill": "chain_laser",
+      "role": "attack",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_chain_hit": {
+      "skill": "chain_laser",
+      "role": "impact",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_chain_ground_impact": {
+      "skill": "chain_laser",
+      "role": "impact",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_chain_break": {
+      "skill": "chain_laser",
+      "role": "residual",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_star_mark": {
+      "skill": "stars",
+      "role": "warning",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_falling_star": {
+      "skill": "stars",
+      "role": "projectile",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_star_tail": {
+      "skill": "stars",
+      "role": "trail",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_star_impact": {
+      "skill": "stars",
+      "role": "impact",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_star_fragments": {
+      "skill": "stars",
+      "role": "impact",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_star_crater": {
+      "skill": "stars",
+      "role": "residual",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_barrier_grid_segment": {
+      "skill": "barrier",
+      "role": "attack",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_safe_circle": {
+      "skill": "barrier",
+      "role": "safe",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_seal_stone": {
+      "skill": "barrier",
+      "role": "target",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_seal_hit": {
+      "skill": "barrier",
+      "role": "impact",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_seal_broken": {
+      "skill": "barrier",
+      "role": "impact",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_barrier_collapse": {
+      "skill": "barrier",
+      "role": "impact",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    },
+    "fx_vulnerability_aura": {
+      "skill": "barrier",
+      "role": "status",
+      "dimensions_are_suggested": true,
+      "dimensions_note": "시각적 제안 크기. 확정되지 않은 판정 반경을 뜻하지 않음."
+    }
+  }
+}

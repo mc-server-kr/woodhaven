@@ -1,0 +1,924 @@
+# 이 파일은 catalog.py가 만든다. 품목을 바꾸려면 catalog.py를 고치고 다시 실행하세요.
+# 가격 단위는 원, 1개 기준. buy: 구매가(0이면 살 수 없고 팔기만), sell: 판매가(0이면 팔 수 없음).
+# 게임에서 /wh reload 로 다시 불러옵니다.
+
+shops:
+  lumber:
+    name: "&6목재상"
+    title: "목재상"
+    profession: fletcher
+    categories:
+      - name: "원목"
+        icon: OAK_LOG
+        items:
+          - {material: "OAK_LOG", buy: 240, sell: 84}
+          - {material: "SPRUCE_LOG", buy: 180, sell: 63}
+          - {material: "BIRCH_LOG", buy: 360, sell: 126}
+          - {material: "JUNGLE_LOG", buy: 450, sell: 156}
+          - {material: "ACACIA_LOG", buy: 450, sell: 156}
+          - {material: "DARK_OAK_LOG", buy: 450, sell: 156}
+          - {material: "MANGROVE_LOG", buy: 450, sell: 156}
+          - {material: "CHERRY_LOG", buy: 600, sell: 210}
+          - {material: "PALE_OAK_LOG", buy: 900, sell: 315}
+          - {material: "CRIMSON_STEM", buy: 600, sell: 210}
+          - {material: "WARPED_STEM", buy: 600, sell: 210}
+          - {material: "BAMBOO_BLOCK", buy: 300, sell: 105}
+      - name: "껍질 벗긴 원목"
+        icon: STRIPPED_OAK_LOG
+        items:
+          - {material: "STRIPPED_OAK_LOG", buy: 264, sell: 84}
+          - {material: "STRIPPED_SPRUCE_LOG", buy: 198, sell: 63}
+          - {material: "STRIPPED_BIRCH_LOG", buy: 396, sell: 126}
+          - {material: "STRIPPED_JUNGLE_LOG", buy: 495, sell: 156}
+          - {material: "STRIPPED_ACACIA_LOG", buy: 495, sell: 156}
+          - {material: "STRIPPED_DARK_OAK_LOG", buy: 495, sell: 156}
+          - {material: "STRIPPED_MANGROVE_LOG", buy: 495, sell: 156}
+          - {material: "STRIPPED_CHERRY_LOG", buy: 660, sell: 210}
+          - {material: "STRIPPED_PALE_OAK_LOG", buy: 990, sell: 315}
+          - {material: "STRIPPED_CRIMSON_STEM", buy: 660, sell: 210}
+          - {material: "STRIPPED_WARPED_STEM", buy: 660, sell: 210}
+          - {material: "STRIPPED_BAMBOO_BLOCK", buy: 330, sell: 105}
+      - name: "판자"
+        icon: OAK_PLANKS
+        items:
+          - {material: "OAK_PLANKS", buy: 72, sell: 21}
+          - {material: "SPRUCE_PLANKS", buy: 54, sell: 15}
+          - {material: "BIRCH_PLANKS", buy: 108, sell: 30}
+          - {material: "JUNGLE_PLANKS", buy: 135, sell: 39}
+          - {material: "ACACIA_PLANKS", buy: 135, sell: 39}
+          - {material: "DARK_OAK_PLANKS", buy: 135, sell: 39}
+          - {material: "MANGROVE_PLANKS", buy: 135, sell: 39}
+          - {material: "CHERRY_PLANKS", buy: 180, sell: 54}
+          - {material: "PALE_OAK_PLANKS", buy: 270, sell: 81}
+          - {material: "CRIMSON_PLANKS", buy: 180, sell: 54}
+          - {material: "WARPED_PLANKS", buy: 180, sell: 54}
+          - {material: "BAMBOO_PLANKS", buy: 90, sell: 27}
+      - name: "묘목"
+        icon: OAK_SAPLING
+        items:
+          - {material: "OAK_SAPLING", buy: 150, sell: 45}
+          - {material: "SPRUCE_SAPLING", buy: 150, sell: 45}
+          - {material: "BIRCH_SAPLING", buy: 300, sell: 90}
+          - {material: "JUNGLE_SAPLING", buy: 600, sell: 180}
+          - {material: "ACACIA_SAPLING", buy: 450, sell: 135}
+          - {material: "DARK_OAK_SAPLING", buy: 600, sell: 180}
+          - {material: "CHERRY_SAPLING", buy: 600, sell: 180}
+          - {material: "PALE_OAK_SAPLING", buy: 1125, sell: 336}
+          - {material: "MANGROVE_PROPAGULE", buy: 600, sell: 180}
+          - {material: "AZALEA", buy: 450, sell: 135}
+          - {material: "FLOWERING_AZALEA", buy: 900, sell: 270}
+          - {material: "BAMBOO", buy: 120, sell: 36}
+          - {material: "CRIMSON_FUNGUS", buy: 900, sell: 270}
+          - {material: "WARPED_FUNGUS", buy: 900, sell: 270}
+
+  mason:
+    name: "&7건축 자재상"
+    title: "건축 자재상"
+    profession: mason
+    categories:
+      - name: "돌"
+        icon: STONE_BRICKS
+        items:
+          - {material: "STONE", buy: 45, sell: 12}
+          - {material: "SMOOTH_STONE", buy: 45, sell: 12}
+          - {material: "COBBLESTONE", buy: 15, sell: 3}
+          - {material: "MOSSY_COBBLESTONE", buy: 60, sell: 18}
+          - {material: "STONE_BRICKS", buy: 60, sell: 18}
+          - {material: "CRACKED_STONE_BRICKS", buy: 60, sell: 18}
+          - {material: "MOSSY_STONE_BRICKS", buy: 90, sell: 27}
+          - {material: "CHISELED_STONE_BRICKS", buy: 90, sell: 27}
+          - {material: "ANDESITE", buy: 30, sell: 9}
+          - {material: "DIORITE", buy: 30, sell: 9}
+          - {material: "GRANITE", buy: 30, sell: 9}
+          - {material: "POLISHED_ANDESITE", buy: 45, sell: 12}
+          - {material: "POLISHED_DIORITE", buy: 45, sell: 12}
+          - {material: "POLISHED_GRANITE", buy: 45, sell: 12}
+          - {material: "TUFF", buy: 45, sell: 12}
+          - {material: "POLISHED_TUFF", buy: 45, sell: 12}
+          - {material: "TUFF_BRICKS", buy: 120, sell: 36}
+          - {material: "CHISELED_TUFF", buy: 120, sell: 36}
+          - {material: "CHISELED_TUFF_BRICKS", buy: 120, sell: 36}
+          - {material: "COBBLED_DEEPSLATE", buy: 60, sell: 12}
+          - {material: "POLISHED_DEEPSLATE", buy: 60, sell: 18}
+          - {material: "DEEPSLATE_BRICKS", buy: 150, sell: 45}
+          - {material: "CRACKED_DEEPSLATE_BRICKS", buy: 150, sell: 45}
+          - {material: "DEEPSLATE_TILES", buy: 150, sell: 45}
+          - {material: "CRACKED_DEEPSLATE_TILES", buy: 150, sell: 45}
+          - {material: "CHISELED_DEEPSLATE", buy: 150, sell: 45}
+          - {material: "CALCITE", buy: 120, sell: 36}
+          - {material: "DRIPSTONE_BLOCK", buy: 120, sell: 36}
+          - {material: "SANDSTONE", buy: 60, sell: 18}
+          - {material: "SMOOTH_SANDSTONE", buy: 60, sell: 18}
+          - {material: "CUT_SANDSTONE", buy: 60, sell: 18}
+          - {material: "CHISELED_SANDSTONE", buy: 60, sell: 18}
+          - {material: "RED_SANDSTONE", buy: 75, sell: 21}
+          - {material: "SMOOTH_RED_SANDSTONE", buy: 75, sell: 21}
+          - {material: "CUT_RED_SANDSTONE", buy: 75, sell: 21}
+          - {material: "CHISELED_RED_SANDSTONE", buy: 75, sell: 21}
+          - {material: "BLACKSTONE", buy: 120, sell: 36}
+          - {material: "POLISHED_BLACKSTONE", buy: 120, sell: 36}
+          - {material: "POLISHED_BLACKSTONE_BRICKS", buy: 120, sell: 36}
+          - {material: "CRACKED_POLISHED_BLACKSTONE_BRICKS", buy: 120, sell: 36}
+          - {material: "CHISELED_POLISHED_BLACKSTONE", buy: 120, sell: 36}
+          - {material: "GILDED_BLACKSTONE", buy: 120, sell: 36}
+          - {material: "BASALT", buy: 90, sell: 27}
+          - {material: "POLISHED_BASALT", buy: 90, sell: 27}
+          - {material: "SMOOTH_BASALT", buy: 90, sell: 27}
+          - {material: "QUARTZ_BLOCK", buy: 180, sell: 0}
+          - {material: "QUARTZ_BRICKS", buy: 180, sell: 0}
+          - {material: "QUARTZ_PILLAR", buy: 180, sell: 0}
+          - {material: "CHISELED_QUARTZ_BLOCK", buy: 180, sell: 0}
+          - {material: "SMOOTH_QUARTZ", buy: 180, sell: 0}
+      - name: "벽돌 · 점토"
+        icon: BRICKS
+        items:
+          - {material: "BRICKS", buy: 90, sell: 27}
+          - {material: "MUD_BRICKS", buy: 75, sell: 21}
+          - {material: "PACKED_MUD", buy: 45, sell: 12}
+          - {material: "MUD", buy: 30, sell: 9}
+          - {material: "CLAY", buy: 60, sell: 18}
+          - {material: "TERRACOTTA", buy: 60, sell: 18}
+          - {material: "WHITE_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "LIGHT_GRAY_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "GRAY_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "BLACK_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "BROWN_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "RED_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "ORANGE_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "YELLOW_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "LIME_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "GREEN_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "CYAN_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "LIGHT_BLUE_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "BLUE_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "PURPLE_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "MAGENTA_TERRACOTTA", buy: 75, sell: 21}
+          - {material: "PINK_TERRACOTTA", buy: 75, sell: 21}
+      - name: "콘크리트"
+        icon: WHITE_CONCRETE
+        items:
+          - {material: "WHITE_CONCRETE", buy: 90, sell: 27}
+          - {material: "LIGHT_GRAY_CONCRETE", buy: 90, sell: 27}
+          - {material: "GRAY_CONCRETE", buy: 90, sell: 27}
+          - {material: "BLACK_CONCRETE", buy: 90, sell: 27}
+          - {material: "BROWN_CONCRETE", buy: 90, sell: 27}
+          - {material: "RED_CONCRETE", buy: 90, sell: 27}
+          - {material: "ORANGE_CONCRETE", buy: 90, sell: 27}
+          - {material: "YELLOW_CONCRETE", buy: 90, sell: 27}
+          - {material: "LIME_CONCRETE", buy: 90, sell: 27}
+          - {material: "GREEN_CONCRETE", buy: 90, sell: 27}
+          - {material: "CYAN_CONCRETE", buy: 90, sell: 27}
+          - {material: "LIGHT_BLUE_CONCRETE", buy: 90, sell: 27}
+          - {material: "BLUE_CONCRETE", buy: 90, sell: 27}
+          - {material: "PURPLE_CONCRETE", buy: 90, sell: 27}
+          - {material: "MAGENTA_CONCRETE", buy: 90, sell: 27}
+          - {material: "PINK_CONCRETE", buy: 90, sell: 27}
+          - {material: "WHITE_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "LIGHT_GRAY_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "GRAY_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "BLACK_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "BROWN_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "RED_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "ORANGE_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "YELLOW_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "LIME_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "GREEN_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "CYAN_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "LIGHT_BLUE_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "BLUE_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "PURPLE_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "MAGENTA_CONCRETE_POWDER", buy: 60, sell: 18}
+          - {material: "PINK_CONCRETE_POWDER", buy: 60, sell: 18}
+      - name: "유리"
+        icon: GLASS
+        items:
+          - {material: "GLASS", buy: 90, sell: 27}
+          - {material: "GLASS_PANE", buy: 36, sell: 9}
+          - {material: "TINTED_GLASS", buy: 300, sell: 0}
+          - {material: "WHITE_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "LIGHT_GRAY_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "GRAY_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "BLACK_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "BROWN_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "RED_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "ORANGE_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "YELLOW_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "LIME_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "GREEN_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "CYAN_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "LIGHT_BLUE_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "BLUE_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "PURPLE_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "MAGENTA_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "PINK_STAINED_GLASS", buy: 105, sell: 30}
+          - {material: "WHITE_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "LIGHT_GRAY_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "GRAY_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "BLACK_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "BROWN_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "RED_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "ORANGE_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "YELLOW_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "LIME_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "GREEN_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "CYAN_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "LIGHT_BLUE_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "BLUE_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "PURPLE_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "MAGENTA_STAINED_GLASS_PANE", buy: 45, sell: 12}
+          - {material: "PINK_STAINED_GLASS_PANE", buy: 45, sell: 12}
+      - name: "조명"
+        icon: LANTERN
+        items:
+          - {material: "LANTERN", buy: 600, sell: 0}
+          - {material: "SOUL_LANTERN", buy: 750, sell: 0}
+          - {material: "TORCH", buy: 30, sell: 9}
+          - {material: "SOUL_TORCH", buy: 45, sell: 12}
+          - {material: "CAMPFIRE", buy: 900, sell: 270}
+          - {material: "SOUL_CAMPFIRE", buy: 1050, sell: 315}
+          - {material: "IRON_CHAIN", buy: 360, sell: 0}
+          - {material: "GLOWSTONE", buy: 300, sell: 0}
+          - {material: "SHROOMLIGHT", buy: 360, sell: 108}
+          - {material: "JACK_O_LANTERN", buy: 240, sell: 72}
+          - {material: "CANDLE", buy: 150, sell: 45}
+          - {material: "WHITE_CANDLE", buy: 165, sell: 48}
+          - {material: "LIGHT_GRAY_CANDLE", buy: 165, sell: 48}
+          - {material: "GRAY_CANDLE", buy: 165, sell: 48}
+          - {material: "BLACK_CANDLE", buy: 165, sell: 48}
+          - {material: "BROWN_CANDLE", buy: 165, sell: 48}
+          - {material: "RED_CANDLE", buy: 165, sell: 48}
+          - {material: "ORANGE_CANDLE", buy: 165, sell: 48}
+          - {material: "YELLOW_CANDLE", buy: 165, sell: 48}
+          - {material: "LIME_CANDLE", buy: 165, sell: 48}
+          - {material: "GREEN_CANDLE", buy: 165, sell: 48}
+          - {material: "CYAN_CANDLE", buy: 165, sell: 48}
+          - {material: "LIGHT_BLUE_CANDLE", buy: 165, sell: 48}
+          - {material: "BLUE_CANDLE", buy: 165, sell: 48}
+          - {material: "PURPLE_CANDLE", buy: 165, sell: 48}
+          - {material: "MAGENTA_CANDLE", buy: 165, sell: 48}
+          - {material: "PINK_CANDLE", buy: 165, sell: 48}
+      - name: "흙 · 자연"
+        icon: GRASS_BLOCK
+        items:
+          - {material: "DIRT", buy: 9, sell: 0}
+          - {material: "COARSE_DIRT", buy: 24, sell: 6}
+          - {material: "ROOTED_DIRT", buy: 30, sell: 9}
+          - {material: "GRASS_BLOCK", buy: 60, sell: 18}
+          - {material: "PODZOL", buy: 45, sell: 12}
+          - {material: "MYCELIUM", buy: 75, sell: 21}
+          - {material: "MOSS_BLOCK", buy: 120, sell: 36}
+          - {material: "MOSS_CARPET", buy: 60, sell: 18}
+          - {material: "PALE_MOSS_BLOCK", buy: 150, sell: 45}
+          - {material: "PALE_MOSS_CARPET", buy: 75, sell: 21}
+          - {material: "GRAVEL", buy: 15, sell: 3}
+          - {material: "SAND", buy: 15, sell: 3}
+          - {material: "RED_SAND", buy: 24, sell: 6}
+          - {material: "SNOW_BLOCK", buy: 30, sell: 9}
+          - {material: "ICE", buy: 60, sell: 18}
+          - {material: "PACKED_ICE", buy: 120, sell: 36}
+          - {material: "POINTED_DRIPSTONE", buy: 150, sell: 45}
+      - name: "꽃 · 조경"
+        icon: POPPY
+        items:
+          - {material: "DANDELION", buy: 90, sell: 27}
+          - {material: "POPPY", buy: 90, sell: 27}
+          - {material: "BLUE_ORCHID", buy: 90, sell: 27}
+          - {material: "ALLIUM", buy: 90, sell: 27}
+          - {material: "AZURE_BLUET", buy: 90, sell: 27}
+          - {material: "RED_TULIP", buy: 90, sell: 27}
+          - {material: "ORANGE_TULIP", buy: 90, sell: 27}
+          - {material: "WHITE_TULIP", buy: 90, sell: 27}
+          - {material: "PINK_TULIP", buy: 90, sell: 27}
+          - {material: "OXEYE_DAISY", buy: 90, sell: 27}
+          - {material: "CORNFLOWER", buy: 90, sell: 27}
+          - {material: "LILY_OF_THE_VALLEY", buy: 90, sell: 27}
+          - {material: "WILDFLOWERS", buy: 90, sell: 27}
+          - {material: "PINK_PETALS", buy: 90, sell: 27}
+          - {material: "OPEN_EYEBLOSSOM", buy: 90, sell: 27}
+          - {material: "CLOSED_EYEBLOSSOM", buy: 90, sell: 27}
+          - {material: "SUNFLOWER", buy: 180, sell: 54}
+          - {material: "LILAC", buy: 180, sell: 54}
+          - {material: "ROSE_BUSH", buy: 180, sell: 54}
+          - {material: "PEONY", buy: 180, sell: 54}
+          - {material: "TORCHFLOWER", buy: 180, sell: 54}
+          - {material: "PITCHER_PLANT", buy: 180, sell: 54}
+          - {material: "FERN", buy: 45, sell: 12}
+          - {material: "LARGE_FERN", buy: 75, sell: 21}
+          - {material: "BUSH", buy: 120, sell: 36}
+          - {material: "DEAD_BUSH", buy: 45, sell: 12}
+          - {material: "LEAF_LITTER", buy: 30, sell: 9}
+          - {material: "LILY_PAD", buy: 120, sell: 36}
+          - {material: "VINE", buy: 60, sell: 18}
+          - {material: "GLOW_LICHEN", buy: 90, sell: 27}
+          - {material: "HANGING_ROOTS", buy: 60, sell: 18}
+          - {material: "SPORE_BLOSSOM", buy: 450, sell: 135}
+          - {material: "FIREFLY_BUSH", buy: 1500, sell: 450}
+      - name: "장식 · 소품"
+        icon: BARREL
+        items:
+          - {material: "BARREL", buy: 360, sell: 108}
+          - {material: "CHEST", buy: 450, sell: 135}
+          - {material: "COMPOSTER", buy: 300, sell: 90}
+          - {material: "HAY_BLOCK", buy: 405, sell: 285}
+          - {material: "SCAFFOLDING", buy: 60, sell: 18}
+          - {material: "LADDER", buy: 30, sell: 9}
+          - {material: "BELL", buy: 7500, sell: 0}
+          - {material: "AMETHYST_CLUSTER", buy: 1200, sell: 0}
+          - {material: "FLOWER_POT", buy: 120, sell: 36}
+          - {material: "DECORATED_POT", buy: 450, sell: 135}
+          - {material: "OAK_SHELF", buy: 750, sell: 225}
+          - {material: "SPRUCE_SHELF", buy: 750, sell: 225}
+          - {material: "BIRCH_SHELF", buy: 750, sell: 225}
+          - {material: "JUNGLE_SHELF", buy: 750, sell: 225}
+          - {material: "ACACIA_SHELF", buy: 750, sell: 225}
+          - {material: "DARK_OAK_SHELF", buy: 750, sell: 225}
+          - {material: "MANGROVE_SHELF", buy: 750, sell: 225}
+          - {material: "CHERRY_SHELF", buy: 750, sell: 225}
+          - {material: "PALE_OAK_SHELF", buy: 750, sell: 225}
+          - {material: "CRIMSON_SHELF", buy: 750, sell: 225}
+          - {material: "WARPED_SHELF", buy: 750, sell: 225}
+          - {material: "BAMBOO_SHELF", buy: 750, sell: 225}
+
+  garden:
+    name: "&a농부"
+    title: "농부"
+    profession: farmer
+    categories:
+      - name: "특산 작물"
+        icon: PITCHER_POD
+        items:
+          - {material: "woodhaven:tomato_seeds", buy: 180, sell: 54}
+          - {material: "woodhaven:cabbage_seeds", buy: 240, sell: 72}
+          - {material: "woodhaven:corn_seeds", buy: 180, sell: 54}
+          - {material: "woodhaven:onion_seeds", buy: 150, sell: 45}
+          - {material: "woodhaven:strawberry_seeds", buy: 225, sell: 66}
+          - {material: "woodhaven:tomato", buy: 150, sell: 60}
+          - {material: "woodhaven:cabbage", buy: 600, sell: 240}
+          - {material: "woodhaven:corn", buy: 225, sell: 90}
+          - {material: "woodhaven:onion", buy: 186, sell: 75}
+          - {material: "woodhaven:strawberry", buy: 186, sell: 75}
+      - name: "씨앗 · 모종"
+        icon: WHEAT_SEEDS
+        items:
+          - {material: "WHEAT_SEEDS", buy: 30, sell: 9}
+          - {material: "BEETROOT_SEEDS", buy: 30, sell: 9}
+          - {material: "PUMPKIN_SEEDS", buy: 90, sell: 27}
+          - {material: "MELON_SEEDS", buy: 90, sell: 27}
+          - {material: "CARROT", buy: 60, sell: 36}
+          - {material: "POTATO", buy: 60, sell: 36}
+          - {material: "SWEET_BERRIES", buy: 90, sell: 45}
+          - {material: "GLOW_BERRIES", buy: 180, sell: 90}
+          - {material: "COCOA_BEANS", buy: 150, sell: 75}
+          - {material: "SUGAR_CANE", buy: 90, sell: 45}
+          - {material: "CACTUS", buy: 90, sell: 45}
+          - {material: "BAMBOO", buy: 120, sell: 36}
+          - {material: "NETHER_WART", buy: 300, sell: 120}
+          - {material: "TORCHFLOWER_SEEDS", buy: 450, sell: 135}
+          - {material: "PITCHER_POD", buy: 450, sell: 135}
+      - name: "수확물"
+        icon: WHEAT
+        items:
+          - {material: "WHEAT", buy: 45, sell: 30}
+          - {material: "BEETROOT", buy: 45, sell: 30}
+          - {material: "MELON_SLICE", buy: 36, sell: 24}
+          - {material: "PUMPKIN", buy: 180, sell: 120}
+          - {material: "CARVED_PUMPKIN", buy: 210, sell: 63}
+          - {material: "MELON", buy: 360, sell: 225}
+          - {material: "HAY_BLOCK", buy: 405, sell: 285}
+          - {material: "APPLE", buy: 90, sell: 45}
+          - {material: "BREAD", buy: 150, sell: 105}
+          - {material: "EGG", buy: 45, sell: 24}
+          - {material: "HONEY_BOTTLE", buy: 240, sell: 120}
+          - {material: "HONEYCOMB", buy: 180, sell: 90}
+      - name: "특제 요리 팔기"
+        icon: BEETROOT_SOUP
+        items:
+          - {material: "woodhaven:tomato_soup", buy: 0, sell: 285}
+          - {material: "woodhaven:onion_soup", buy: 0, sell: 300}
+          - {material: "woodhaven:cabbage_roll", buy: 0, sell: 300}
+          - {material: "woodhaven:veggie_stew", buy: 0, sell: 555}
+          - {material: "woodhaven:tomato_pasta", buy: 0, sell: 375}
+          - {material: "woodhaven:corn_chowder", buy: 0, sell: 420}
+          - {material: "woodhaven:fish_platter", buy: 0, sell: 705}
+          - {material: "woodhaven:strawberry_toast", buy: 0, sell: 180}
+          - {material: "woodhaven:onion_pie", buy: 0, sell: 300}
+          - {material: "woodhaven:strawberry_milk", buy: 0, sell: 405}
+          - {material: "woodhaven:honey_corn", buy: 0, sell: 375}
+          - {material: "woodhaven:corn_bread", buy: 0, sell: 390}
+          - {material: "woodhaven:grilled_corn", buy: 0, sell: 135}
+          - {material: "woodhaven:strawberry_cake", buy: 0, sell: 495}
+      - name: "농기구 · 설비"
+        icon: IRON_HOE
+        items:
+          - {material: "WOODEN_HOE", buy: 90, sell: 27}
+          - {material: "STONE_HOE", buy: 240, sell: 72}
+          - {material: "IRON_HOE", buy: 1350, sell: 0}
+          - {material: "SHEARS", buy: 1350, sell: 0}
+          - {material: "BUCKET", buy: 1950, sell: 0}
+          - {material: "WATER_BUCKET", buy: 2040, sell: 0}
+          - {material: "BONE_MEAL", buy: 60, sell: 6}
+          - {material: "COMPOSTER", buy: 300, sell: 90}
+          - {material: "BEEHIVE", buy: 4500, sell: 1350}
+          - {material: "CAMPFIRE", buy: 900, sell: 270}
+          - {material: "LEAD", buy: 600, sell: 90}
+          - {material: "SADDLE", buy: 4500, sell: 1350}
+          - {material: "woodhaven:scarecrow", buy: 30000, sell: 0}
+
+  smith:
+    name: "&8대장장이"
+    title: "대장장이"
+    profession: toolsmith
+    categories:
+      - name: "도구"
+        icon: IRON_PICKAXE
+        items:
+          - {material: "IRON_SWORD", buy: 1350, sell: 0}
+          - {material: "IRON_AXE", buy: 1950, sell: 0}
+          - {material: "IRON_PICKAXE", buy: 1950, sell: 0}
+          - {material: "IRON_SHOVEL", buy: 750, sell: 0}
+          - {material: "IRON_HOE", buy: 1350, sell: 0}
+          - {material: "SHEARS", buy: 1350, sell: 0}
+          - {material: "FLINT_AND_STEEL", buy: 750, sell: 0}
+          - {material: "BUCKET", buy: 1950, sell: 0}
+          - {material: "COMPASS", buy: 2700, sell: 0}
+          - {material: "CLOCK", buy: 3900, sell: 0}
+          - {material: "SPYGLASS", buy: 750, sell: 0}
+          - {material: "SHIELD", buy: 1050, sell: 0}
+          - {material: "FISHING_ROD", buy: 300, sell: 90}
+      - name: "방어구"
+        icon: IRON_CHESTPLATE
+        items:
+          - {material: "IRON_HELMET", buy: 3300, sell: 0}
+          - {material: "IRON_CHESTPLATE", buy: 5100, sell: 0}
+          - {material: "IRON_LEGGINGS", buy: 4500, sell: 0}
+          - {material: "IRON_BOOTS", buy: 2700, sell: 0}
+          - {material: "CHAINMAIL_HELMET", buy: 2700, sell: 0}
+          - {material: "CHAINMAIL_CHESTPLATE", buy: 4200, sell: 0}
+          - {material: "CHAINMAIL_LEGGINGS", buy: 3750, sell: 0}
+          - {material: "CHAINMAIL_BOOTS", buy: 2250, sell: 0}
+      - name: "램프"
+        icon: LANTERN
+        items:
+          - {material: "woodhaven:life_lamp", buy: 21000, sell: 0}
+          - {material: "woodhaven:combat_lamp", buy: 21000, sell: 0}
+      - name: "무기 설계도"
+        icon: IRON_SWORD
+        items:
+          - {material: "woodhaven:recipe:forest_sword", buy: 12000, sell: 0}
+          - {material: "woodhaven:recipe:frost_dagger", buy: 12000, sell: 0}
+          - {material: "woodhaven:recipe:lake_harpoon", buy: 12000, sell: 0}
+          - {material: "woodhaven:recipe:wolf_machete", buy: 13500, sell: 0}
+          - {material: "woodhaven:recipe:woodsman_greataxe", buy: 15000, sell: 0}
+          - {material: "woodhaven:recipe:moonlight_rapier", buy: 18000, sell: 0}
+          - {material: "woodhaven:recipe:shadow_dagger", buy: 21000, sell: 0}
+          - {material: "woodhaven:recipe:smith_hammer", buy: 22500, sell: 0}
+          - {material: "woodhaven:recipe:steel_claymore", buy: 22500, sell: 0}
+          - {material: "woodhaven:recipe:storm_harpoon", buy: 27000, sell: 0}
+      - name: "총 · 탄약"
+        icon: CROSSBOW
+        items:
+          - {material: "woodhaven:recipe:pistol", buy: 18000, sell: 0}
+          - {material: "woodhaven:recipe:revolver", buy: 27000, sell: 0}
+          - {material: "woodhaven:recipe:hunting_rifle", buy: 30000, sell: 0}
+          - {material: "woodhaven:recipe:shotgun", buy: 36000, sell: 0}
+          - {material: "woodhaven:recipe:assault_rifle", buy: 45000, sell: 0}
+          - {material: "woodhaven:recipe:sniper", buy: 60000, sell: 0}
+          - {material: "woodhaven:pistol_ammo", buy: 30, sell: 0}
+          - {material: "woodhaven:rifle_ammo", buy: 54, sell: 0}
+          - {material: "woodhaven:shotgun_shell", buy: 75, sell: 0}
+      - name: "쇠붙이 · 작업대"
+        icon: ANVIL
+        items:
+          - {material: "IRON_BLOCK", buy: 5400, sell: 0}
+          - {material: "LIGHTNING_ROD", buy: 450, sell: 0}
+          - {material: "AMETHYST_SHARD", buy: 240, sell: 0}
+          - {material: "OBSIDIAN", buy: 360, sell: 108}
+          - {material: "BONE", buy: 45, sell: 9}
+          - {material: "STICK", buy: 9, sell: 0}
+          - {material: "IRON_INGOT", buy: 600, sell: 0}
+          - {material: "IRON_NUGGET", buy: 75, sell: 0}
+          - {material: "COPPER_INGOT", buy: 120, sell: 0}
+          - {material: "IRON_BARS", buy: 240, sell: 0}
+          - {material: "IRON_DOOR", buy: 1350, sell: 0}
+          - {material: "IRON_TRAPDOOR", buy: 2550, sell: 0}
+          - {material: "CAULDRON", buy: 4350, sell: 0}
+          - {material: "ANVIL", buy: 19500, sell: 0}
+          - {material: "GRINDSTONE", buy: 900, sell: 270}
+          - {material: "SMITHING_TABLE", buy: 1500, sell: 0}
+          - {material: "STONECUTTER", buy: 900, sell: 0}
+          - {material: "BLAST_FURNACE", buy: 3600, sell: 0}
+          - {material: "FURNACE", buy: 300, sell: 90}
+
+  librarian:
+    name: "&b사서"
+    title: "사서"
+    profession: librarian
+    categories:
+      - name: "요리책"
+        icon: KNOWLEDGE_BOOK
+        items:
+          - {material: "woodhaven:recipe:tomato_soup", buy: 1200, sell: 0}
+          - {material: "woodhaven:recipe:onion_soup", buy: 1200, sell: 0}
+          - {material: "woodhaven:recipe:cabbage_roll", buy: 1500, sell: 0}
+          - {material: "woodhaven:recipe:corn_bread", buy: 900, sell: 0}
+          - {material: "woodhaven:recipe:veggie_stew", buy: 1800, sell: 0}
+          - {material: "woodhaven:recipe:tomato_pasta", buy: 2400, sell: 0}
+          - {material: "woodhaven:recipe:corn_chowder", buy: 2400, sell: 0}
+          - {material: "woodhaven:recipe:fish_platter", buy: 3000, sell: 0}
+          - {material: "woodhaven:recipe:strawberry_toast", buy: 1800, sell: 0}
+          - {material: "woodhaven:recipe:onion_pie", buy: 2400, sell: 0}
+          - {material: "woodhaven:recipe:strawberry_milk", buy: 2100, sell: 0}
+          - {material: "woodhaven:recipe:honey_corn", buy: 1800, sell: 0}
+          - {material: "woodhaven:recipe:strawberry_cake", buy: 3600, sell: 0}
+      - name: "마법 책"
+        icon: ENCHANTED_BOOK
+        items:
+          - {material: "enchant:mending:1", buy: 90000, sell: 0}
+          - {material: "enchant:silk_touch:1", buy: 45000, sell: 0}
+          - {material: "enchant:fortune:3", buy: 60000, sell: 0}
+          - {material: "enchant:looting:3", buy: 45000, sell: 0}
+          - {material: "enchant:unbreaking:3", buy: 30000, sell: 0}
+          - {material: "enchant:efficiency:5", buy: 36000, sell: 0}
+          - {material: "enchant:sharpness:5", buy: 36000, sell: 0}
+          - {material: "enchant:protection:4", buy: 30000, sell: 0}
+          - {material: "enchant:feather_falling:4", buy: 24000, sell: 0}
+          - {material: "enchant:power:5", buy: 30000, sell: 0}
+          - {material: "enchant:infinity:1", buy: 36000, sell: 0}
+          - {material: "enchant:thorns:3", buy: 24000, sell: 0}
+          - {material: "enchant:frost_walker:2", buy: 24000, sell: 0}
+          - {material: "enchant:soul_speed:3", buy: 30000, sell: 0}
+          - {material: "enchant:swift_sneak:3", buy: 60000, sell: 0}
+          - {material: "enchant:depth_strider:3", buy: 18000, sell: 0}
+          - {material: "enchant:respiration:3", buy: 18000, sell: 0}
+          - {material: "enchant:aqua_affinity:1", buy: 12000, sell: 0}
+          - {material: "enchant:lure:3", buy: 15000, sell: 0}
+          - {material: "enchant:luck_of_the_sea:3", buy: 24000, sell: 0}
+      - name: "책 · 소품"
+        icon: BOOK
+        items:
+          - {material: "BOOK", buy: 300, sell: 90}
+          - {material: "WRITABLE_BOOK", buy: 600, sell: 180}
+          - {material: "PAPER", buy: 60, sell: 18}
+          - {material: "FEATHER", buy: 30, sell: 6}
+          - {material: "INK_SAC", buy: 60, sell: 12}
+          - {material: "GLOW_INK_SAC", buy: 240, sell: 60}
+          - {material: "MAP", buy: 750, sell: 225}
+          - {material: "BOOKSHELF", buy: 1350, sell: 405}
+          - {material: "CHISELED_BOOKSHELF", buy: 1800, sell: 540}
+          - {material: "LECTERN", buy: 1500, sell: 450}
+          - {material: "ITEM_FRAME", buy: 240, sell: 72}
+          - {material: "GLOW_ITEM_FRAME", buy: 450, sell: 135}
+          - {material: "PAINTING", buy: 360, sell: 108}
+          - {material: "ARMOR_STAND", buy: 900, sell: 270}
+          - {material: "NAME_TAG", buy: 4500, sell: 1350}
+          - {material: "CARTOGRAPHY_TABLE", buy: 1200, sell: 360}
+          - {material: "LOOM", buy: 600, sell: 180}
+
+  dyer:
+    name: "&d염색공"
+    title: "염색공"
+    profession: shepherd
+    categories:
+      - name: "양털"
+        icon: WHITE_WOOL
+        items:
+          - {material: "WHITE_WOOL", buy: 90, sell: 27}
+          - {material: "LIGHT_GRAY_WOOL", buy: 90, sell: 27}
+          - {material: "GRAY_WOOL", buy: 90, sell: 27}
+          - {material: "BLACK_WOOL", buy: 90, sell: 27}
+          - {material: "BROWN_WOOL", buy: 90, sell: 27}
+          - {material: "RED_WOOL", buy: 90, sell: 27}
+          - {material: "ORANGE_WOOL", buy: 90, sell: 27}
+          - {material: "YELLOW_WOOL", buy: 90, sell: 27}
+          - {material: "LIME_WOOL", buy: 90, sell: 27}
+          - {material: "GREEN_WOOL", buy: 90, sell: 27}
+          - {material: "CYAN_WOOL", buy: 90, sell: 27}
+          - {material: "LIGHT_BLUE_WOOL", buy: 90, sell: 27}
+          - {material: "BLUE_WOOL", buy: 90, sell: 27}
+          - {material: "PURPLE_WOOL", buy: 90, sell: 27}
+          - {material: "MAGENTA_WOOL", buy: 90, sell: 27}
+          - {material: "PINK_WOOL", buy: 90, sell: 27}
+      - name: "카펫"
+        icon: RED_CARPET
+        items:
+          - {material: "WHITE_CARPET", buy: 60, sell: 18}
+          - {material: "LIGHT_GRAY_CARPET", buy: 60, sell: 18}
+          - {material: "GRAY_CARPET", buy: 60, sell: 18}
+          - {material: "BLACK_CARPET", buy: 60, sell: 18}
+          - {material: "BROWN_CARPET", buy: 60, sell: 18}
+          - {material: "RED_CARPET", buy: 60, sell: 18}
+          - {material: "ORANGE_CARPET", buy: 60, sell: 18}
+          - {material: "YELLOW_CARPET", buy: 60, sell: 18}
+          - {material: "LIME_CARPET", buy: 60, sell: 18}
+          - {material: "GREEN_CARPET", buy: 60, sell: 18}
+          - {material: "CYAN_CARPET", buy: 60, sell: 18}
+          - {material: "LIGHT_BLUE_CARPET", buy: 60, sell: 18}
+          - {material: "BLUE_CARPET", buy: 60, sell: 18}
+          - {material: "PURPLE_CARPET", buy: 60, sell: 18}
+          - {material: "MAGENTA_CARPET", buy: 60, sell: 18}
+          - {material: "PINK_CARPET", buy: 60, sell: 18}
+      - name: "염료"
+        icon: RED_DYE
+        items:
+          - {material: "WHITE_DYE", buy: 60, sell: 18}
+          - {material: "LIGHT_GRAY_DYE", buy: 60, sell: 18}
+          - {material: "GRAY_DYE", buy: 60, sell: 18}
+          - {material: "BLACK_DYE", buy: 60, sell: 18}
+          - {material: "BROWN_DYE", buy: 60, sell: 18}
+          - {material: "RED_DYE", buy: 60, sell: 18}
+          - {material: "ORANGE_DYE", buy: 60, sell: 18}
+          - {material: "YELLOW_DYE", buy: 60, sell: 18}
+          - {material: "LIME_DYE", buy: 60, sell: 18}
+          - {material: "GREEN_DYE", buy: 60, sell: 18}
+          - {material: "CYAN_DYE", buy: 60, sell: 18}
+          - {material: "LIGHT_BLUE_DYE", buy: 60, sell: 18}
+          - {material: "BLUE_DYE", buy: 60, sell: 18}
+          - {material: "PURPLE_DYE", buy: 60, sell: 18}
+          - {material: "MAGENTA_DYE", buy: 60, sell: 18}
+          - {material: "PINK_DYE", buy: 60, sell: 18}
+      - name: "침대"
+        icon: RED_BED
+        items:
+          - {material: "WHITE_BED", buy: 1200, sell: 360}
+          - {material: "LIGHT_GRAY_BED", buy: 1200, sell: 360}
+          - {material: "GRAY_BED", buy: 1200, sell: 360}
+          - {material: "BLACK_BED", buy: 1200, sell: 360}
+          - {material: "BROWN_BED", buy: 1200, sell: 360}
+          - {material: "RED_BED", buy: 1200, sell: 360}
+          - {material: "ORANGE_BED", buy: 1200, sell: 360}
+          - {material: "YELLOW_BED", buy: 1200, sell: 360}
+          - {material: "LIME_BED", buy: 1200, sell: 360}
+          - {material: "GREEN_BED", buy: 1200, sell: 360}
+          - {material: "CYAN_BED", buy: 1200, sell: 360}
+          - {material: "LIGHT_BLUE_BED", buy: 1200, sell: 360}
+          - {material: "BLUE_BED", buy: 1200, sell: 360}
+          - {material: "PURPLE_BED", buy: 1200, sell: 360}
+          - {material: "MAGENTA_BED", buy: 1200, sell: 360}
+          - {material: "PINK_BED", buy: 1200, sell: 360}
+      - name: "깃발"
+        icon: WHITE_BANNER
+        items:
+          - {material: "WHITE_BANNER", buy: 750, sell: 225}
+          - {material: "LIGHT_GRAY_BANNER", buy: 750, sell: 225}
+          - {material: "GRAY_BANNER", buy: 750, sell: 225}
+          - {material: "BLACK_BANNER", buy: 750, sell: 225}
+          - {material: "BROWN_BANNER", buy: 750, sell: 225}
+          - {material: "RED_BANNER", buy: 750, sell: 225}
+          - {material: "ORANGE_BANNER", buy: 750, sell: 225}
+          - {material: "YELLOW_BANNER", buy: 750, sell: 225}
+          - {material: "LIME_BANNER", buy: 750, sell: 225}
+          - {material: "GREEN_BANNER", buy: 750, sell: 225}
+          - {material: "CYAN_BANNER", buy: 750, sell: 225}
+          - {material: "LIGHT_BLUE_BANNER", buy: 750, sell: 225}
+          - {material: "BLUE_BANNER", buy: 750, sell: 225}
+          - {material: "PURPLE_BANNER", buy: 750, sell: 225}
+          - {material: "MAGENTA_BANNER", buy: 750, sell: 225}
+          - {material: "PINK_BANNER", buy: 750, sell: 225}
+
+  fisher:
+    name: "&3어부"
+    title: "어부"
+    profession: fisherman
+    categories:
+      - name: "낚시 · 배"
+        icon: FISHING_ROD
+        items:
+          - {material: "FISHING_ROD", buy: 450, sell: 135}
+          - {material: "OAK_BOAT", buy: 900, sell: 270}
+          - {material: "SPRUCE_BOAT", buy: 900, sell: 270}
+          - {material: "BIRCH_BOAT", buy: 900, sell: 270}
+          - {material: "JUNGLE_BOAT", buy: 900, sell: 270}
+          - {material: "ACACIA_BOAT", buy: 900, sell: 270}
+          - {material: "DARK_OAK_BOAT", buy: 900, sell: 270}
+          - {material: "MANGROVE_BOAT", buy: 900, sell: 270}
+          - {material: "CHERRY_BOAT", buy: 900, sell: 270}
+          - {material: "PALE_OAK_BOAT", buy: 900, sell: 270}
+          - {material: "BAMBOO_RAFT", buy: 900, sell: 270}
+      - name: "물고기"
+        icon: COD
+        items:
+          - {material: "COD", buy: 90, sell: 36}
+          - {material: "SALMON", buy: 120, sell: 45}
+          - {material: "TROPICAL_FISH", buy: 180, sell: 60}
+          - {material: "PUFFERFISH", buy: 150, sell: 45}
+          - {material: "COOKED_COD", buy: 135, sell: 54}
+          - {material: "COOKED_SALMON", buy: 165, sell: 66}
+      - name: "물고기 양동이"
+        icon: TROPICAL_FISH_BUCKET
+        items:
+          - {material: "COD_BUCKET", buy: 900, sell: 0}
+          - {material: "SALMON_BUCKET", buy: 1050, sell: 0}
+          - {material: "TROPICAL_FISH_BUCKET", buy: 1800, sell: 0}
+          - {material: "PUFFERFISH_BUCKET", buy: 1500, sell: 0}
+          - {material: "AXOLOTL_BUCKET", buy: 3600, sell: 0}
+          - {material: "TADPOLE_BUCKET", buy: 900, sell: 0}
+      - name: "해초 · 바다 소품"
+        icon: KELP
+        items:
+          - {material: "KELP", buy: 30, sell: 9}
+          - {material: "DRIED_KELP", buy: 30, sell: 9}
+          - {material: "DRIED_KELP_BLOCK", buy: 150, sell: 45}
+          - {material: "SEAGRASS", buy: 30, sell: 9}
+          - {material: "SEA_PICKLE", buy: 150, sell: 45}
+          - {material: "LILY_PAD", buy: 120, sell: 36}
+          - {material: "INK_SAC", buy: 60, sell: 12}
+          - {material: "GLOW_INK_SAC", buy: 240, sell: 60}
+          - {material: "PRISMARINE_CRYSTALS", buy: 90, sell: 27}
+          - {material: "NAUTILUS_SHELL", buy: 900, sell: 270}
+      - name: "물가 건축"
+        icon: PRISMARINE
+        items:
+          - {material: "PRISMARINE", buy: 120, sell: 36}
+          - {material: "PRISMARINE_BRICKS", buy: 150, sell: 45}
+          - {material: "DARK_PRISMARINE", buy: 180, sell: 54}
+          - {material: "SEA_LANTERN", buy: 600, sell: 180}
+          - {material: "PRISMARINE_SHARD", buy: 120, sell: 45}
+
+  miner:
+    name: "&8광부"
+    title: "광부"
+    profession: armorer
+    categories:
+      - name: "석탄"
+        icon: COAL
+        items:
+          - {material: "COAL", buy: 120, sell: 45}
+          - {material: "CHARCOAL", buy: 120, sell: 30}
+          - {material: "COAL_BLOCK", buy: 1080, sell: 405}
+      - name: "광물 팔기"
+        icon: DIAMOND
+        items:
+          - {material: "RAW_COPPER", buy: 0, sell: 45}
+          - {material: "COPPER_INGOT", buy: 0, sell: 60}
+          - {material: "RAW_IRON", buy: 0, sell: 105}
+          - {material: "IRON_INGOT", buy: 0, sell: 135}
+          - {material: "RAW_GOLD", buy: 0, sell: 150}
+          - {material: "GOLD_INGOT", buy: 0, sell: 180}
+          - {material: "REDSTONE", buy: 0, sell: 15}
+          - {material: "LAPIS_LAZULI", buy: 0, sell: 60}
+          - {material: "QUARTZ", buy: 0, sell: 30}
+          - {material: "AMETHYST_SHARD", buy: 0, sell: 30}
+          - {material: "GLOWSTONE_DUST", buy: 0, sell: 45}
+          - {material: "FLINT", buy: 0, sell: 9}
+          - {material: "DIAMOND", buy: 0, sell: 1800}
+          - {material: "EMERALD", buy: 0, sell: 300}
+          - {material: "NETHERITE_SCRAP", buy: 0, sell: 2400}
+          - {material: "NETHERITE_INGOT", buy: 0, sell: 12000}
+      - name: "광물 블록 팔기"
+        icon: IRON_BLOCK
+        items:
+          - {material: "RAW_COPPER_BLOCK", buy: 0, sell: 405}
+          - {material: "COPPER_BLOCK", buy: 0, sell: 540}
+          - {material: "RAW_IRON_BLOCK", buy: 0, sell: 945}
+          - {material: "IRON_BLOCK", buy: 0, sell: 1215}
+          - {material: "RAW_GOLD_BLOCK", buy: 0, sell: 1350}
+          - {material: "GOLD_BLOCK", buy: 0, sell: 1620}
+          - {material: "REDSTONE_BLOCK", buy: 0, sell: 135}
+          - {material: "LAPIS_BLOCK", buy: 0, sell: 540}
+          - {material: "DIAMOND_BLOCK", buy: 0, sell: 16200}
+          - {material: "EMERALD_BLOCK", buy: 0, sell: 2700}
+          - {material: "NETHERITE_BLOCK", buy: 0, sell: 108000}
+          - {material: "QUARTZ_BLOCK", buy: 0, sell: 120}
+          - {material: "AMETHYST_BLOCK", buy: 0, sell: 120}
+          - {material: "GLOWSTONE", buy: 0, sell: 180}
+      - name: "돌"
+        icon: COBBLESTONE
+        items:
+          - {material: "COBBLESTONE", buy: 15, sell: 3}
+          - {material: "STONE", buy: 45, sell: 12}
+          - {material: "COBBLED_DEEPSLATE", buy: 45, sell: 12}
+          - {material: "DEEPSLATE", buy: 60, sell: 15}
+          - {material: "ANDESITE", buy: 30, sell: 9}
+          - {material: "DIORITE", buy: 30, sell: 9}
+          - {material: "GRANITE", buy: 30, sell: 9}
+          - {material: "TUFF", buy: 45, sell: 12}
+          - {material: "CALCITE", buy: 120, sell: 36}
+          - {material: "NETHERRACK", buy: 15, sell: 3}
+          - {material: "BLACKSTONE", buy: 120, sell: 36}
+          - {material: "BASALT", buy: 90, sell: 27}
+
+  cook:
+    name: "&6요리사"
+    title: "요리사"
+    profession: butcher
+    categories:
+      - name: "요리 재료"
+        icon: SUGAR
+        items:
+          - {material: "SUGAR", buy: 30, sell: 9}
+          - {material: "EGG", buy: 45, sell: 24}
+          - {material: "BOWL", buy: 30, sell: 9}
+          - {material: "GLASS_BOTTLE", buy: 45, sell: 12}
+          - {material: "COCOA_BEANS", buy: 150, sell: 75}
+          - {material: "BROWN_MUSHROOM", buy: 60, sell: 18}
+          - {material: "RED_MUSHROOM", buy: 60, sell: 18}
+          - {material: "HONEY_BOTTLE", buy: 240, sell: 120}
+          - {material: "WHEAT", buy: 45, sell: 30}
+      - name: "음식"
+        icon: COOKED_BEEF
+        items:
+          - {material: "BREAD", buy: 150, sell: 105}
+          - {material: "COOKIE", buy: 45, sell: 12}
+          - {material: "BAKED_POTATO", buy: 75, sell: 48}
+          - {material: "COOKED_BEEF", buy: 180, sell: 42}
+          - {material: "COOKED_PORKCHOP", buy: 180, sell: 42}
+          - {material: "COOKED_CHICKEN", buy: 120, sell: 27}
+          - {material: "COOKED_MUTTON", buy: 135, sell: 33}
+          - {material: "COOKED_RABBIT", buy: 135, sell: 36}
+          - {material: "COOKED_COD", buy: 135, sell: 54}
+          - {material: "COOKED_SALMON", buy: 165, sell: 66}
+          - {material: "MUSHROOM_STEW", buy: 180, sell: 54}
+          - {material: "BEETROOT_SOUP", buy: 150, sell: 45}
+          - {material: "RABBIT_STEW", buy: 360, sell: 108}
+          - {material: "PUMPKIN_PIE", buy: 240, sell: 150}
+          - {material: "CAKE", buy: 900, sell: 270}
+          - {material: "GOLDEN_CARROT", buy: 750, sell: 0}
+      - name: "특제 요리 팔기"
+        icon: BEETROOT_SOUP
+        items:
+          - {material: "woodhaven:tomato_soup", buy: 0, sell: 285}
+          - {material: "woodhaven:onion_soup", buy: 0, sell: 300}
+          - {material: "woodhaven:cabbage_roll", buy: 0, sell: 300}
+          - {material: "woodhaven:veggie_stew", buy: 0, sell: 555}
+          - {material: "woodhaven:tomato_pasta", buy: 0, sell: 375}
+          - {material: "woodhaven:corn_chowder", buy: 0, sell: 420}
+          - {material: "woodhaven:fish_platter", buy: 0, sell: 705}
+          - {material: "woodhaven:strawberry_toast", buy: 0, sell: 180}
+          - {material: "woodhaven:onion_pie", buy: 0, sell: 300}
+          - {material: "woodhaven:strawberry_milk", buy: 0, sell: 405}
+          - {material: "woodhaven:honey_corn", buy: 0, sell: 375}
+          - {material: "woodhaven:corn_bread", buy: 0, sell: 390}
+          - {material: "woodhaven:grilled_corn", buy: 0, sell: 135}
+          - {material: "woodhaven:strawberry_cake", buy: 0, sell: 495}
+
+  hunter:
+    name: "&2사냥꾼"
+    title: "사냥꾼"
+    profession: leatherworker
+    categories:
+      - name: "가죽 · 고기"
+        icon: LEATHER
+        items:
+          - {material: "LEATHER", buy: 72, sell: 24}
+          - {material: "FEATHER", buy: 18, sell: 6}
+          - {material: "BEEF", buy: 54, sell: 18}
+          - {material: "PORKCHOP", buy: 54, sell: 18}
+          - {material: "CHICKEN", buy: 36, sell: 12}
+          - {material: "MUTTON", buy: 45, sell: 15}
+          - {material: "RABBIT", buy: 54, sell: 18}
+          - {material: "RABBIT_HIDE", buy: 45, sell: 15}
+          - {material: "RABBIT_FOOT", buy: 540, sell: 180}
+          - {material: "ARMADILLO_SCUTE", buy: 270, sell: 90}
+          - {material: "TURTLE_SCUTE", buy: 1350, sell: 450}
+      - name: "몬스터 전리품 (쉬움)"
+        icon: BONE
+        items:
+          - {material: "ROTTEN_FLESH", buy: 9, sell: 3}
+          - {material: "BONE", buy: 27, sell: 9}
+          - {material: "STRING", buy: 27, sell: 9}
+          - {material: "SPIDER_EYE", buy: 36, sell: 12}
+          - {material: "INK_SAC", buy: 36, sell: 12}
+          - {material: "ARROW", buy: 9, sell: 3}
+      - name: "몬스터 전리품 (보통)"
+        icon: GUNPOWDER
+        items:
+          - {material: "GUNPOWDER", buy: 135, sell: 45}
+          - {material: "SLIME_BALL", buy: 225, sell: 75}
+          - {material: "PHANTOM_MEMBRANE", buy: 360, sell: 120}
+          - {material: "ENDER_PEARL", buy: 450, sell: 150}
+          - {material: "GLOW_INK_SAC", buy: 180, sell: 60}
+      - name: "몬스터 전리품 (어려움)"
+        icon: BLAZE_ROD
+        items:
+          - {material: "BLAZE_ROD", buy: 720, sell: 240}
+          - {material: "MAGMA_CREAM", buy: 450, sell: 150}
+          - {material: "BREEZE_ROD", buy: 720, sell: 240}
+          - {material: "PRISMARINE_SHARD", buy: 135, sell: 45}
+          - {material: "GHAST_TEAR", buy: 1800, sell: 600}
+          - {material: "SHULKER_SHELL", buy: 5400, sell: 1800}
+          - {material: "WITHER_SKELETON_SKULL", buy: 13500, sell: 4500}
+      - name: "사냥 도구"
+        icon: BOW
+        items:
+          - {material: "BOW", buy: 900, sell: 45}
+          - {material: "CROSSBOW", buy: 1800, sell: 540}
+          - {material: "SPECTRAL_ARROW", buy: 60, sell: 9}
+          - {material: "LEAD", buy: 600, sell: 90}
+          - {material: "NAME_TAG", buy: 4500, sell: 1350}
+          - {material: "TARGET", buy: 300, sell: 90}
+  hunt_island:
+    name: "&6수렵 섬 사냥꾼"
+    title: "수렵 섬 사냥꾼"
+    profession: leatherworker
+    categories:
+      - name: "광산 산물 팔기"
+        icon: PRISMARINE_CRYSTALS
+        items:
+          - {material: "woodhaven:moonstone", buy: 0, sell: 300}
+      - name: "사냥 도구"
+        icon: TRIPWIRE_HOOK
+        items:
+          - {material: "woodhaven:capture_dart", buy: 40, sell: 0}
+          - {material: "woodhaven:hunter_ammo", buy: 30, sell: 0}
+          - {material: "woodhaven:capture_table", buy: 3000, sell: 0}
+          - {material: "woodhaven:hunt_upgrade_table", buy: 6000, sell: 0}

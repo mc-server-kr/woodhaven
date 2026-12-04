@@ -1,0 +1,32 @@
+{
+  "anchor": [
+    8,
+    0,
+    8
+  ],
+  "suggested_radius_blocks": 3.5,
+  "repeat_at_each_pot": true,
+  "model_id": "witch_cauldron_explosion",
+  "group_origin": [
+    8,
+    0,
+    8
+  ],
+  "bounds": {
+    "min": [
+      -1.35,
+      1.0,
+      -1.35
+    ],
+    "max": [
+      17.35,
+      5.4,
+      17.35
+    ]
+  },
+  "measured_dimensions_units": [
+    18.7,
+    4.4,
+    18.7
+  ]
+}

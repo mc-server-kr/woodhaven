@@ -1,0 +1,1644 @@
+{
+  "coordinate_units_per_block": 16,
+  "visual_only": true,
+  "forward": "-Z",
+  "assumptions": [
+    "사용자 크기를 블록 단위로 해석",
+    "초승달 베기 길이22를 이동거리로 해석",
+    "전투장 크기는 미지정: 안개는 모듈 반복 배치"
+  ],
+  "transform": "world = target + rotation * ((local - anchor) * display_scale_xyz) / 16",
+  "skills": {
+    "witch_moonfall": {
+      "label": "달빛 낙하",
+      "note": "마법진 반경2.6블록, 빛기둥 높이약10블록. 서로 다른 배율로 배치.",
+      "parts": {
+        "ground_sigil": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "radius_blocks": 2.6,
+          "model_id": "witch_moonfall_ground_sigil",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -6.4,
+              0.15,
+              -6.4
+            ],
+            "max": [
+              22.4,
+              0.82,
+              22.4
+            ]
+          },
+          "measured_dimensions_units": [
+            28.8,
+            0.67,
+            28.8
+          ],
+          "target_display_scale_xyz": [
+            2.85603,
+            1.0,
+            2.85603
+          ]
+        },
+        "light_pillar": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "height_blocks": 10,
+          "width_blocks": 1.4,
+          "width_is_suggestion": true,
+          "model_id": "witch_moonfall_light_pillar",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              5.575,
+              0,
+              5.575
+            ],
+            "max": [
+              10.424999999999999,
+              28,
+              10.424999999999999
+            ]
+          },
+          "measured_dimensions_units": [
+            4.85,
+            28,
+            4.85
+          ],
+          "target_display_scale_xyz": [
+            4.61856,
+            5.71429,
+            4.61856
+          ]
+        },
+        "impact_sparks": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "suggested_uniform_scale": 1.5,
+          "model_id": "witch_moonfall_impact_sparks",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -1.35,
+              1.0,
+              -1.35
+            ],
+            "max": [
+              17.35,
+              5.4,
+              17.35
+            ]
+          },
+          "measured_dimensions_units": [
+            18.7,
+            4.4,
+            18.7
+          ]
+        }
+      },
+      "forward": "-Z"
+    },
+    "witch_crescent_slash": {
+      "label": "초승달 베기",
+      "note": "22블록은 이동거리로 해석. 칼날 폭 약3블록. 꼬리는 별도 파츠.",
+      "parts": {
+        "blade": {
+          "anchor": [
+            8,
+            11,
+            2
+          ],
+          "width_blocks": 3,
+          "travel_distance_blocks": 22,
+          "model_id": "witch_crescent_slash_blade",
+          "group_origin": [
+            8,
+            11,
+            2
+          ],
+          "bounds": {
+            "min": [
+              -0.385,
+              3.0,
+              1.7
+            ],
+            "max": [
+              11.584999999999997,
+              19.769999999999996,
+              2.3
+            ]
+          },
+          "measured_dimensions_units": [
+            11.97,
+            16.77,
+            0.6
+          ],
+          "target_display_scale_xyz": [
+            4.01003,
+            4.01003,
+            4.01003
+          ]
+        },
+        "tail_01": {
+          "anchor": [
+            8,
+            11,
+            2
+          ],
+          "scale_from_part": "blade",
+          "role": "follow_projectile",
+          "model_id": "witch_crescent_slash_tail_01",
+          "group_origin": [
+            8,
+            11,
+            2
+          ],
+          "bounds": {
+            "min": [
+              3.7,
+              7,
+              3.25
+            ],
+            "max": [
+              10.3,
+              14,
+              8.75
+            ]
+          },
+          "measured_dimensions_units": [
+            6.6,
+            7,
+            5.5
+          ]
+        },
+        "tail_02": {
+          "anchor": [
+            8,
+            11,
+            2
+          ],
+          "scale_from_part": "blade",
+          "role": "follow_projectile",
+          "model_id": "witch_crescent_slash_tail_02",
+          "group_origin": [
+            8,
+            11,
+            2
+          ],
+          "bounds": {
+            "min": [
+              3.7,
+              7,
+              9.75
+            ],
+            "max": [
+              10.3,
+              14,
+              14.25
+            ]
+          },
+          "measured_dimensions_units": [
+            6.6,
+            7,
+            4.5
+          ]
+        },
+        "tail_03": {
+          "anchor": [
+            8,
+            11,
+            2
+          ],
+          "scale_from_part": "blade",
+          "role": "follow_projectile",
+          "model_id": "witch_crescent_slash_tail_03",
+          "group_origin": [
+            8,
+            11,
+            2
+          ],
+          "bounds": {
+            "min": [
+              3.7,
+              7,
+              16.25
+            ],
+            "max": [
+              10.3,
+              14,
+              19.75
+            ]
+          },
+          "measured_dimensions_units": [
+            6.6,
+            7,
+            3.5
+          ]
+        }
+      },
+      "forward": "-Z"
+    },
+    "witch_meteor_star": {
+      "label": "별똥별",
+      "note": "낙하하는 별과 꼬리, 착지 링 반경2.4블록.",
+      "parts": {
+        "falling_star": {
+          "anchor": [
+            8,
+            9,
+            8
+          ],
+          "suggested_width_blocks": 1.4,
+          "model_id": "witch_meteor_star_falling_star",
+          "group_origin": [
+            8,
+            9,
+            8
+          ],
+          "bounds": {
+            "min": [
+              2.9175,
+              4.5,
+              6.425
+            ],
+            "max": [
+              13.0825,
+              13.54,
+              9.601
+            ]
+          },
+          "measured_dimensions_units": [
+            10.165,
+            9.04,
+            3.176
+          ]
+        },
+        "star_tail": {
+          "anchor": [
+            8,
+            9,
+            8
+          ],
+          "scale_from_part": "falling_star",
+          "model_id": "witch_meteor_star_star_tail",
+          "group_origin": [
+            8,
+            9,
+            8
+          ],
+          "bounds": {
+            "min": [
+              7.2,
+              14.0,
+              7.2
+            ],
+            "max": [
+              9.35,
+              28.0,
+              8.8
+            ]
+          },
+          "measured_dimensions_units": [
+            2.15,
+            14.0,
+            1.6
+          ]
+        },
+        "impact_ring": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "radius_blocks": 2.4,
+          "model_id": "witch_meteor_star_impact_ring",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -6.4,
+              0.15,
+              -6.4
+            ],
+            "max": [
+              22.4,
+              0.4,
+              22.4
+            ]
+          },
+          "measured_dimensions_units": [
+            28.8,
+            0.25,
+            28.8
+          ],
+          "target_display_scale_xyz": [
+            2.63633,
+            1.0,
+            2.63633
+          ]
+        },
+        "impact_shards": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "scale_from_part": "impact_ring",
+          "model_id": "witch_meteor_star_impact_shards",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -1.35,
+              1.0,
+              -1.35
+            ],
+            "max": [
+              17.35,
+              5.4,
+              17.35
+            ]
+          },
+          "measured_dimensions_units": [
+            18.7,
+            4.4,
+            18.7
+          ]
+        }
+      },
+      "forward": "-Z"
+    },
+    "witch_moon_teleport": {
+      "label": "달빛 순간이동",
+      "note": "출발·도착 소용돌이는 서로 다른 위치. 폭발 링 반경5.5블록.",
+      "parts": {
+        "depart_vortex": {
+          "anchor": [
+            -1,
+            0,
+            8
+          ],
+          "suggested_height_blocks": 2.3,
+          "model_id": "witch_moon_teleport_depart_vortex",
+          "group_origin": [
+            -1,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -5.805142988458671,
+              0.6,
+              3.4946669393294236
+            ],
+            "max": [
+              4.375,
+              16.900000000000002,
+              13.09579416429435
+            ]
+          },
+          "measured_dimensions_units": [
+            10.18014,
+            16.3,
+            9.60113
+          ]
+        },
+        "arrive_vortex": {
+          "anchor": [
+            17,
+            0,
+            8
+          ],
+          "suggested_height_blocks": 2.3,
+          "model_id": "witch_moon_teleport_arrive_vortex",
+          "group_origin": [
+            17,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              12.194857011541329,
+              0.6,
+              3.4946669393294236
+            ],
+            "max": [
+              22.375,
+              16.900000000000002,
+              13.09579416429435
+            ]
+          },
+          "measured_dimensions_units": [
+            10.18014,
+            16.3,
+            9.60113
+          ]
+        },
+        "blast_ring": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "radius_blocks": 5.5,
+          "model_id": "witch_moon_teleport_blast_ring",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -8.4,
+              0.15,
+              -8.4
+            ],
+            "max": [
+              24.4,
+              0.4,
+              24.4
+            ]
+          },
+          "measured_dimensions_units": [
+            32.8,
+            0.25,
+            32.8
+          ],
+          "target_display_scale_xyz": [
+            5.31219,
+            1.0,
+            5.31219
+          ]
+        }
+      },
+      "forward": "-Z"
+    },
+    "witch_dark_mist": {
+      "label": "어둠 안개",
+      "note": "구름6조각을 전투장 범위 안에 반복 배치. 전투장 크기는 미제공이므로 고정 배율 없음.",
+      "parts": {
+        "cloud_01": {
+          "anchor": [
+            -1,
+            2,
+            3
+          ],
+          "repeat_within_arena": true,
+          "suggested_width_blocks": 2.5,
+          "model_id": "witch_dark_mist_cloud_01",
+          "group_origin": [
+            -1,
+            2,
+            3
+          ],
+          "bounds": {
+            "min": [
+              -4.5,
+              2,
+              -0.5
+            ],
+            "max": [
+              2.5,
+              9.0,
+              6.5
+            ]
+          },
+          "measured_dimensions_units": [
+            7.0,
+            7.0,
+            7.0
+          ]
+        },
+        "cloud_02": {
+          "anchor": [
+            9,
+            4,
+            4
+          ],
+          "repeat_within_arena": true,
+          "suggested_width_blocks": 2.5,
+          "model_id": "witch_dark_mist_cloud_02",
+          "group_origin": [
+            9,
+            4,
+            4
+          ],
+          "bounds": {
+            "min": [
+              5.0,
+              4,
+              0.0
+            ],
+            "max": [
+              13.0,
+              12.0,
+              8.0
+            ]
+          },
+          "measured_dimensions_units": [
+            8.0,
+            8.0,
+            8.0
+          ]
+        },
+        "cloud_03": {
+          "anchor": [
+            20,
+            1,
+            5
+          ],
+          "repeat_within_arena": true,
+          "suggested_width_blocks": 2.5,
+          "model_id": "witch_dark_mist_cloud_03",
+          "group_origin": [
+            20,
+            1,
+            5
+          ],
+          "bounds": {
+            "min": [
+              17.0,
+              1,
+              2.0
+            ],
+            "max": [
+              23.0,
+              7.000000000000001,
+              8.0
+            ]
+          },
+          "measured_dimensions_units": [
+            6.0,
+            6.0,
+            6.0
+          ]
+        },
+        "cloud_04": {
+          "anchor": [
+            0,
+            7,
+            14
+          ],
+          "repeat_within_arena": true,
+          "suggested_width_blocks": 2.5,
+          "model_id": "witch_dark_mist_cloud_04",
+          "group_origin": [
+            0,
+            7,
+            14
+          ],
+          "bounds": {
+            "min": [
+              -3.0,
+              7,
+              11.0
+            ],
+            "max": [
+              3.0,
+              13.0,
+              17.0
+            ]
+          },
+          "measured_dimensions_units": [
+            6.0,
+            6.0,
+            6.0
+          ]
+        },
+        "cloud_05": {
+          "anchor": [
+            11,
+            9,
+            15
+          ],
+          "repeat_within_arena": true,
+          "suggested_width_blocks": 2.5,
+          "model_id": "witch_dark_mist_cloud_05",
+          "group_origin": [
+            11,
+            9,
+            15
+          ],
+          "bounds": {
+            "min": [
+              7.5,
+              9,
+              11.5
+            ],
+            "max": [
+              14.5,
+              16.0,
+              18.5
+            ]
+          },
+          "measured_dimensions_units": [
+            7.0,
+            7.0,
+            7.0
+          ]
+        },
+        "cloud_06": {
+          "anchor": [
+            22,
+            7,
+            16
+          ],
+          "repeat_within_arena": true,
+          "suggested_width_blocks": 2.5,
+          "model_id": "witch_dark_mist_cloud_06",
+          "group_origin": [
+            22,
+            7,
+            16
+          ],
+          "bounds": {
+            "min": [
+              19.5,
+              7,
+              13.5
+            ],
+            "max": [
+              24.5,
+              12.0,
+              18.5
+            ]
+          },
+          "measured_dimensions_units": [
+            5.0,
+            5.0,
+            5.0
+          ]
+        }
+      },
+      "forward": "-Z"
+    },
+    "witch_moon_shackle": {
+      "label": "달빛 족쇄",
+      "note": "발목 고리 좌우·사슬·바닥 마법진. 마법진 반경2.6블록.",
+      "parts": {
+        "ground_sigil": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "radius_blocks": 2.6,
+          "model_id": "witch_moon_shackle_ground_sigil",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -6.4,
+              0.15,
+              -6.4
+            ],
+            "max": [
+              22.4,
+              0.82,
+              22.4
+            ]
+          },
+          "measured_dimensions_units": [
+            28.8,
+            0.67,
+            28.8
+          ],
+          "target_display_scale_xyz": [
+            2.85603,
+            1.0,
+            2.85603
+          ]
+        },
+        "cuff_l": {
+          "anchor": [
+            12,
+            1,
+            8
+          ],
+          "suggested_width_blocks": 0.45,
+          "model_id": "witch_moon_shackle_cuff_l",
+          "group_origin": [
+            12,
+            1,
+            8
+          ],
+          "bounds": {
+            "min": [
+              9.375,
+              1,
+              4.98
+            ],
+            "max": [
+              14.625,
+              2.413,
+              10.825
+            ]
+          },
+          "measured_dimensions_units": [
+            5.25,
+            1.413,
+            5.845
+          ]
+        },
+        "cuff_r": {
+          "anchor": [
+            4,
+            1,
+            8
+          ],
+          "suggested_width_blocks": 0.45,
+          "model_id": "witch_moon_shackle_cuff_r",
+          "group_origin": [
+            4,
+            1,
+            8
+          ],
+          "bounds": {
+            "min": [
+              1.3750000000000002,
+              1,
+              4.98
+            ],
+            "max": [
+              6.625,
+              2.413,
+              10.825
+            ]
+          },
+          "measured_dimensions_units": [
+            5.25,
+            1.413,
+            5.845
+          ]
+        },
+        "chain": {
+          "anchor": [
+            8,
+            1,
+            8
+          ],
+          "adjust_to_cuff_spacing": true,
+          "model_id": "witch_moon_shackle_chain",
+          "group_origin": [
+            8,
+            1,
+            8
+          ],
+          "bounds": {
+            "min": [
+              5.05,
+              0.8,
+              7.7
+            ],
+            "max": [
+              10.950000000000001,
+              2.4,
+              8.3
+            ]
+          },
+          "measured_dimensions_units": [
+            5.9,
+            1.6,
+            0.6
+          ]
+        }
+      },
+      "forward": "-Z"
+    },
+    "witch_poison_potion": {
+      "label": "독 물약 투척",
+      "note": "병을 회전 투척. 터지는 물결과 구름. 구름 반경2.4블록·높이약1블록.",
+      "parts": {
+        "potion_bottle": {
+          "anchor": [
+            8,
+            6,
+            8
+          ],
+          "suggested_height_blocks": 0.65,
+          "rotate_while_flying": true,
+          "model_id": "witch_poison_potion_potion_bottle",
+          "group_origin": [
+            8,
+            6,
+            8
+          ],
+          "bounds": {
+            "min": [
+              5.0,
+              2,
+              5.2700000000000005
+            ],
+            "max": [
+              11.0,
+              13.15,
+              10.5
+            ]
+          },
+          "measured_dimensions_units": [
+            6.0,
+            11.15,
+            5.23
+          ]
+        },
+        "splash_wave": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "radius_blocks": 2.4,
+          "model_id": "witch_poison_potion_splash_wave",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -4.4,
+              0.15,
+              -4.4
+            ],
+            "max": [
+              20.4,
+              0.413,
+              20.4
+            ]
+          },
+          "measured_dimensions_units": [
+            24.8,
+            0.263,
+            24.8
+          ],
+          "target_display_scale_xyz": [
+            3.05594,
+            1.0,
+            3.05594
+          ]
+        },
+        "poison_cloud": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "radius_blocks": 2.4,
+          "height_blocks": 1,
+          "model_id": "witch_poison_potion_poison_cloud",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -2.5,
+              0.4,
+              -2.5
+            ],
+            "max": [
+              18.5,
+              5.8,
+              18.5
+            ]
+          },
+          "measured_dimensions_units": [
+            21.0,
+            5.4,
+            21.0
+          ],
+          "target_display_scale_xyz": [
+            3.32884,
+            2.96296,
+            3.32884
+          ]
+        }
+      },
+      "forward": "-Z"
+    },
+    "witch_broom_dash": {
+      "label": "빗자루 돌진",
+      "note": "마녀 탑승용 빗자루, 꼬리5구간, 경고선 폭3블록·최대길이24블록.",
+      "parts": {
+        "broom": {
+          "anchor": [
+            8,
+            6,
+            3
+          ],
+          "suggested_length_blocks": 2.4,
+          "mount_note": "3D마녀 좌석 위치를 실제 서버에서 맞출 것. 빗자루 방향 -Z.",
+          "model_id": "witch_broom_dash_broom",
+          "group_origin": [
+            8,
+            6,
+            3
+          ],
+          "bounds": {
+            "min": [
+              4.75,
+              5.2,
+              -10.5
+            ],
+            "max": [
+              11.25,
+              7.2,
+              24.0
+            ]
+          },
+          "measured_dimensions_units": [
+            6.5,
+            2.0,
+            34.5
+          ]
+        },
+        "dash_tail_01": {
+          "anchor": [
+            8,
+            2,
+            -1
+          ],
+          "segment_index": 1,
+          "follow_motion_path": true,
+          "model_id": "witch_broom_dash_dash_tail_01",
+          "group_origin": [
+            8,
+            2,
+            -1
+          ],
+          "bounds": {
+            "min": [
+              3.7,
+              2.0,
+              -1.35
+            ],
+            "max": [
+              12.3,
+              3.45,
+              3.35
+            ]
+          },
+          "measured_dimensions_units": [
+            8.6,
+            1.45,
+            4.7
+          ]
+        },
+        "dash_tail_02": {
+          "anchor": [
+            8,
+            2,
+            -1
+          ],
+          "segment_index": 2,
+          "follow_motion_path": true,
+          "model_id": "witch_broom_dash_dash_tail_02",
+          "group_origin": [
+            8,
+            2,
+            -1
+          ],
+          "bounds": {
+            "min": [
+              3.7,
+              2.0,
+              3.65
+            ],
+            "max": [
+              12.3,
+              3.45,
+              8.35
+            ]
+          },
+          "measured_dimensions_units": [
+            8.6,
+            1.45,
+            4.7
+          ]
+        },
+        "dash_tail_03": {
+          "anchor": [
+            8,
+            2,
+            -1
+          ],
+          "segment_index": 3,
+          "follow_motion_path": true,
+          "model_id": "witch_broom_dash_dash_tail_03",
+          "group_origin": [
+            8,
+            2,
+            -1
+          ],
+          "bounds": {
+            "min": [
+              3.7,
+              2.0,
+              8.65
+            ],
+            "max": [
+              12.3,
+              3.45,
+              13.35
+            ]
+          },
+          "measured_dimensions_units": [
+            8.6,
+            1.45,
+            4.7
+          ]
+        },
+        "dash_tail_04": {
+          "anchor": [
+            8,
+            2,
+            -1
+          ],
+          "segment_index": 4,
+          "follow_motion_path": true,
+          "model_id": "witch_broom_dash_dash_tail_04",
+          "group_origin": [
+            8,
+            2,
+            -1
+          ],
+          "bounds": {
+            "min": [
+              3.7,
+              2.0,
+              13.65
+            ],
+            "max": [
+              12.3,
+              3.45,
+              18.35
+            ]
+          },
+          "measured_dimensions_units": [
+            8.6,
+            1.45,
+            4.7
+          ]
+        },
+        "dash_tail_05": {
+          "anchor": [
+            8,
+            2,
+            -1
+          ],
+          "segment_index": 5,
+          "follow_motion_path": true,
+          "model_id": "witch_broom_dash_dash_tail_05",
+          "group_origin": [
+            8,
+            2,
+            -1
+          ],
+          "bounds": {
+            "min": [
+              3.7,
+              2.0,
+              18.65
+            ],
+            "max": [
+              12.3,
+              3.45,
+              23.35
+            ]
+          },
+          "measured_dimensions_units": [
+            8.6,
+            1.45,
+            4.7
+          ]
+        },
+        "warning_line": {
+          "anchor": [
+            8,
+            0,
+            23
+          ],
+          "width_blocks": 3,
+          "max_length_blocks": 24,
+          "dynamic_length": true,
+          "model_id": "witch_broom_dash_warning_line",
+          "group_origin": [
+            8,
+            0,
+            23
+          ],
+          "bounds": {
+            "min": [
+              4.825,
+              0,
+              -7.0
+            ],
+            "max": [
+              11.175,
+              0.25,
+              23.0
+            ]
+          },
+          "measured_dimensions_units": [
+            6.35,
+            0.25,
+            30.0
+          ],
+          "target_display_scale_xyz": [
+            7.55906,
+            1.0,
+            12.8
+          ]
+        }
+      },
+      "forward": "-Z"
+    },
+    "witch_cauldron": {
+      "label": "가마솥",
+      "note": "가마솥3개: 각각 몸체·액체·거품 분리. 높이약2.4블록, 독 반경3.5블록.",
+      "parts": {
+        "pot_01_body": {
+          "anchor": [
+            -4,
+            0,
+            8
+          ],
+          "height_blocks": 2.4,
+          "instance_index": 1,
+          "model_id": "witch_cauldron_pot_01_body",
+          "group_origin": [
+            -4,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -9.450000000000001,
+              0,
+              3.8449999999999998
+            ],
+            "max": [
+              1.4500000000000004,
+              8.873,
+              12.125
+            ]
+          },
+          "measured_dimensions_units": [
+            10.9,
+            8.873,
+            8.28
+          ],
+          "target_display_scale_xyz": [
+            4.32774,
+            4.32774,
+            4.32774
+          ]
+        },
+        "pot_01_liquid": {
+          "anchor": [
+            -4,
+            0,
+            8
+          ],
+          "scale_from_part": "pot_01_body",
+          "instance_index": 1,
+          "model_id": "witch_cauldron_pot_01_liquid",
+          "group_origin": [
+            -4,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -7.1,
+              7.5,
+              4.9
+            ],
+            "max": [
+              -0.8999999999999999,
+              7.8,
+              11.1
+            ]
+          },
+          "measured_dimensions_units": [
+            6.2,
+            0.3,
+            6.2
+          ]
+        },
+        "pot_01_bubbles": {
+          "anchor": [
+            -4,
+            0,
+            8
+          ],
+          "scale_from_part": "pot_01_body",
+          "instance_index": 1,
+          "model_id": "witch_cauldron_pot_01_bubbles",
+          "group_origin": [
+            -4,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -6.1000000000000005,
+              8.0,
+              6.3
+            ],
+            "max": [
+              -2.25,
+              10.8,
+              9.55
+            ]
+          },
+          "measured_dimensions_units": [
+            3.85,
+            2.8,
+            3.25
+          ]
+        },
+        "pot_02_body": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "height_blocks": 2.4,
+          "instance_index": 2,
+          "model_id": "witch_cauldron_pot_02_body",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              2.55,
+              0,
+              3.8449999999999998
+            ],
+            "max": [
+              13.450000000000001,
+              8.873,
+              12.125
+            ]
+          },
+          "measured_dimensions_units": [
+            10.9,
+            8.873,
+            8.28
+          ],
+          "target_display_scale_xyz": [
+            4.32774,
+            4.32774,
+            4.32774
+          ]
+        },
+        "pot_02_liquid": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "scale_from_part": "pot_02_body",
+          "instance_index": 2,
+          "model_id": "witch_cauldron_pot_02_liquid",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              4.9,
+              7.5,
+              4.9
+            ],
+            "max": [
+              11.1,
+              7.8,
+              11.1
+            ]
+          },
+          "measured_dimensions_units": [
+            6.2,
+            0.3,
+            6.2
+          ]
+        },
+        "pot_02_bubbles": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "scale_from_part": "pot_02_body",
+          "instance_index": 2,
+          "model_id": "witch_cauldron_pot_02_bubbles",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              5.8999999999999995,
+              8.0,
+              6.3
+            ],
+            "max": [
+              9.75,
+              10.8,
+              9.55
+            ]
+          },
+          "measured_dimensions_units": [
+            3.85,
+            2.8,
+            3.25
+          ]
+        },
+        "pot_03_body": {
+          "anchor": [
+            20,
+            0,
+            8
+          ],
+          "height_blocks": 2.4,
+          "instance_index": 3,
+          "model_id": "witch_cauldron_pot_03_body",
+          "group_origin": [
+            20,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              14.549999999999999,
+              0,
+              3.8449999999999998
+            ],
+            "max": [
+              25.45,
+              8.873,
+              12.125
+            ]
+          },
+          "measured_dimensions_units": [
+            10.9,
+            8.873,
+            8.28
+          ],
+          "target_display_scale_xyz": [
+            4.32774,
+            4.32774,
+            4.32774
+          ]
+        },
+        "pot_03_liquid": {
+          "anchor": [
+            20,
+            0,
+            8
+          ],
+          "scale_from_part": "pot_03_body",
+          "instance_index": 3,
+          "model_id": "witch_cauldron_pot_03_liquid",
+          "group_origin": [
+            20,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              16.9,
+              7.5,
+              4.9
+            ],
+            "max": [
+              23.1,
+              7.8,
+              11.1
+            ]
+          },
+          "measured_dimensions_units": [
+            6.2,
+            0.3,
+            6.2
+          ]
+        },
+        "pot_03_bubbles": {
+          "anchor": [
+            20,
+            0,
+            8
+          ],
+          "scale_from_part": "pot_03_body",
+          "instance_index": 3,
+          "model_id": "witch_cauldron_pot_03_bubbles",
+          "group_origin": [
+            20,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              17.900000000000002,
+              8.0,
+              6.3
+            ],
+            "max": [
+              21.75,
+              10.8,
+              9.55
+            ]
+          },
+          "measured_dimensions_units": [
+            3.85,
+            2.8,
+            3.25
+          ]
+        },
+        "poison_radius": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "radius_blocks": 3.5,
+          "repeat_at_each_pot": true,
+          "model_id": "witch_cauldron_poison_radius",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -7.4,
+              0.15,
+              -7.4
+            ],
+            "max": [
+              23.4,
+              0.4,
+              23.4
+            ]
+          },
+          "measured_dimensions_units": [
+            30.8,
+            0.25,
+            30.8
+          ],
+          "target_display_scale_xyz": [
+            3.59766,
+            1.0,
+            3.59766
+          ]
+        },
+        "explosion": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "suggested_radius_blocks": 3.5,
+          "repeat_at_each_pot": true,
+          "model_id": "witch_cauldron_explosion",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -1.35,
+              1.0,
+              -1.35
+            ],
+            "max": [
+              17.35,
+              5.4,
+              17.35
+            ]
+          },
+          "measured_dimensions_units": [
+            18.7,
+            4.4,
+            18.7
+          ]
+        }
+      },
+      "forward": "-Z"
+    },
+    "witch_curse_brand": {
+      "label": "저주 낙인",
+      "note": "머리 위 낙인 폭약1.5블록, 별도 저주 폭발.",
+      "parts": {
+        "brand": {
+          "anchor": [
+            8,
+            5,
+            8
+          ],
+          "width_blocks": 1.5,
+          "place_above_target_head": true,
+          "model_id": "witch_curse_brand_brand",
+          "group_origin": [
+            8,
+            10,
+            8
+          ],
+          "bounds": {
+            "min": [
+              3.415,
+              5,
+              7.51
+            ],
+            "max": [
+              11.795,
+              15.369999999999997,
+              8.516
+            ]
+          },
+          "measured_dimensions_units": [
+            8.38,
+            10.37,
+            1.006
+          ],
+          "target_display_scale_xyz": [
+            2.86396,
+            2.86396,
+            2.86396
+          ]
+        },
+        "curse_burst": {
+          "anchor": [
+            8,
+            0,
+            8
+          ],
+          "suggested_radius_blocks": 1.5,
+          "model_id": "witch_curse_brand_curse_burst",
+          "group_origin": [
+            8,
+            0,
+            8
+          ],
+          "bounds": {
+            "min": [
+              -1.35,
+              1.0,
+              -1.35
+            ],
+            "max": [
+              17.35,
+              5.4,
+              17.35
+            ]
+          },
+          "measured_dimensions_units": [
+            18.7,
+            4.4,
+            18.7
+          ]
+        }
+      },
+      "forward": "-Z"
+    }
+  }
+}

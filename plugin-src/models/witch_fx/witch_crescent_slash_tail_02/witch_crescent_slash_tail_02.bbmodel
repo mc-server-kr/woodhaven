@@ -1,0 +1,322 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "witch_crescent_slash_tail_02",
+  "model_identifier": "witch_crescent_slash_tail_02",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "tail_02__tail_streak0",
+      "uuid": "677fb5fc-dab3-4ccb-a562-4167ceadaa88",
+      "type": "cube",
+      "from": [
+        3.7,
+        7,
+        9.75
+      ],
+      "to": [
+        4.3,
+        8,
+        14.25
+      ],
+      "origin": [
+        8,
+        11,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            8,
+            2,
+            10,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            14,
+            2,
+            23,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            27,
+            2,
+            36,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            40,
+            2,
+            42,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            46,
+            2,
+            48,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "tail_02__tail_streak1",
+      "uuid": "ba7d135b-df43-4f94-b2ec-1faa5d4d4371",
+      "type": "cube",
+      "from": [
+        6.7,
+        10,
+        9.75
+      ],
+      "to": [
+        7.3,
+        11,
+        14.25
+      ],
+      "origin": [
+        8,
+        11,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            52,
+            2,
+            54,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            58,
+            2,
+            60,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            64,
+            2,
+            73,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            77,
+            2,
+            86,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            90,
+            2,
+            92,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            96,
+            2,
+            98,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "tail_02__tail_streak2",
+      "uuid": "029f5321-0f34-44e6-a46d-729af86fef3d",
+      "type": "cube",
+      "from": [
+        9.7,
+        13,
+        9.75
+      ],
+      "to": [
+        10.3,
+        14,
+        14.25
+      ],
+      "origin": [
+        8,
+        11,
+        2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            102,
+            2,
+            104,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            108,
+            2,
+            110,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            114,
+            2,
+            123,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            127,
+            2,
+            136,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            140,
+            2,
+            142,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            146,
+            2,
+            148,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "tail_02",
+      "origin": [
+        8,
+        11,
+        2
+      ],
+      "uuid": "7283fa87-04e5-4e5c-a3c6-0a18bdd37d81",
+      "children": [
+        "677fb5fc-dab3-4ccb-a562-4167ceadaa88",
+        "ba7d135b-df43-4f94-b2ec-1faa5d4d4371",
+        "029f5321-0f34-44e6-a46d-729af86fef3d"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\moonlight_witch_skills_v1\\parts\\witch_crescent_slash_tail_02\\witch_crescent_slash_tail_02.png",
+      "name": "witch_crescent_slash_tail_02.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "b220640c-8de1-4e6f-a1d2-d2c1e129c2a2",
+      "source": "data:image/png;base64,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",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}

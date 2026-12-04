@@ -1,0 +1,32 @@
+{
+  "anchor": [
+    8,
+    11,
+    2
+  ],
+  "scale_from_part": "blade",
+  "role": "follow_projectile",
+  "model_id": "witch_crescent_slash_tail_03",
+  "group_origin": [
+    8,
+    11,
+    2
+  ],
+  "bounds": {
+    "min": [
+      3.7,
+      7,
+      16.25
+    ],
+    "max": [
+      10.3,
+      14,
+      19.75
+    ]
+  },
+  "measured_dimensions_units": [
+    6.6,
+    7,
+    3.5
+  ]
+}

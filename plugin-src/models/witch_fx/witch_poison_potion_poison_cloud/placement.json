@@ -1,0 +1,37 @@
+{
+  "anchor": [
+    8,
+    0,
+    8
+  ],
+  "radius_blocks": 2.4,
+  "height_blocks": 1,
+  "model_id": "witch_poison_potion_poison_cloud",
+  "group_origin": [
+    8,
+    0,
+    8
+  ],
+  "bounds": {
+    "min": [
+      -2.5,
+      0.4,
+      -2.5
+    ],
+    "max": [
+      18.5,
+      5.8,
+      18.5
+    ]
+  },
+  "measured_dimensions_units": [
+    21.0,
+    5.4,
+    21.0
+  ],
+  "target_display_scale_xyz": [
+    3.32884,
+    2.96296,
+    3.32884
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "anchor": [
+    8,
+    0,
+    8
+  ],
+  "scale_from_part": "pot_02_body",
+  "instance_index": 2,
+  "model_id": "witch_cauldron_pot_02_liquid",
+  "group_origin": [
+    8,
+    0,
+    8
+  ],
+  "bounds": {
+    "min": [
+      4.9,
+      7.5,
+      4.9
+    ],
+    "max": [
+      11.1,
+      7.8,
+      11.1
+    ]
+  },
+  "measured_dimensions_units": [
+    6.2,
+    0.3,
+    6.2
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "anchor": [
+    8,
+    0,
+    8
+  ],
+  "height_blocks": 10,
+  "width_blocks": 1.4,
+  "width_is_suggestion": true,
+  "model_id": "witch_moonfall_light_pillar",
+  "group_origin": [
+    8,
+    0,
+    8
+  ],
+  "bounds": {
+    "min": [
+      5.575,
+      0,
+      5.575
+    ],
+    "max": [
+      10.424999999999999,
+      28,
+      10.424999999999999
+    ]
+  },
+  "measured_dimensions_units": [
+    4.85,
+    28,
+    4.85
+  ],
+  "target_display_scale_xyz": [
+    4.61856,
+    5.71429,
+    4.61856
+  ]
+}

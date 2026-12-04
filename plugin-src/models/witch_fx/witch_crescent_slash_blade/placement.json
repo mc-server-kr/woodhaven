@@ -1,0 +1,37 @@
+{
+  "anchor": [
+    8,
+    11,
+    2
+  ],
+  "width_blocks": 3,
+  "travel_distance_blocks": 22,
+  "model_id": "witch_crescent_slash_blade",
+  "group_origin": [
+    8,
+    11,
+    2
+  ],
+  "bounds": {
+    "min": [
+      -0.385,
+      3.0,
+      1.7
+    ],
+    "max": [
+      11.584999999999997,
+      19.769999999999996,
+      2.3
+    ]
+  },
+  "measured_dimensions_units": [
+    11.97,
+    16.77,
+    0.6
+  ],
+  "target_display_scale_xyz": [
+    4.01003,
+    4.01003,
+    4.01003
+  ]
+}

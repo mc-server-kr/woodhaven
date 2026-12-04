@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "name": "root_upgrade_stone_low",
+  "label": "고목의 하급 강화석",
+  "cubes": 19,
+  "bounds": {
+    "min": [
+      3.0999999999999996,
+      0,
+      4.205
+    ],
+    "max": [
+      12.899999999999999,
+      12.68,
+      11.5
+    ]
+  },
+  "groups": [
+    {
+      "name": "stone",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "roots",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "heart",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "name": "grade",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        18
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 4,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "stones",
+  "design_note": "고목 계열 / 하급. 하단 표식 1개로 등급 구분."
+}

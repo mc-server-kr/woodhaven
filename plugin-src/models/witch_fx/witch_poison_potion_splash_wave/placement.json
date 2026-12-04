@@ -1,0 +1,36 @@
+{
+  "anchor": [
+    8,
+    0,
+    8
+  ],
+  "radius_blocks": 2.4,
+  "model_id": "witch_poison_potion_splash_wave",
+  "group_origin": [
+    8,
+    0,
+    8
+  ],
+  "bounds": {
+    "min": [
+      -4.4,
+      0.15,
+      -4.4
+    ],
+    "max": [
+      20.4,
+      0.413,
+      20.4
+    ]
+  },
+  "measured_dimensions_units": [
+    24.8,
+    0.263,
+    24.8
+  ],
+  "target_display_scale_xyz": [
+    3.05594,
+    1.0,
+    3.05594
+  ]
+}

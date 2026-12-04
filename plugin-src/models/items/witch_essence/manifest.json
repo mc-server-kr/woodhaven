@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "name": "witch_essence",
+  "label": "마녀의 정수",
+  "cubes": 42,
+  "bounds": {
+    "min": [
+      -0.12500000000000044,
+      1.5,
+      5.77
+    ],
+    "max": [
+      14.44,
+      19.55,
+      10.075000000000001
+    ]
+  },
+  "groups": [
+    {
+      "name": "essence",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "frame",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "name": "motes",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 6,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "materials",
+  "design_note": "초승달 안에 응축된 보랏빛 마력. 실제 발광은 서버 설정 필요."
+}

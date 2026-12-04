@@ -1,0 +1,120 @@
+{
+  "players": {
+    "e0bb3749-a3c9-4b53-bf64-2e781305d09e": {
+      "day": "2026-12-02",
+      "list": [
+        {
+          "id": "potato",
+          "progress": 0,
+          "done": false
+        },
+        {
+          "id": "oak_log",
+          "progress": 0,
+          "done": false
+        },
+        {
+          "id": "carrot",
+          "progress": 0,
+          "done": false
+        }
+      ],
+      "rerolled": false,
+      "doneToday": 0
+    },
+    "d8beaf73-fac4-4c72-9cf5-4a9a597ec337": {
+      "day": "2026-12-04",
+      "list": [
+        {
+          "id": "salmon",
+          "progress": 0,
+          "done": false
+        },
+        {
+          "id": "skeleton",
+          "progress": 10,
+          "done": false
+        },
+        {
+          "id": "bread",
+          "progress": 0,
+          "done": false
+        }
+      ],
+      "rerolled": false,
+      "doneToday": 5
+    },
+    "dcb9e7db-69d7-47ab-9961-aca88e0dd4a8": {
+      "day": "2026-11-25",
+      "list": [
+        {
+          "id": "potato",
+          "progress": 0,
+          "done": false
+        },
+        {
+          "id": "spider",
+          "progress": 0,
+          "done": false
+        },
+        {
+          "id": "spruce_log",
+          "progress": 0,
+          "done": false
+        }
+      ],
+      "rerolled": false,
+      "doneToday": 0
+    },
+    "16774c4a-8f09-405f-a34a-d4a2decb7868": {
+      "day": "2026-12-02",
+      "list": [
+        {
+          "id": "cooked_salmon",
+          "progress": 0,
+          "done": false
+        },
+        {
+          "id": "pumpkin",
+          "progress": 0,
+          "done": false
+        },
+        {
+          "id": "birch_log",
+          "progress": 0,
+          "done": false
+        }
+      ],
+      "rerolled": false,
+      "doneToday": 0
+    }
+  },
+  "village": {
+    "goal": 0,
+    "completed": 0,
+    "total": {
+      "money": 60000,
+      "log": 256,
+      "stone": 224
+    },
+    "mine": {
+      "d8beaf73-fac4-4c72-9cf5-4a9a597ec337": {
+        "money": 24000,
+        "log": 103,
+        "stone": 103
+      },
+      "e0bb3749-a3c9-4b53-bf64-2e781305d09e": {
+        "money": 18000
+      },
+      "dcb9e7db-69d7-47ab-9961-aca88e0dd4a8": {
+        "money": 18000
+      },
+      "16774c4a-8f09-405f-a34a-d4a2decb7868": {
+        "stone": 25,
+        "log": 87
+      }
+    },
+    "pending": {},
+    "built": 0
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "name": "witch_upgrade_stone_low",
+  "label": "마녀의 하급 강화석",
+  "cubes": 17,
+  "bounds": {
+    "min": [
+      3.35,
+      0,
+      4.345
+    ],
+    "max": [
+      12.65,
+      12.0,
+      11.4
+    ]
+  },
+  "groups": [
+    {
+      "name": "stone",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "frame",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "name": "seal",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "name": "grade",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        16
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 0,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "stones",
+  "design_note": "마녀 계열 / 하급. 하단 표식 1개로 등급 구분."
+}

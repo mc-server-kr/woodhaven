@@ -1,0 +1,492 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "witch_moon_shackle_cuff_r",
+  "model_identifier": "witch_moon_shackle_cuff_r",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "cuff_r__front",
+      "uuid": "f0e125ad-a07d-446a-918d-a3244ab8a1ac",
+      "type": "cube",
+      "from": [
+        2.0,
+        1,
+        5.175
+      ],
+      "to": [
+        6.0,
+        2.4,
+        5.825
+      ],
+      "origin": [
+        4,
+        1,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            10,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            14,
+            2,
+            22,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            26,
+            2,
+            28,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            2,
+            34,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            38,
+            2,
+            46,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            50,
+            2,
+            58,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "cuff_r__back",
+      "uuid": "337578cf-e51c-4fc4-815e-1a1afdaafcba",
+      "type": "cube",
+      "from": [
+        2.0,
+        1,
+        10.175
+      ],
+      "to": [
+        6.0,
+        2.4,
+        10.825
+      ],
+      "origin": [
+        4,
+        1,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            62,
+            2,
+            70,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            74,
+            2,
+            82,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            86,
+            2,
+            88,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            92,
+            2,
+            94,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            98,
+            2,
+            106,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            110,
+            2,
+            118,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "cuff_r__left",
+      "uuid": "06cf3a70-40f0-4d3c-9e98-c7e02b2c0480",
+      "type": "cube",
+      "from": [
+        1.3750000000000002,
+        1.013,
+        5.8
+      ],
+      "to": [
+        2.0250000000000004,
+        2.413,
+        10.2
+      ],
+      "origin": [
+        4,
+        1,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            122,
+            2,
+            124,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            128,
+            2,
+            130,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            134,
+            2,
+            143,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            147,
+            2,
+            156,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            160,
+            2,
+            162,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            166,
+            2,
+            168,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "cuff_r__right",
+      "uuid": "dcb58a78-86bb-4fe1-aa9a-ebe0ef9402b3",
+      "type": "cube",
+      "from": [
+        5.975,
+        1.013,
+        5.8
+      ],
+      "to": [
+        6.625,
+        2.413,
+        10.2
+      ],
+      "origin": [
+        4,
+        1,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            172,
+            2,
+            174,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            178,
+            2,
+            180,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            184,
+            2,
+            193,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            197,
+            2,
+            206,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            210,
+            2,
+            212,
+            11
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            216,
+            2,
+            218,
+            11
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "cuff_r__seal",
+      "uuid": "583b37cf-40e8-495d-bdaa-150d79e06e82",
+      "type": "cube",
+      "from": [
+        3.35,
+        1.3,
+        4.98
+      ],
+      "to": [
+        4.65,
+        2.3,
+        5.18
+      ],
+      "origin": [
+        4,
+        1,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            222,
+            2,
+            225,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            229,
+            2,
+            232,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            236,
+            2,
+            238,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            242,
+            2,
+            244,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            248,
+            2,
+            251,
+            4
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            255,
+            2,
+            258,
+            4
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "cuff_r",
+      "origin": [
+        4,
+        1,
+        8
+      ],
+      "uuid": "8f7af43f-5281-40ed-a806-adb1df2e0bbb",
+      "children": [
+        "f0e125ad-a07d-446a-918d-a3244ab8a1ac",
+        "337578cf-e51c-4fc4-815e-1a1afdaafcba",
+        "06cf3a70-40f0-4d3c-9e98-c7e02b2c0480",
+        "dcb58a78-86bb-4fe1-aa9a-ebe0ef9402b3",
+        "583b37cf-40e8-495d-bdaa-150d79e06e82"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\moonlight_witch_skills_v1\\parts\\witch_moon_shackle_cuff_r\\witch_moon_shackle_cuff_r.png",
+      "name": "witch_moon_shackle_cuff_r.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "f473906c-4cdf-4661-9a40-d27e07d86cf6",
+      "source": "data:image/png;base64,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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKB5Uv8D8BrgQ4qbCZkAAAAASUVORK5CYII=",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}

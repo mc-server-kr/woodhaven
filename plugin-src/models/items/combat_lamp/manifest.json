@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "name": "combat_lamp",
+  "label": "전투램프",
+  "cubes": 44,
+  "bounds": {
+    "min": [
+      -10.27,
+      0,
+      2.255
+    ],
+    "max": [
+      20.55,
+      17.03,
+      13.0
+    ]
+  },
+  "groups": [
+    {
+      "name": "base",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "body",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        39,
+        43
+      ]
+    },
+    {
+      "name": "lid",
+      "origin": [
+        8,
+        11,
+        8
+      ],
+      "children": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "name": "spout",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "name": "handle",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "name": "emblem",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 8,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "lamps",
+  "design_note": "알라딘형 마법 램프. 주둥이 -X, 옆 손잡이 +X. 붉은 보석·강철."
+}

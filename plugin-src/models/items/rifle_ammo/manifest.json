@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "name": "rifle_ammo",
+  "label": "소총탄",
+  "cubes": 11,
+  "bounds": {
+    "min": [
+      5.75,
+      0,
+      5.75
+    ],
+    "max": [
+      10.25,
+      19.91,
+      10.25
+    ]
+  },
+  "groups": [
+    {
+      "name": "case",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "bullet",
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "coplanar_face_adjustments": 0,
+  "checks": [
+    "coordinates -16..32",
+    "positive cube dimensions",
+    "unique cube names",
+    "each cube assigned once",
+    "UV range 0..16",
+    "no same-normal coplanar overlapping faces"
+  ],
+  "in_game_test": "NOT RUN",
+  "export_method": "Programmatic Java Block/Item JSON; not an app export",
+  "category": "ammo",
+  "design_note": "게임용 탄약 외형. 길고 뾰족한 탄두와 병목 탄피."
+}

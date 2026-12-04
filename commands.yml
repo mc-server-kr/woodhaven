@@ -1,0 +1,63 @@
+# This is the Bukkit commands configuration file for Paper.
+#
+# If you need help with the configuration or have any questions related to Paper,
+# join us in our Discord or check the docs page.
+#
+# File Reference: https://docs.papermc.io/paper/reference/bukkit-commands-configuration/
+# Docs: https://docs.papermc.io/
+# Discord: https://discord.gg/papermc
+# Website: https://papermc.io/
+
+command-block-overrides: []
+ignore-vanilla-permissions: false
+aliases:
+  icanhasbukkit:
+  - version $1-
+  # 한/영 전환을 깜빡하고 친 명령 (예: /home 을 한글 상태로 치면 /ㅙㅡㄷ)
+  ㅙㅡㄷ:
+  - home $1-
+  ㄴㄷ쇄ㅡㄷ:
+  - sethome $1-
+  ㅇ디ㅙㅡㄷ:
+  - delhome $1-
+  ㅙㅡㄷㄴ:
+  - homes $1-
+  셈:
+  - tpa $1-
+  세몯ㄱㄷ:
+  - tpahere $1-
+  셈ㅊㅊ뎃:
+  - tpaccept $1-
+  셍두ㅛ:
+  - tpdeny $1-
+  셈ㅊ뭋디:
+  - tpacancel $1-
+  ㅠ미:
+  - bal $1-
+  ㅠ미뭋ㄷ:
+  - balance $1-
+  ㅠ미새ㅔ:
+  - baltop $1-
+  ㅔ묘:
+  - pay $1-
+  ㅡㄴㅎ:
+  - msg $1-
+  ㄱ:
+  - r $1-
+  # 한글 관리자 명령 (OP)
+  돈설정:
+  - eco set $1 $2
+  돈주기:
+  - eco give $1 $2
+  돈뺏기:
+  - eco take $1 $2
+  레시피초기화:
+  - minecraft:recipe take $1 *
+  레시피전부:
+  - minecraft:recipe give $1 *
+  게임모드:
+  - gamemode $1 $$2
+  크리:
+  - gamemode creative $$1
+  서바:
+  - gamemode survival $$1

@@ -1,0 +1,487 @@
+{
+  "texture_resolution": 128,
+  "group_count": 17,
+  "json_translation": [
+    8,
+    0,
+    8
+  ],
+  "parts": [
+    {
+      "name": "fx_tail_arc",
+      "role": "attack",
+      "cubes": 25,
+      "model_bounds": [
+        [
+          -12.0,
+          0.0,
+          6.0
+        ],
+        [
+          12.0,
+          4.0,
+          16.0
+        ]
+      ],
+      "design_to_model": 0.6666666666666666,
+      "restore_design_scale": 1.5,
+      "reference_design_px": 24,
+      "reference_game_blocks": 15,
+      "item_display_scale": 15.0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_tail_flash",
+      "role": "attack",
+      "cubes": 25,
+      "model_bounds": [
+        [
+          -12.0,
+          0.0,
+          6.0
+        ],
+        [
+          12.0,
+          1.3333333333333333,
+          16.0
+        ]
+      ],
+      "design_to_model": 0.6666666666666666,
+      "restore_design_scale": 1.5,
+      "reference_design_px": 24,
+      "reference_game_blocks": 15,
+      "item_display_scale": 15.0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_shock_ring",
+      "role": "attack",
+      "cubes": 72,
+      "model_bounds": [
+        [
+          -15.979987484350543,
+          0.0,
+          -16.0
+        ],
+        [
+          15.979987484350543,
+          5.640000000000001,
+          16.0
+        ]
+      ],
+      "design_to_model": 0.8,
+      "restore_design_scale": 1.25,
+      "reference_design_px": 20,
+      "reference_game_blocks": 12,
+      "item_display_scale": 12.0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_shock_floor",
+      "role": "warning",
+      "cubes": 94,
+      "model_bounds": [
+        [
+          -15.97998748435054,
+          0.0,
+          -16.0
+        ],
+        [
+          15.97998748435054,
+          0.6400000000000001,
+          16.0
+        ]
+      ],
+      "design_to_model": 0.8,
+      "restore_design_scale": 1.25,
+      "reference_design_px": 20,
+      "reference_game_blocks": 12,
+      "item_display_scale": 12.0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_breath_cone",
+      "role": "attack",
+      "cubes": 50,
+      "model_bounds": [
+        [
+          -7.199999999999999,
+          0.0,
+          0.0
+        ],
+        [
+          7.199999999999999,
+          3.036,
+          24.0
+        ]
+      ],
+      "design_to_model": 0.6,
+      "restore_design_scale": 1.6666666666666667,
+      "reference_design_px": 40,
+      "reference_game_blocks": 20,
+      "item_display_scale": 13.333333333333334,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_breath_mark",
+      "role": "warning",
+      "cubes": 21,
+      "model_bounds": [
+        [
+          -7.199999999999999,
+          0.0,
+          0.0
+        ],
+        [
+          7.199999999999999,
+          0.6,
+          24.0
+        ]
+      ],
+      "design_to_model": 0.6,
+      "restore_design_scale": 1.6666666666666667,
+      "reference_design_px": 40,
+      "reference_game_blocks": 20,
+      "item_display_scale": 13.333333333333334,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_wind_band",
+      "role": "attack",
+      "cubes": 36,
+      "model_bounds": [
+        [
+          -16.0,
+          0,
+          0.0
+        ],
+        [
+          16.0,
+          2.2,
+          24.0
+        ]
+      ],
+      "design_to_model": 1,
+      "restore_design_scale": 1.0,
+      "reference_design_px": 32,
+      "reference_game_blocks": 14,
+      "item_display_scale": 7.0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_lava_pool",
+      "role": "attack",
+      "cubes": 47,
+      "model_bounds": [
+        [
+          -11.958260743101398,
+          0,
+          -12.0
+        ],
+        [
+          11.958260743101398,
+          2.8000000000000003,
+          12.0
+        ]
+      ],
+      "design_to_model": 1,
+      "restore_design_scale": 1.0,
+      "reference_design_px": 12,
+      "reference_game_blocks": 6,
+      "item_display_scale": 8.0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_fire_pillars",
+      "role": "attack",
+      "cubes": 21,
+      "model_bounds": [
+        [
+          -9.5,
+          0.0,
+          -8.428203230275509
+        ],
+        [
+          9.5,
+          28.0,
+          8.42820323027551
+        ]
+      ],
+      "design_to_model": 1,
+      "restore_design_scale": 1.0,
+      "reference_design_px": 10,
+      "reference_game_blocks": 5,
+      "item_display_scale": 8.0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_marker_ring",
+      "role": "warning",
+      "cubes": 43,
+      "model_bounds": [
+        [
+          -4.9749371855331,
+          0,
+          -5.0
+        ],
+        [
+          4.9749371855331,
+          0.6,
+          5.0
+        ]
+      ],
+      "design_to_model": 1,
+      "restore_design_scale": 1.0,
+      "reference_design_px": 5,
+      "reference_game_blocks": 4,
+      "item_display_scale": 12.8,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_meteor_a",
+      "role": "attack",
+      "cubes": 23,
+      "model_bounds": [
+        [
+          -5.0,
+          0,
+          -4.75
+        ],
+        [
+          5.0,
+          18.0,
+          4.25
+        ]
+      ],
+      "design_to_model": 1,
+      "restore_design_scale": 1.0,
+      "reference_design_px": 10,
+      "reference_game_blocks": 3,
+      "item_display_scale": 4.8,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_meteor_b",
+      "role": "attack",
+      "cubes": 24,
+      "model_bounds": [
+        [
+          -5.0,
+          0,
+          -4.75
+        ],
+        [
+          5.0,
+          18.0,
+          4.5
+        ]
+      ],
+      "design_to_model": 1,
+      "restore_design_scale": 1.0,
+      "reference_design_px": 10,
+      "reference_game_blocks": 3,
+      "item_display_scale": 4.8,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_meteor_c",
+      "role": "attack",
+      "cubes": 25,
+      "model_bounds": [
+        [
+          -5.0,
+          0,
+          -4.75
+        ],
+        [
+          5.0,
+          18.0,
+          4.75
+        ]
+      ],
+      "design_to_model": 1,
+      "restore_design_scale": 1.0,
+      "reference_design_px": 10,
+      "reference_game_blocks": 3,
+      "item_display_scale": 4.8,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_beam",
+      "role": "attack",
+      "cubes": 36,
+      "model_bounds": [
+        [
+          -1.4914448613738105,
+          0.0,
+          0.0
+        ],
+        [
+          1.4914448613738105,
+          1.2,
+          24.0
+        ]
+      ],
+      "design_to_model": 0.5,
+      "restore_design_scale": 2.0,
+      "reference_design_px": 48,
+      "reference_game_blocks": 24,
+      "item_display_scale": 16.0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_mark_cross",
+      "role": "warning",
+      "cubes": 3,
+      "model_bounds": [
+        [
+          -16.0,
+          0.0,
+          -16.0
+        ],
+        [
+          16.0,
+          0.6666666666666666,
+          16.0
+        ]
+      ],
+      "design_to_model": 0.6666666666666666,
+      "restore_design_scale": 1.5,
+      "reference_design_px": 24,
+      "reference_game_blocks": 12,
+      "item_display_scale": 12.0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_roar_wave",
+      "role": "attack",
+      "cubes": 77,
+      "model_bounds": [
+        [
+          -15.874507866387546,
+          0,
+          -16.0
+        ],
+        [
+          15.874507866387546,
+          16,
+          16.0
+        ]
+      ],
+      "design_to_model": 1,
+      "restore_design_scale": 1.0,
+      "reference_design_px": 16,
+      "reference_game_blocks": 10,
+      "item_display_scale": 10.0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    },
+    {
+      "name": "fx_core_glow",
+      "role": "attack",
+      "cubes": 34,
+      "model_bounds": [
+        [
+          -4.9749371855331,
+          0,
+          -5.0
+        ],
+        [
+          4.9749371855331,
+          10.0,
+          5.0
+        ]
+      ],
+      "design_to_model": 1,
+      "restore_design_scale": 1.0,
+      "reference_design_px": 10,
+      "reference_game_blocks": 3,
+      "item_display_scale": 4.8,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "forward": "+Z"
+    }
+  ]
+}

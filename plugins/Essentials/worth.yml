@@ -1,0 +1,32 @@
+# 우드헤이븐 판매 가격표 (/sell hand, /sell all, [Sell] 표지판에 쓰임)
+# 기준: 가문비 원목 1개 = 50원. 여기 없는 아이템은 팔 수 없습니다.
+# 게임 안에서 /setworth <가격> 으로 손에 든 아이템 가격을 바꿀 수도 있습니다.
+
+worth:
+  # 목재 (벌목 지구 주 수입원, 가공하면 조금 더 받음)
+  sprucelog: 50
+  strippedsprucelog: 60
+  spruceplanks: 14
+  oaklog: 40
+  birchlog: 40
+
+  # 농산물
+  wheat: 10
+  carrot: 8
+  potato: 8
+  beetroot: 8
+  hayblock: 100
+  bread: 35
+  pumpkin: 30
+  melonslice: 4
+
+  # 낚시
+  cod: 20
+  salmon: 25
+
+  # 광산
+  cobblestone: 1
+  coal: 30
+  ironingot: 120
+  copperingot: 20
+  goldingot: 150

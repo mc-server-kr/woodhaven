@@ -1,0 +1,37 @@
+{
+  "anchor": [
+    8,
+    0,
+    8
+  ],
+  "radius_blocks": 3.5,
+  "repeat_at_each_pot": true,
+  "model_id": "witch_cauldron_poison_radius",
+  "group_origin": [
+    8,
+    0,
+    8
+  ],
+  "bounds": {
+    "min": [
+      -7.4,
+      0.15,
+      -7.4
+    ],
+    "max": [
+      23.4,
+      0.4,
+      23.4
+    ]
+  },
+  "measured_dimensions_units": [
+    30.8,
+    0.25,
+    30.8
+  ],
+  "target_display_scale_xyz": [
+    3.59766,
+    1.0,
+    3.59766
+  ]
+}

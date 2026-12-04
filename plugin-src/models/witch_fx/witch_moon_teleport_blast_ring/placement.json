@@ -1,0 +1,36 @@
+{
+  "anchor": [
+    8,
+    0,
+    8
+  ],
+  "radius_blocks": 5.5,
+  "model_id": "witch_moon_teleport_blast_ring",
+  "group_origin": [
+    8,
+    0,
+    8
+  ],
+  "bounds": {
+    "min": [
+      -8.4,
+      0.15,
+      -8.4
+    ],
+    "max": [
+      24.4,
+      0.4,
+      24.4
+    ]
+  },
+  "measured_dimensions_units": [
+    32.8,
+    0.25,
+    32.8
+  ],
+  "target_display_scale_xyz": [
+    5.31219,
+    1.0,
+    5.31219
+  ]
+}

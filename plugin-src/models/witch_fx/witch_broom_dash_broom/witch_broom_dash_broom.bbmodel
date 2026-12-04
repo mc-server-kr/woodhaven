@@ -1,0 +1,1002 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "witch_broom_dash_broom",
+  "model_identifier": "witch_broom_dash_broom",
+  "resolution": {
+    "width": 512,
+    "height": 512
+  },
+  "elements": [
+    {
+      "name": "broom__wood_handle",
+      "uuid": "85d130bf-102d-4770-8f8d-3896451dd05c",
+      "type": "cube",
+      "from": [
+        7.55,
+        6,
+        -10.5
+      ],
+      "to": [
+        8.45,
+        6.9,
+        14.5
+      ],
+      "origin": [
+        8,
+        6,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2,
+            2,
+            4,
+            4
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            8,
+            2,
+            10,
+            4
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            14,
+            2,
+            64,
+            4
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            68,
+            2,
+            118,
+            4
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            122,
+            2,
+            124,
+            52
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            128,
+            2,
+            130,
+            52
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "broom__grip",
+      "uuid": "d28977f8-1446-48bb-ade1-69e9fc211c7b",
+      "type": "cube",
+      "from": [
+        7.425,
+        5.9,
+        -7.5
+      ],
+      "to": [
+        8.575,
+        7.050000000000001,
+        -4.5
+      ],
+      "origin": [
+        8,
+        6,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            134,
+            2,
+            137,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            141,
+            2,
+            144,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            148,
+            2,
+            154,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            158,
+            2,
+            164,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            168,
+            2,
+            171,
+            8
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            175,
+            2,
+            178,
+            8
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "broom__bristle0",
+      "uuid": "04fef8b1-0abf-4053-8281-03a27e5486fb",
+      "type": "cube",
+      "from": [
+        4.8999999999999995,
+        5.4,
+        13.0
+      ],
+      "to": [
+        5.7,
+        6.7,
+        23.0
+      ],
+      "origin": [
+        8,
+        6,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            182,
+            2,
+            184,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            188,
+            2,
+            190,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            194,
+            2,
+            214,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            218,
+            2,
+            238,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            242,
+            2,
+            244,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            248,
+            2,
+            250,
+            22
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "broom__bristle1",
+      "uuid": "dc309071-4adb-452b-8ddd-45ce68e8e202",
+      "type": "cube",
+      "from": [
+        5.8,
+        5.7,
+        12.5
+      ],
+      "to": [
+        6.6000000000000005,
+        7.0,
+        23.5
+      ],
+      "origin": [
+        8,
+        6,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            254,
+            2,
+            256,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            260,
+            2,
+            262,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            266,
+            2,
+            288,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            292,
+            2,
+            314,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            318,
+            2,
+            320,
+            24
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            324,
+            2,
+            326,
+            24
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "broom__bristle2",
+      "uuid": "d7f7d215-1b3c-4c92-9cae-dc479b7bd761",
+      "type": "cube",
+      "from": [
+        6.699999999999999,
+        5.4,
+        12.0
+      ],
+      "to": [
+        7.5,
+        6.7,
+        24.0
+      ],
+      "origin": [
+        8,
+        6,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            330,
+            2,
+            332,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            336,
+            2,
+            338,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            342,
+            2,
+            366,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            370,
+            2,
+            394,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            398,
+            2,
+            400,
+            26
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            404,
+            2,
+            406,
+            26
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "broom__bristle3",
+      "uuid": "3986f422-b868-4d93-85d5-18ff556479c0",
+      "type": "cube",
+      "from": [
+        7.6,
+        5.7,
+        13.0
+      ],
+      "to": [
+        8.4,
+        7.0,
+        23.0
+      ],
+      "origin": [
+        8,
+        6,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            410,
+            2,
+            412,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            416,
+            2,
+            418,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            422,
+            2,
+            442,
+            5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            446,
+            2,
+            466,
+            5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            470,
+            2,
+            472,
+            22
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            476,
+            2,
+            478,
+            22
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "broom__bristle4",
+      "uuid": "557dd545-432e-4ed0-99c4-86814ff13e87",
+      "type": "cube",
+      "from": [
+        8.5,
+        5.4,
+        12.5
+      ],
+      "to": [
+        9.3,
+        6.7,
+        23.5
+      ],
+      "origin": [
+        8,
+        6,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            482,
+            2,
+            484,
+            5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            488,
+            2,
+            490,
+            5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            2,
+            56,
+            24,
+            59
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            28,
+            56,
+            50,
+            59
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            54,
+            56,
+            56,
+            78
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            60,
+            56,
+            62,
+            78
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "broom__bristle5",
+      "uuid": "30865bba-f4cb-4218-8d74-a17070e8f47f",
+      "type": "cube",
+      "from": [
+        9.4,
+        5.7,
+        12.0
+      ],
+      "to": [
+        10.200000000000001,
+        7.0,
+        24.0
+      ],
+      "origin": [
+        8,
+        6,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            66,
+            56,
+            68,
+            59
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            72,
+            56,
+            74,
+            59
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            78,
+            56,
+            102,
+            59
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            106,
+            56,
+            130,
+            59
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            134,
+            56,
+            136,
+            80
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            140,
+            56,
+            142,
+            80
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "broom__bristle6",
+      "uuid": "d7460b68-6ad7-41b8-b7fa-4d13f9b6c419",
+      "type": "cube",
+      "from": [
+        10.299999999999999,
+        5.4,
+        13.0
+      ],
+      "to": [
+        11.1,
+        6.7,
+        23.0
+      ],
+      "origin": [
+        8,
+        6,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            146,
+            56,
+            148,
+            59
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            152,
+            56,
+            154,
+            59
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            158,
+            56,
+            178,
+            59
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            182,
+            56,
+            202,
+            59
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            206,
+            56,
+            208,
+            76
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            212,
+            56,
+            214,
+            76
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "broom__binding",
+      "uuid": "4b267375-5797-41fd-b110-1bf606edf0ab",
+      "type": "cube",
+      "from": [
+        4.75,
+        5.2,
+        13.45
+      ],
+      "to": [
+        11.25,
+        7.2,
+        14.55
+      ],
+      "origin": [
+        8,
+        6,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            218,
+            56,
+            231,
+            60
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            235,
+            56,
+            248,
+            60
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            252,
+            56,
+            255,
+            60
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            259,
+            56,
+            262,
+            60
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            266,
+            56,
+            279,
+            59
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            283,
+            56,
+            296,
+            59
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "name": "broom__rune_band",
+      "uuid": "4f47a95d-e305-4362-bb8b-5292caf2295f",
+      "type": "cube",
+      "from": [
+        4.75,
+        5.2,
+        15.75
+      ],
+      "to": [
+        11.25,
+        7.2,
+        16.25
+      ],
+      "origin": [
+        8,
+        6,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "rescale": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            300,
+            56,
+            313,
+            60
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            317,
+            56,
+            330,
+            60
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            334,
+            56,
+            336,
+            60
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            340,
+            56,
+            342,
+            60
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            346,
+            56,
+            359,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            363,
+            56,
+            376,
+            58
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "outliner": [
+    {
+      "name": "broom",
+      "origin": [
+        8,
+        6,
+        3
+      ],
+      "uuid": "c300a284-8761-471d-a261-ca504800f99c",
+      "children": [
+        "85d130bf-102d-4770-8f8d-3896451dd05c",
+        "d28977f8-1446-48bb-ade1-69e9fc211c7b",
+        "04fef8b1-0abf-4053-8281-03a27e5486fb",
+        "dc309071-4adb-452b-8ddd-45ce68e8e202",
+        "d7f7d215-1b3c-4c92-9cae-dc479b7bd761",
+        "3986f422-b868-4d93-85d5-18ff556479c0",
+        "557dd545-432e-4ed0-99c4-86814ff13e87",
+        "30865bba-f4cb-4218-8d74-a17070e8f47f",
+        "d7460b68-6ad7-41b8-b7fa-4d13f9b6c419",
+        "4b267375-5797-41fd-b110-1bf606edf0ab",
+        "4f47a95d-e305-4362-bb8b-5292caf2295f"
+      ],
+      "export": true,
+      "visibility": true,
+      "isOpen": true,
+      "color": 0
+    }
+  ],
+  "textures": [
+    {
+      "path": "C:\\Users\\junmi\\Documents\\Codex\\2026-11-17\\dl\\outputs\\moonlight_witch_skills_v1\\parts\\witch_broom_dash_broom\\witch_broom_dash_broom.png",
+      "name": "witch_broom_dash_broom.png",
+      "folder": "skills",
+      "namespace": "woodhaven",
+      "id": "0",
+      "uuid": "1bb540cb-3733-4857-a98c-a4dbded2e20b",
+      "source": "data:image/png;base64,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",
+      "mode": "bitmap",
+      "particle": true,
+      "visible": true,
+      "saved": true
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        20,
+        35,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "animations": []
+}
